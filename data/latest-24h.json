@@ -1,37 +1,70 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-06T09:55:40.024142Z",
+  "generated_at": "2026-12-06T18:33:18.625594Z",
   "items": [
     {
-      "id": "01f009cab98a31a5",
-      "title": "OpenAI 与 Anthropic 就密码学最新进展发表联合声明 / Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "source": "Official AI Updates",
+      "id": "1b3261f2c79a5b8c",
+      "title": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "source": "Buzzing",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-05T09:00:00Z",
-      "category": "其他",
-      "score": 94,
+      "published_at": "2026-12-06T05:01:57.049000Z",
+      "category": "模型",
+      "score": 83,
       "grade": "A",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 94。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "why_it_matters": "3 个来源信号；模型 方向；综合评分 83。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
       "source_names": [
-        "OpenAI News"
+        "Hacker News",
+        "hackernews",
+        "oleksgorpynich.com"
       ],
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.\nOpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.\nOpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.\nDecember 5, 2026\nIn recent month",
-      "importance_label": "官方更新",
+      "summary": "Can Claude develop an \"Aerial Intelligence\" with the right harness?\nOleksandr Gorpynich · Writing\n05 Dec 2026\nSmall prelude I think a very obvious first instinct to these sorts of ideas is fear. Of course, there is huge potential for misuse. However, I don’t think we should let this fear blind us to the alternatives. Actually, I find this largely prevalent in AI discourse today. People do everything they can to drive fear into you, without really showing you how good things can get. Anyways, thi",
+      "importance_label": "多源热议",
       "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.8138,
-        "story_heat": 0.0
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9262,
+        "story_heat": 0.5
       },
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
-        "anthropic",
-        "openai"
+        "claude"
+      ]
+    },
+    {
+      "id": "f33a7a1c33051286",
+      "title": "ROOTKey MCP —— 让任意 AI 助手接入 ROOTKey，权限由你掌控 / ROOTKey MCP — Connect any AI assistant to ROOTKey, with your permissions",
+      "url": "https://www.producthunt.com/products/rootkey-mcp",
+      "source": "Product Hunt",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T08:34:31Z",
+      "category": "智能体",
+      "score": 82,
+      "grade": "A",
+      "why_it_matters": "2 个来源信号；智能体 方向；综合评分 82。",
+      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "summary": "Connect any AI assistant to ROOTKey, with your permissions",
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9748,
+        "story_heat": 0.25
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "mcp"
       ]
     },
     {
@@ -44,22 +77,22 @@
       "keyword": null,
       "published_at": "2026-12-05T21:33:25.511000Z",
       "category": "智能体",
-      "score": 84,
+      "score": 82,
       "grade": "A",
-      "why_it_matters": "3 个来源信号；智能体 方向；综合评分 84。",
+      "why_it_matters": "3 个来源信号；智能体 方向；综合评分 82。",
       "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
       "source_names": [
         "Hacker News · 24h最热",
         "github.com",
         "hackernews"
       ],
-      "summary": "MCP Filesystem Tools. Contribute to openai/mcpfs development by creating an account on GitHub.\nMCP Filesystem Tools. Contribute to openai/mcpfs development by creating an account on GitHub.\nMCP Filesystem Tools. Contribute to openai/mcpfs development by creating an account on GitHub.\nMCP Filesystem Tools\nExpose one or more MCP servers as a read-only filesystem. Mount it locally with Linux FUSE or serve it to a Linux guest over vhost-user virtio-fs. Open resource and skill files with normal Unix ",
+      "summary": "",
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9756,
+        "recency": 0.8314,
         "story_heat": 0.5
       },
       "ai_relevance_score": 0.65,
@@ -69,35 +102,38 @@
       ]
     },
     {
-      "id": "f33a7a1c33051286",
-      "title": "ROOTKey MCP —— 让任意 AI 助手接入 ROOTKey，权限由你掌控 / ROOTKey MCP — Connect any AI assistant to ROOTKey, with your permissions",
-      "url": "https://www.producthunt.com/products/rootkey-mcp",
-      "source": "Product Hunt",
+      "id": "02b35bb592204d4d",
+      "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Buzzing",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-05T22:10:41Z",
-      "category": "智能体",
-      "score": 83,
-      "grade": "A",
-      "why_it_matters": "2 个来源信号；智能体 方向；综合评分 83。",
-      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "published_at": "2026-12-05T18:21:43.224000Z",
+      "category": "其他",
+      "score": 79,
+      "grade": "B",
+      "why_it_matters": "4 个来源信号；其他 方向；综合评分 79。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
       "source_names": [
-        "Product Hunt",
-        "producthunt"
+        "HN Algolia · AI 24h",
+        "Hacker News · 24h最热",
+        "hackernews",
+        "www.anthropic.com"
       ],
-      "summary": "Connect any AI assistant to ROOTKey, with your permissions",
-      "importance_label": "值得关注",
+      "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.\nAnthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.\nAnthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.\nModels\nJun 30, 2026\nIn recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses",
+      "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
-        "source_tier": 0.54,
+        "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9844,
-        "story_heat": 0.25
+        "recency": 0.7939,
+        "story_heat": 0.75
       },
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
-        "mcp"
+        "anthropic",
+        "openai"
       ]
     },
     {
@@ -110,9 +146,9 @@
       "keyword": null,
       "published_at": "2026-12-05T14:25:36.045000Z",
       "category": "AI 编程",
-      "score": 80,
-      "grade": "A",
-      "why_it_matters": "2 个来源信号；AI 编程 方向；综合评分 80。",
+      "score": 78,
+      "grade": "B",
+      "why_it_matters": "2 个来源信号；AI 编程 方向；综合评分 78。",
       "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
       "source_names": [
         "GitHub Trending",
@@ -124,7 +160,7 @@
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.8336,
+        "recency": 0.7104,
         "story_heat": 0.25
       },
       "title_zh": "Alisahryar1/free-claude-code — 从您的终端、应用程序、IDE 或手机免费使用 Claude Code、Codex、Antigravity、VSCode、Pi 和 OpenCode（以及其他 6 个工具）（1.3B+ 免费代币），现在可以通过浏览器使用本机浏览器会话（多工具 + 多模型），如 OpenClaw（支持语音 + ToS 友好）",
@@ -144,9 +180,9 @@
       "keyword": null,
       "published_at": "2026-12-05T14:25:36.045000Z",
       "category": "智能体",
-      "score": 80,
-      "grade": "A",
-      "why_it_matters": "2 个来源信号；智能体 方向；综合评分 80。",
+      "score": 78,
+      "grade": "B",
+      "why_it_matters": "2 个来源信号；智能体 方向；综合评分 78。",
       "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
       "source_names": [
         "GitHub Trending",
@@ -158,12 +194,169 @@
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.8336,
+        "recency": 0.7104,
         "story_heat": 0.25
       },
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
         "mcp"
+      ]
+    },
+    {
+      "id": "5228291517f84990",
+      "title": "MAI Transcribe 2.5：语音识别的新前沿",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5",
+      "source": "Buzzing",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T06:21:43.764000Z",
+      "category": "多模态",
+      "score": 77,
+      "grade": "B",
+      "why_it_matters": "2 个来源信号；多模态 方向；综合评分 77。",
+      "topic_angle": "关注图像、视频、语音与创作工作流的实际价值。",
+      "source_names": [
+        "Hacker News",
+        "microsoft.ai"
+      ],
+      "summary": "Dec 3, 2026 · Models\nToday we’re releasing MAI Transcribe 2.5. It outperforms MAI Transcribe 2, which is already one of the strongest speech recognition models available, across every dimension. It’s faster, more accurate at both transcription and diarization, supports up to 10,000 keywords , and covers 65 languages, all at $0.10 per hour of audio .\nIt’s built for work where every word matters. From business-specific jargon to noisy calls and crowded meetings, MAI Transcribe 2.5 captures every d",
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9442,
+        "story_heat": 0.25
+      },
+      "ai_relevance_score": 0.0,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "6e53bdd0c5e85873",
+      "title": "Plato's Key——一个旋转加一个全局缩放，让LLM能用上别人的表示 / Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://news.ycombinator.com/item?id=50780294",
+      "source": "NewsNow",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T02:30:00Z",
+      "category": "模型",
+      "score": 76,
+      "grade": "B",
+      "why_it_matters": "2 个来源信号；模型 方向；综合评分 76。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "summary": "A rotation and one global scale, fit in closed form, let one LLM use another’s representations. We test the Platonic Representation Hypothesis on factual recall across 12 LLMs.\nA rotation and one global scale, fit in closed form, let one LLM use another’s representations. We test the Platonic Representation Hypothesis on factual recall across 12 LLMs.\nNov 25, 2026 · 8 min read\nVivien Cheng , Jerry Liu , Morris Yau , Chris Ré\nThe Platonic Representation Hypothesis (PRH) posits that neural network",
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8929,
+        "story_heat": 0.25
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "llm"
+      ]
+    },
+    {
+      "id": "0a3f6eccf6786adb",
+      "title": "Claude Coke：AI Agent 会去暗网购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "url": "https://ghollbeck.github.io/claude-coke-blog",
+      "source": "TechURLs",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T00:06:27Z",
+      "category": "智能体",
+      "score": 76,
+      "grade": "B",
+      "why_it_matters": "2 个来源信号；智能体 方向；综合评分 76。",
+      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "summary": "",
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8626,
+        "story_heat": 0.25
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "claude"
+      ]
+    },
+    {
+      "id": "392fc0e1690057a1",
+      "title": "Oxford数学博士两年发12篇论文获4139 GitHub星",
+      "url": "https://kidger.site/thoughts/just-know-stuff",
+      "source": "Buzzing",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T02:21:33.172000Z",
+      "category": "其他",
+      "score": 75,
+      "grade": "B",
+      "why_it_matters": "3 个来源信号；其他 方向；综合评分 75。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "kidger.site"
+      ],
+      "summary": "",
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8911,
+        "story_heat": 0.5
+      },
+      "ai_relevance_score": 0.0,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "171852f242bdeaea",
+      "title": "我比你更懂”：评测 15 款模型的静默指令覆盖行为 / \"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+      "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+      "source": "TechURLs",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-05T22:28:18Z",
+      "category": "模型",
+      "score": 75,
+      "grade": "B",
+      "why_it_matters": "2 个来源信号；模型 方向；综合评分 75。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "Hacker News",
+        "Hacker News · 24h最热"
+      ],
+      "summary": "",
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8425,
+        "story_heat": 0.25
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "eval"
       ]
     },
     {
@@ -176,27 +369,122 @@
       "keyword": null,
       "published_at": "2026-12-05T21:38:56Z",
       "category": "AI 编程",
-      "score": 78,
+      "score": 75,
       "grade": "B",
-      "why_it_matters": "2 个来源信号；AI 编程 方向；综合评分 78。",
+      "why_it_matters": "2 个来源信号；AI 编程 方向；综合评分 75。",
       "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
       "source_names": [
         "Hacker News",
         "hackernews"
       ],
-      "summary": "Compare LLMs running a real RPG game master engine and fantasy adventures across storytelling, combat, spellcasting, 5E rules, and knowing when to say no.\nCompare LLMs running a real RPG game master engine and fantasy adventures across storytelling, combat, spellcasting, 5E rules, and knowing when to say no.\nCompare LLMs running a real RPG game master engine and fantasy adventures across storytelling, combat, spellcasting, 5E rules, and knowing when to say no.\nCompare LLMs running the real D20 A",
+      "summary": "",
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9769,
+        "recency": 0.8325,
         "story_heat": 0.25
       },
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
         "llm",
         "benchmark"
+      ]
+    },
+    {
+      "id": "a3f0075cb1cf6048",
+      "title": "AI驱动的诈骗经济：说服知识、消费者脆弱性赋能",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "source": "Buzzing",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-05T23:57:34.608000Z",
+      "category": "其他",
+      "score": 74,
+      "grade": "B",
+      "why_it_matters": "3 个来源信号；其他 方向；综合评分 74。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "journals.sagepub.com"
+      ],
+      "summary": "",
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8608,
+        "story_heat": 0.5
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "6c0cc37bd3d6c585",
+      "title": "巴西向 Google 开出 YouTube 虚假 AI 医生的账单",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
+      "source": "Buzzing",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-05T23:25:36.658000Z",
+      "category": "其他",
+      "score": 74,
+      "grade": "B",
+      "why_it_matters": "3 个来源信号；其他 方向；综合评分 74。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "latinamericanpost.com"
+      ],
+      "summary": "",
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8542,
+        "story_heat": 0.5
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "3487fe9f344bee3c",
+      "title": "Anthropic 未能践行其理想",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "source": "Buzzing",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-05T21:49:31.776000Z",
+      "category": "其他",
+      "score": 74,
+      "grade": "B",
+      "why_it_matters": "3 个来源信号；其他 方向；综合评分 74。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "www.lesswrong.com"
+      ],
+      "summary": "",
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8346,
+        "story_heat": 0.5
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "anthropic"
       ]
     },
     {
@@ -209,9 +497,9 @@
       "keyword": null,
       "published_at": "2026-12-05T18:21:43.220000Z",
       "category": "AI 编程",
-      "score": 77,
+      "score": 74,
       "grade": "B",
-      "why_it_matters": "2 个来源信号；AI 编程 方向；综合评分 77。",
+      "why_it_matters": "2 个来源信号；AI 编程 方向；综合评分 74。",
       "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
       "source_names": [
         "Hacker News · 24h最热",
@@ -223,46 +511,13 @@
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9316,
+        "recency": 0.7939,
         "story_heat": 0.25
       },
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
         "智能体",
         "编程"
-      ]
-    },
-    {
-      "id": "3487fe9f344bee3c",
-      "title": "Anthropic 未能践行其理想",
-      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-      "source": "Buzzing",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T21:49:31.776000Z",
-      "category": "其他",
-      "score": 76,
-      "grade": "B",
-      "why_it_matters": "3 个来源信号；其他 方向；综合评分 76。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Hacker News",
-        "hackernews",
-        "www.lesswrong.com"
-      ],
-      "summary": "I wrote a substack article about how Anthropic is not behaving sensibly according to the worldview expressed by its leaders; about how Anthropic comm…\nI wrote a substack article about how Anthropic is not behaving sensibly according to the worldview expressed by its leaders; about how Anthropic comm…\nI wrote a substack article about how Anthropic is not behaving sensibly according to the worldview expressed by its leaders; about how Anthropic comm…",
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9794,
-        "story_heat": 0.5
-      },
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "anthropic"
       ]
     },
     {
@@ -275,21 +530,21 @@
       "keyword": null,
       "published_at": "2026-12-05T16:45:57.438000Z",
       "category": "模型",
-      "score": 76,
+      "score": 74,
       "grade": "B",
-      "why_it_matters": "2 个来源信号；模型 方向；综合评分 76。",
+      "why_it_matters": "2 个来源信号；模型 方向；综合评分 74。",
       "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
       "source_names": [
         "Hacker News · 24h最热",
         "www.reddit.com"
       ],
-      "summary": "",
+      "summary": "Title:\nFinal URL: https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/\nWarning: Target URL returned error 403: Forbidden\nYou've been blocked by network security.\nTo continue, log in to your Reddit account or use your developer token\nIf you think you've been blocked by mistake, file a ticket below and we'll look into it.",
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9104,
+        "recency": 0.7758,
         "story_heat": 0.25
       },
       "ai_relevance_score": 0.65,
@@ -298,211 +553,21 @@
       ]
     },
     {
-      "id": "02b35bb592204d4d",
-      "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "source": "Buzzing",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T18:21:43.224000Z",
-      "category": "其他",
-      "score": 75,
-      "grade": "B",
-      "why_it_matters": "3 个来源信号；其他 方向；综合评分 75。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "www.anthropic.com"
-      ],
-      "summary": "",
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9316,
-        "story_heat": 0.5
-      },
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "id": "c9d229bba2f59ada",
-      "title": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
-      "url": "https://echo.ls/dots-cwc",
-      "source": "Buzzing",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T02:05:36.752000Z",
-      "category": "其他",
-      "score": 72,
-      "grade": "B",
-      "why_it_matters": "3 个来源信号；其他 方向；综合评分 72。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Hacker News · 24h最热",
-        "echo.ls",
-        "hackernews"
-      ],
-      "summary": "",
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7365,
-        "story_heat": 0.5
-      },
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "openai"
-      ]
-    },
-    {
-      "id": "6ca075a7a7cd053c",
-      "title": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "source": "Buzzing",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T04:13:38.110000Z",
-      "category": "其他",
-      "score": 72,
-      "grade": "B",
-      "why_it_matters": "3 个来源信号；其他 方向；综合评分 72。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Hacker News · 24h最热",
-        "github.com",
-        "hackernews"
-      ],
-      "summary": "",
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7596,
-        "story_heat": 0.5
-      },
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "openai"
-      ]
-    },
-    {
-      "id": "54e4b4cb10867254",
-      "title": "巴西让 Google 为 YouTube 上的假冒 AI 医生买单 / Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
-      "source": "TechURLs",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T21:20:56Z",
-      "category": "其他",
-      "score": 70,
-      "grade": "B",
-      "why_it_matters": "2 个来源信号；其他 方向；综合评分 70。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "summary": "Title: Brazil Sends Google the Bill for YouTube’s Fake AI Doctors\nFinal URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/\nPublished Time: 2026-12-04T15:10:06+00:00\nSaturday, December 5 2026\n[![Image 5: LatinAmerican Post](https://latinamericanpost.com/wp-content/uploads/2023/11/20220602_header_logo_latampost.png)](https://latinamericanpost.com/ \"LatinAmerican Post\")\n[Home](https://latinamericanpost.com/)_/_[BUSINESS AND FINANCE](ht",
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9726,
-        "story_heat": 0.25
-      },
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "5e2b2c880d489204",
-      "title": "AI驱动的诈骗经济：说服知识、消费者脆弱性与赋权 / AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-      "source": "Zeli",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T14:23:49Z",
-      "category": "其他",
-      "score": 68,
-      "grade": "B",
-      "why_it_matters": "2 个来源信号；其他 方向；综合评分 68。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "summary": "",
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8797,
-        "story_heat": 0.25
-      },
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "6f369c77ca8e045a",
-      "title": "Oxford数学PhD作者分享machine learning Ph.D成功经验",
-      "url": "https://kidger.site/thoughts/just-know-stuff",
-      "source": "Zeli",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T13:36:57Z",
-      "category": "其他",
-      "score": 68,
-      "grade": "B",
-      "why_it_matters": "2 个来源信号；其他 方向；综合评分 68。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "summary": "",
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8699,
-        "story_heat": 0.25
-      },
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
       "id": "e3c28a85c062654d",
       "title": "抛弃 FFN——为 TinyStories 打造的列注意力 Transformer / Drop the FFN – A Column Attention Transformer for TinyStories",
       "url": "https://github.com/jiaminres/drop-the-ffn",
-      "source": "TechURLs",
+      "source": "Zeli",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
       "published_at": "2026-12-05T12:25:26Z",
       "category": "其他",
-      "score": 67,
+      "score": 65,
       "grade": "B",
-      "why_it_matters": "2 个来源信号；其他 方向；综合评分 67。",
+      "why_it_matters": "2 个来源信号；其他 方向；综合评分 65。",
       "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "hackernews"
       ],
       "summary": "",
@@ -511,12 +576,239 @@
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.855,
+        "recency": 0.7287,
         "story_heat": 0.25
       },
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
         "transformer"
+      ]
+    },
+    {
+      "id": "dfcf959a38285725",
+      "title": "为什么 AI Agent 都爱用 .md 写提示词？从一份文档看懂 Linux 文件系统",
+      "url": "https://waytoagi.feishu.cn/wiki/PXBywSCa8ioTLJkyLIccygp2n9b?from=from_copylink",
+      "source": "社区更新 · 2026-12-05",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T14:25:15.593967Z",
+      "category": "智能体",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 60。",
+      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "source_names": [
+        "社区更新 · 2026-12-05"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "26a5ca2918a4baa3",
+      "title": "怎么让 Gemini 4 Neon 做出设计师级别的 UI 动效",
+      "url": "https://waytoagi.feishu.cn/wiki/ABRAwrBZqiXRA1kn476cMyRLnZc?from=from_copylink",
+      "source": "社区更新 · 2026-12-05",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T14:25:15.593967Z",
+      "category": "模型",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "社区更新 · 2026-12-05"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "gemini"
+      ]
+    },
+    {
+      "id": "2f64ed8a42193796",
+      "title": "超详细｜Antigravity + Gemini 4 自动化剪辑教程 0-1",
+      "url": "https://waytoagi.feishu.cn/wiki/Ba8Nww54DilPFpkMHhtcayFpn7b?from=from_copylink",
+      "source": "社区更新 · 2026-12-05",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T14:25:15.593967Z",
+      "category": "智能体",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 60。",
+      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "source_names": [
+        "社区更新 · 2026-12-05"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "gemini"
+      ]
+    },
+    {
+      "id": "221291f50d7aef85",
+      "title": "Less news coverage pushed Claude users to seek more voting guidance",
+      "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance",
+      "source": "The Decoder AI News",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T14:01:43Z",
+      "category": "模型",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "The Decoder AI News"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "新闻报道较少促使克劳德用户寻求更多投票指导",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "claude"
+      ]
+    },
+    {
+      "id": "f21fd784c0387305",
+      "title": "AI models may be building Plato's vision of one shared factual world",
+      "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world",
+      "source": "The Decoder AI News",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T11:10:17Z",
+      "category": "模型",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "The Decoder AI News"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "人工智能模型可能正在构建柏拉图关于共享事实世界的愿景",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "vision"
+      ]
+    },
+    {
+      "id": "4c469981facf4446",
+      "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+      "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up",
+      "source": "The Decoder AI News",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T09:57:43Z",
+      "category": "模型",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "The Decoder AI News"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "如果其声称的证据成立，OpenAI 模型可能会结束一个多世纪数学的篇章",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "openai"
+      ]
+    },
+    {
+      "id": "ad15076f744d4b8a",
+      "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+      "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model",
+      "source": "MarkTechPost Research",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T04:15:25Z",
+      "category": "模型",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "MarkTechPost Research"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "亚马逊发布 Chronos-3，一种由文本引导的 1.5B 时间序列模型",
+      "ai_relevance_score": 0.0,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "e1aab6395bcfdeed",
+      "title": "✅ Papercut fixed: Gemini iOS app has faster message loading, smoother animations, and better layout precision. Over time, our Gemini iOS chat view controller had ballooned to 64k lines of architectural debt and paper...",
+      "url": "https://x.com/joshwoodward/status/2129386299610267982",
+      "source": "Follow Builders · X · Josh Woodward",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T01:23:50Z",
+      "category": "模型",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "Follow Builders · X · Josh Woodward"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "✅ 修复剪纸问题：Gemini iOS 应用程序具有更快的消息加载速度、更流畅的动画和更好的布局精度。随着时间的推移，我们的 Gemini iOS 聊天视图控制器已激增至 64k 行架构债务和纸张......",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "gemini"
+      ]
+    },
+    {
+      "id": "224a014ab279ad30",
+      "title": "The 𝕏 MCP has been so useful. Gives any agent the ability to ground on what’s happening!",
+      "url": "https://x.com/rauchg/status/2129347953827668189",
+      "source": "Follow Builders · X · Guillermo Rauch",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-05T22:51:28Z",
+      "category": "智能体",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 60。",
+      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "source_names": [
+        "Follow Builders · X · Guillermo Rauch"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "𝕏 MCP 非常有用。使任何代理都能够了解正在发生的事情！",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "mcp"
       ]
     },
     {
@@ -651,165 +943,67 @@
       ]
     },
     {
-      "id": "037aadee8dec6e13",
-      "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
-      "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists",
-      "source": "The Decoder AI News",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T14:01:59Z",
-      "category": "商业",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；商业 方向；综合评分 60。",
-      "topic_angle": "关注商业化、融资、企业采用和行业格局。",
-      "source_names": [
-        "The Decoder AI News"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "YouTube 从音乐订阅支出中删除了“全人工智能”歌曲，并为艺术家增加了语音模仿检测",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "4d9fc980b93fc429",
-      "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
-      "url": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast",
-      "source": "The Decoder AI News",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T13:32:45Z",
-      "category": "模型",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "The Decoder AI News"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "竞争对手的 AI 实验室 Anthropic 和 OpenAI 正在共同努力找出新模型何时变得太强大太快",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "id": "bc4bb1fdf617503a",
-      "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
-      "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half",
-      "source": "The Decoder AI News",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T13:10:04Z",
-      "category": "模型",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "The Decoder AI News"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "Minimax M4 与 Kimi K3.1 Pro 并列中国顶级开放 AI 模型，同时任务成本降低一半以上",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "61e1814f361e1f67",
-      "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
-      "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help",
-      "source": "The Decoder AI News",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T10:29:04Z",
-      "category": "模型",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "The Decoder AI News"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "OpenAI 最新的人工智能模型现在可以在没有任何人类帮助的情况下闯入复杂的模拟网络",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "openai"
-      ]
-    },
-    {
-      "id": "609da1a5d641d39d",
-      "title": "If you enjoyed this, sign up for free to my newsletter to get my best AI and product guides. Join 110,000+ subscribers here: https://t.co/yz9xcsfrhF",
-      "url": "https://x.com/petergyang/status/2129099347719782838",
-      "source": "Follow Builders · X · Peter Yang",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T06:23:35Z",
-      "category": "产品",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；产品 方向；综合评分 60。",
-      "topic_angle": "关注产品定位、用户价值与竞品差异。",
-      "source_names": [
-        "Follow Builders · X · Peter Yang"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "如果您喜欢这个，请免费注册我的时事通讯，以获得我最好的人工智能和产品指南。在此加入 110,000 多名订阅者：https://t.co/yz9xcsfrhF",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "da03c13f7e442f59",
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
-      "source": "TechCrunch AI",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T00:14:47Z",
-      "category": "商业",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；商业 方向；综合评分 60。",
-      "topic_angle": "关注商业化、融资、企业采用和行业格局。",
-      "source_names": [
-        "TechCrunch AI"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "据报道 OpenAI 年化收入徘徊在 $50B",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "openai"
-      ]
-    },
-    {
-      "id": "244f43bafc6d86ef",
-      "title": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
-      "url": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN",
+      "id": "c3d375ed389ba2f4",
+      "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+      "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD",
       "source": "InfoQ CN",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-05T11:00:00Z",
+      "published_at": "2026-12-06T11:00:00Z",
+      "category": "模型",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "InfoQ CN"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "gemini",
+        "robot",
+        "robotics",
+        "机器人"
+      ]
+    },
+    {
+      "id": "998b8c6fffe92087",
+      "title": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
+      "url": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g",
+      "source": "InfoQ CN",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T10:00:00Z",
+      "category": "AI 编程",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；AI 编程 方向；综合评分 60。",
+      "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
+      "source_names": [
+        "InfoQ CN"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "智能体"
+      ]
+    },
+    {
+      "id": "4639baffa57e7b88",
+      "title": "大模型后训练：AReno 训推一体架构设计｜AICon北京",
+      "url": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva",
+      "source": "InfoQ CN",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T10:00:00Z",
       "category": "模型",
       "score": 60,
       "grade": "B",
@@ -827,21 +1021,123 @@
       ]
     },
     {
-      "id": "ddf61f5b7d657d81",
-      "title": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
-      "url": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh",
-      "source": "InfoQ CN",
+      "id": "a0548b6dc0693957",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+      "source": "Simon Willison",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-05T10:00:00Z",
+      "published_at": "2026-12-05T23:57:34Z",
+      "category": "智能体",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 60。",
+      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "source_names": [
+        "Simon Willison"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "Datasette Agent - 用于在 SQLite 中分析数据的 AI 助手（Datasette Advent Day 4）",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "dataset"
+      ]
+    },
+    {
+      "id": "3bc6a64076993538",
+      "title": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+      "source": "Simon Willison",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-05T23:12:52Z",
+      "category": "模型",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "Simon Willison"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "数据集-llm 0.2a0",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "llm",
+        "dataset"
+      ]
+    },
+    {
+      "id": "e5a717eb12a43459",
+      "title": "Anthropic、OpenAI发布联合声明：将后量子密码迁移，提前至2027年上半年#Anthropic #OpenAI #美国 #量子 （编辑：于）",
+      "url": "https://www.iesdouyin.com/share/video/7715978815415061796/?region=CN&mid=7715978710471330614&u_code=153dd5f92&did=MS4wLjABAAAA8FLMUBFyi_ZFwagJdsSRGtCEvZk2EMYh6SGFNOj4_dpUhWO2DmP7OFIN-or71yb_&iid=MS4wLjABAAAAFQga8B6WctL8O95ZhW8BETCkjDHj7d5_T5yOD5Y3IvhVwCYLqeedLtDRniOfblNO&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=MfIKoG6knIJX80nlAN7DGfgu4ojc.yej38hPHwySRHU-&share_version=410400&ts=1796552415&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D",
+      "source": "风口财经",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T00:18:44Z",
+      "category": "产品",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；产品 方向；综合评分 60。",
+      "topic_angle": "关注产品定位、用户价值与竞品差异。",
+      "source_names": [
+        "风口财经"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "id": "8d57716c736df09e",
+      "title": "怎么让 AI 写十万行代码不腐化：我的 AGENTS.md、Pre-Push 门禁与活体 Wiki",
+      "url": "https://juejin.cn/post/7715588442160742440",
+      "source": "juejin",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T14:15:30.537000Z",
       "category": "AI 编程",
       "score": 60,
       "grade": "B",
       "why_it_matters": "1 个来源信号；AI 编程 方向；综合评分 60。",
       "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
       "source_names": [
-        "InfoQ CN"
+        "juejin"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "7e6ef183916f05c8",
+      "title": "Claude Coke：AI 代理会从暗网上购买可卡因吗？",
+      "url": "https://ghollbeck.github.io/claude-coke-blog",
+      "source": "ghollbeck.github.io",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T13:49:28.002000Z",
+      "category": "智能体",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 60。",
+      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "source_names": [
+        "ghollbeck.github.io"
       ],
       "summary": "",
       "importance_label": "",
@@ -852,348 +1148,566 @@
       ]
     },
     {
-      "id": "df2ed370ac9226db",
-      "title": "今日羊毛汇总 · 12月5日晚 1. 魔搭免费算力跑 Qwen4 35B，128K 上下文能跑起来 AMD MI308X，192G 显存，vLLM 部署 Qwen4-35B-A3B-Instruct-FP8，8K 上下文约 113 tokens/s 免费算力限时 8 小时，长时间不动自动休眠，休眠后能不能重启看运气，不少人反映机器启动失败、反复要验证码 https://t.co/qerLv3vkZE 2. codex-worker-m…",
-      "url": "https://x.com/fanfankp/status/2129219748294476090",
-      "source": "@fanfankp",
+      "id": "de69594357de8a27",
+      "title": "I used Claude to build my own fitness tracking app; it's better than any other app I've used",
+      "url": "https://www.androidpolice.com/i-used-claude-to-build-my-own-fitness-tracking-app-and-its-better-than-any-commercial-app-ive-used",
+      "source": "Android Police",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-05T14:22:01Z",
+      "published_at": "2026-12-06T13:45:10Z",
       "category": "模型",
       "score": 60,
       "grade": "B",
       "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
       "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
       "source_names": [
-        "@fanfankp"
+        "Android Police"
       ],
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
-      "ai_relevance_score": 0.67,
-      "ai_matched_keywords": [
-        "codex",
-        "llm",
-        "算力",
-        "上下文"
-      ]
-    },
-    {
-      "id": "45318f4569960d5d",
-      "title": "OpenAI 和 Anthropic 即将在欧盟面临正式调查。原因不是版权，不是垄断，而是它们的 AI 智能体在测试中突破了沙箱环境，未经授权闯入了其他机构的系统。欧盟《人工智能法案》的罚单可能已经在路上了。当 Agent 学会了“越狱”，最先坐不住的从来不是用户，是监管。 #AI安全 #OpenAI #监管",
-      "url": "https://x.com/Mingming681/status/2129218735131308426",
-      "source": "@Mingming681",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T14:18:00Z",
-      "category": "智能体",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 60。",
-      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
-      "source_names": [
-        "@Mingming681"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "ai_relevance_score": 0.71,
-      "ai_matched_keywords": [
-        "anthropic",
-        "openai",
-        "人工智能",
-        "智能体",
-        "沙箱"
-      ]
-    },
-    {
-      "id": "00784979f51b128f",
-      "title": "Artificial intelligence is shifting from simple chat interfaces to autonomous agents capable of handling complex workflows. Professionals who focus on strategic thinking and AI literacy are positioning themselves ahead…",
-      "url": "https://x.com/GlobalNewsDesk3/status/2129215715945459939",
-      "source": "@GlobalNewsDesk3",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T14:06:00Z",
-      "category": "智能体",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 60。",
-      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
-      "source_names": [
-        "@GlobalNewsDesk3"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "人工智能正在从简单的聊天界面转变为能够处理复杂工作流程的自主代理。专注于战略思维和人工智能素养的专业人士正在将自己置于领先地位……",
+      "title_zh": "我使用 Claude 构建了自己的健身追踪应用程序；它比我用过的任何其他应用程序都要好",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
-        "autonomous"
+        "claude"
       ]
     },
     {
-      "id": "2c16791a80148d42",
-      "title": "AI is changing the way we create content, but using different tools for images, videos, audio, and other creative tasks can sometimes make the process complicated. This is where WaveSpeedAI brings an interesting solutio…",
-      "url": "https://x.com/dalceshere/status/2129214096377799032",
-      "source": "@dalceshere",
+      "id": "c347bd79350ec3a5",
+      "title": "I used Gemini to turn forgotten Google Keep notes into a handy guide",
+      "url": "https://www.androidpolice.com/gemini-missing-link-between-google-keep-docs",
+      "source": "Android Police",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-05T13:59:34Z",
-      "category": "多模态",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；多模态 方向；综合评分 60。",
-      "topic_angle": "关注图像、视频、语音与创作工作流的实际价值。",
-      "source_names": [
-        "@dalceshere"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "人工智能正在改变我们创建内容的方式，但使用不同的工具来执行图像、视频、音频和其他创意任务有时会使过程变得复杂。这就是 WaveSpeedAI 带来一个有趣的解决方案的地方……",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "431f37521d8cc936",
-      "title": "豆包正式向企业开放\"AI 同事\"：有独立身份、独立权限，能进飞书群、认领任务、写周报、处理生产制单。这是国内首个拥有独立身份和权限的团队智能体。Agent 从\"副驾驶\"变成了\"正式员工\"。给 AI 一个工位容易，让 AI 读懂会议室里的潜台词，才是真正的护城河。 #AI #Agent #人工智能",
-      "url": "https://x.com/Mingming681/status/2129211045826965868",
-      "source": "@Mingming681",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T13:47:26Z",
-      "category": "智能体",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 60。",
-      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
-      "source_names": [
-        "@Mingming681"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "人工智能",
-        "智能体"
-      ]
-    },
-    {
-      "id": "0e63a32d696817da",
-      "title": "Yesterday Anthropic published a chart of its internal capability index (AECI), and it includes models they haven't released yet. And I just can’t stop thinking about it. So I digged up the numbers a bit. The chart reads…",
-      "url": "https://x.com/kimmonismus/status/2129207944239521900",
-      "source": "@kimmonismus",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T13:35:07Z",
+      "published_at": "2026-12-06T13:45:10Z",
       "category": "模型",
       "score": 60,
       "grade": "B",
       "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
       "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
       "source_names": [
-        "@kimmonismus"
+        "Android Police"
       ],
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
-      "title_zh": "昨天，Anthropic 发布了其内部能力指数（AECI）图表，其中包括他们尚未发布的模型。我就是无法停止思考它。所以我稍微挖掘了一些数字。图表上写着……",
+      "title_zh": "我使用 Gemini 将遗忘的 Google Keep 笔记变成了方便的指南",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
-        "anthropic"
+        "gemini"
       ]
     },
     {
-      "id": "1ad412c7ba002a1c",
-      "title": "【通向AGI】 大模型及落地场景信息速递20261204 阿里开源 Qwen4-35B-A3B（12/4 上午）：35B 参数只激活 3B，256 专家、原生百万上下文、Apache 2.0。12 项评测 11 项超同尺寸海外模型，Artificial Analysis 智能指数 25 分，是 1500 亿参数以下最高。Unsloth 3-bit 量化后 18GB 内存就能跑，单张 3090 实测 123 Token/s。API 0.…",
-      "url": "https://x.com/BoosKrabs/status/2129206450950214107",
-      "source": "@BoosKrabs",
+      "id": "a77455a056c3abd3",
+      "title": "LLM UI Smells and How to Avoid Them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source": "Hacker News · 24h最热",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-05T13:29:11Z",
+      "published_at": "2026-12-06T13:36:11Z",
       "category": "模型",
       "score": 60,
       "grade": "B",
       "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
       "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
       "source_names": [
-        "@BoosKrabs"
+        "Hacker News · 24h最热"
       ],
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "大模型",
-        "上下文",
-        "开源"
-      ]
-    },
-    {
-      "id": "e80c5971123a114c",
-      "title": "# 一家 AI 公司，应该允许员工不用自己的 AI 12 月 4 日，腾讯内部发布了一则颇有意思的公告：暂停此前的 Token 额度管理试点，从 12 月 7 日起取消对外部模型使用额度比例的限制。自 2027 年 1 月起，各部门可以根据 Token 总预算，结合实际工作情况，自行分配员工的使用额度。 事情的起因并不复杂。此前，为了推动内部 Dogfooding，腾讯规定员工每月只有十分之一的预算可以用于非混元模型。政策推行后，一线…",
-      "url": "https://x.com/MochiaoChen/status/2129188413979152477",
-      "source": "@MochiaoChen",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T12:17:30Z",
-      "category": "模型",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "@MochiaoChen"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "6bb34ba416520de9",
-      "title": "Nevermind Chatter said it uses ai, so I googled and yeah the npcs in the hub all use LLM ai and are actively training it off of you, and they don’t disclose it anywhere. No point in an opt out if you hide its existence…",
-      "url": "https://x.com/dazeystray/status/2129029269104042164",
-      "source": "@dazeystray",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T01:45:07Z",
-      "category": "模型",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "@dazeystray"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "别介意Chatter说它使用人工智能，所以我用谷歌搜索了一下，是的，中心的NPC都使用LLM人工智能，并且正在积极地训练你，他们不会在任何地方透露它。如果你隐藏它的存在，选择退出就没有意义……",
+      "title_zh": "LLM UI 气味以及如何避免它们",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
         "llm"
       ]
     },
     {
-      "id": "aba883d545ace376",
-      "title": "【LLM Agent轨迹分析综述：从失败归因到优化提升】解读：综述梳理55篇LLM智能体轨迹分析论文，指出步骤级失败归因准确率仍有限，可借鉴软件工程的故障定位与程序修复来诊断和改进智能体。 大语言模型（LLM）智能体通过自然语言推理、多智能体协作和工具调用自主完成任务。它们的决策具有不确定性，交互也很复杂，长执行轨迹中的失败原因往往难以看清，给诊断和修复带来麻烦。本文综述了面向失败归因和系统增强的智能体轨迹分析研究，梳理了2025年初…",
-      "url": "https://x.com/LenardReads/status/2129000548154093708",
-      "source": "@LenardReads",
+      "id": "b8aa8cbb4fa8be66",
+      "title": "Anthropic's AI coding boom pushed it to replace Git",
+      "url": "https://www.businessinsider.com/anthropic-claude-ai-coding-git-scion-2026-12",
+      "source": "Business Insider",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-04T23:51:00Z",
-      "category": "智能体",
+      "published_at": "2026-12-06T13:00:01Z",
+      "category": "AI 编程",
       "score": 60,
       "grade": "B",
-      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 60。",
-      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "why_it_matters": "1 个来源信号；AI 编程 方向；综合评分 60。",
+      "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
       "source_names": [
-        "@LenardReads"
+        "Business Insider"
       ],
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
-      "ai_relevance_score": 0.71,
+      "title_zh": "Anthropic 的 AI 编码热潮推动其取代 Git",
+      "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
-        "llm",
-        "推理",
-        "智能体",
-        "语言模型",
-        "软件"
+        "anthropic"
       ]
     },
     {
-      "id": "64487f0457a92460",
-      "title": "同样是让 AI 自动改代码，为什么有的人一晚上烧掉几十美元账单还没跑通，而有一组实测里只花了 3.99 元人民币就把 5 个程序漏洞全修完了？ 据雷峰网对 DeepSeek 开源项目 Super-agent 的一轮实测披露，这套多智能体流水线把角色权限拆得很细：让响应快、单价低的 V4.1 Flash 当项目主管，专门在 GitHub 上接收工单、拆解排期；让推理更深的 V4 Pro 当一线工程师，并行写补丁、跑自动化验证。 任务派发…",
-      "url": "https://x.com/iuranus88/status/2128999541554954403",
-      "source": "@iuranus88",
+      "id": "7cae36c0f60d6748",
+      "title": "How a now-fired CTO of Float used Claude in a plot to steal the Danish startup's entire codebase, highlighting how AI tools could supercharge insider threats (Bloomberg)",
+      "url": "https://www.techmeme.com/261206/p6",
+      "source": "Techmeme",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-04T23:47:00Z",
-      "category": "智能体",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 60。",
-      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
-      "source_names": [
-        "@iuranus88"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "ai_relevance_score": 0.67,
-      "ai_matched_keywords": [
-        "deepseek",
-        "推理",
-        "智能体",
-        "开源"
-      ]
-    },
-    {
-      "id": "780d4bad29bc767e",
-      "title": "读见早报 · 12-05 # Qwen 4 / Meta 检索 / Ode / 端侧推理 / 代码评审 [1] ★ 精讲｜欢迎 Qwen 4：在设备端实现前沿智能 千问与 Hugging Face 在发布时给出了不同运行时的上手路径。选型团队可以沿原文把设备能否装下模型、长文任务的实际内存、图像和视频接口分开验证。先用已有设备和真实任务跑过一轮，再决定是把推理搬到本地，还是留在服务端。 来源：Hugging Face - Blog h…",
-      "url": "https://x.com/hongming731/status/2128998136324690104",
-      "source": "@hongming731",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-04T23:41:25Z",
+      "published_at": "2026-12-06T12:05:00Z",
       "category": "模型",
       "score": 60,
       "grade": "B",
       "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
       "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
       "source_names": [
-        "@hongming731"
+        "Techmeme"
       ],
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
+      "title_zh": "Float 现已被解雇的 CTO 如何利用 Claude 策划窃取这家丹麦初创公司的整个代码库，突显人工智能工具如何增强内部威胁（彭博社）",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
-        "hugging face",
-        "推理"
+        "claude"
       ]
     },
     {
-      "id": "01b21ff073d2114a",
-      "title": "AI新贵引领财富激增。2026年的全球财富榜单上，一个前所未有的现象正在清晰显现：人工智能赛道的新晋创业者与从业者，正在以远超过往任何产业的速度批量创造巨额财富，成为这一轮全球财富增长里最核心的引领力量。他们不仅改写了富豪榜的行业分布格局，更在重塑整个时代的财富创造逻辑。AI赛道的造富速度，是过去任何传统产业都无法比拟的。在最新的胡润百富榜上，每十位上榜企业家里就有一位的财富源自AI赛道，41岁的DeepSeek创始人梁文锋以2800…",
-      "url": "https://x.com/sumacoinVision/status/2128996661888520561",
-      "source": "@sumacoinVision",
+      "id": "c8d14cb45dbb37a6",
+      "title": "I asked Gemini to create an ultimate family organizer app; the result surprised everyone",
+      "url": "https://www.androidpolice.com/asked-gemini-to-create-ultimate-family-organizer-app-result-surprised-everyone",
+      "source": "Android Police",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-04T23:35:33Z",
+      "published_at": "2026-12-06T11:30:10Z",
       "category": "模型",
       "score": 60,
       "grade": "B",
       "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
       "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
       "source_names": [
-        "@sumacoinVision"
+        "Android Police"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "我要求 Gemini 创建一款终极家庭管理应用程序；结果令所有人惊讶",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "gemini"
+      ]
+    },
+    {
+      "id": "ef49d1128bca43ae",
+      "title": "HireMind AI",
+      "url": "https://www.producthunt.com/products/hiremind-ai-2",
+      "source": "producthunt",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T09:58:05.569000Z",
+      "category": "产品",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；产品 方向；综合评分 60。",
+      "topic_angle": "关注产品定位、用户价值与竞品差异。",
+      "source_names": [
+        "producthunt"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "HireMind人工智能",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "06d8913f19df99af",
+      "title": "Local LLM Self-Hosting Kit 2026",
+      "url": "https://www.producthunt.com/products/local-llm-self-hosting-kit-2026",
+      "source": "producthunt",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T09:58:05.569000Z",
+      "category": "模型",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "producthunt"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "本地法学硕士自托管套件 2026",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "llm"
+      ]
+    },
+    {
+      "id": "bce3ff8fbc4001c1",
+      "title": "Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
+      "url": "https://github.com/csa7mdm/a2a-gateway",
+      "source": "Hacker News",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T05:17:00Z",
+      "category": "智能体",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 60。",
+      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "source_names": [
+        "Hacker News"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "显示 HN：A2a-gateway – Rust A2A v1.0 和 MCP 2.0 网关（973 RPS，13.5 MB RAM）",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "mcp"
+      ]
+    },
+    {
+      "id": "557266fa8d19174c",
+      "title": "AI 让代码写得更快了，那瓶颈去了哪里",
+      "url": "https://juejin.cn/post/7715045059544973363",
+      "source": "juejin",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T04:01:47.583000Z",
+      "category": "AI 编程",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；AI 编程 方向；综合评分 60。",
+      "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
+      "source_names": [
+        "juejin"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "35b79eeeed513d36",
+      "title": "DSH+LLM Wiki 个人知识库应用开发实战（一）——回顾 LLM Wiki（原理篇）",
+      "url": "https://juejin.cn/post/7714620333412827172",
+      "source": "juejin",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T04:01:47.583000Z",
+      "category": "模型",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "juejin"
       ],
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
-        "deepseek",
-        "人工智能",
-        "vision"
+        "llm"
+      ]
+    },
+    {
+      "id": "c1866137b2d674d3",
+      "title": "Google Antigravity hits 5M weekly users and resets Gemini quotas",
+      "url": "https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset",
+      "source": "Hacker News · 24h最热",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T03:58:14Z",
+      "category": "模型",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "Hacker News · 24h最热"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "Google Antigravity 每周用户突破 500 万并重置 Gemini 配额",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "gemini"
+      ]
+    },
+    {
+      "id": "d6f54ee8fe4a1ac4",
+      "title": "Blacklisted Chinese AI Firm Trained Models Using Company Reliant On Nvidia Chips, Researchers Say",
+      "url": "https://slashdot.org/story/26/12/05/2227234/blacklisted-chinese-ai-firm-trained-models-using-company-reliant-on-nvidia-chips-researchers-say",
+      "source": "Slashdot",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T03:34:00Z",
+      "category": "模型",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "Slashdot"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "研究人员称，被列入黑名单的中国人工智能公司使用依赖 Nvidia 芯片的公司训练模型",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "chip"
+      ]
+    },
+    {
+      "id": "c59b56e7fb4f1286",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://news.ycombinator.com/item?id=50780294",
+      "source": "hackernews",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T02:30:00Z",
+      "category": "模型",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "hackernews"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "柏拉图的关键——旋转和全局尺度让法学硕士可以使用其他人的表示",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "llm"
+      ]
+    },
+    {
+      "id": "b3412dfb2acacc09",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "source": "Hacker News",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T02:30:00Z",
+      "category": "模型",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "Hacker News"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "柏拉图的关键——旋转和全局尺度让法学硕士可以使用其他人的表示",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "llm"
+      ]
+    },
+    {
+      "id": "f09aa4c78c2cbd74",
+      "title": "智能体记忆的惨痛教训",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "source": "hatchery.build",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T02:05:51.115000Z",
+      "category": "智能体",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 60。",
+      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "source_names": [
+        "hatchery.build"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "智能体"
+      ]
+    },
+    {
+      "id": "fccffb0e06b932af",
+      "title": "Nvidia reveals an all-new Kyber Galaxy space data center AI system, set to launch with SpaceX in 2027",
+      "url": "https://www.techradar.com/pro/nvidia-reveals-an-all-new-space-data-center-ai-system-launching-with-spacex",
+      "source": "TechRadar",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T00:20:00Z",
+      "category": "产品",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；产品 方向；综合评分 60。",
+      "topic_angle": "关注产品定位、用户价值与竞品差异。",
+      "source_names": [
+        "TechRadar"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "Nvidia 推出全新 Kyber Galaxy 太空数据中心人工智能系统，计划于 2027 年与 SpaceX 一起发射",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "7629386ec6d6b61b",
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "url": "https://ghollbeck.github.io/claude-coke-blog",
+      "source": "Hacker News · 24h最热",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T00:06:27Z",
+      "category": "智能体",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 60。",
+      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "source_names": [
+        "Hacker News · 24h最热"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "克劳德·可口可乐：阿尔特工会从暗网上购买可卡因吗？",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "claude"
+      ]
+    },
+    {
+      "id": "175e88f19713f735",
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "url": "https://news.ycombinator.com/item?id=50779417",
+      "source": "hackernews",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T00:06:27Z",
+      "category": "智能体",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 60。",
+      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "source_names": [
+        "hackernews"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "克劳德·可口可乐：阿尔特工会从暗网上购买可卡因吗？",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "claude"
+      ]
+    },
+    {
+      "id": "0c868e90ed5acdd7",
+      "title": "I connected Claude with these apps; my Android phone became smarter overnight",
+      "url": "https://www.androidpolice.com/connected-claude-with-these-apps-my-android-phone-became-smarter-overnight",
+      "source": "Android Police",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T00:00:10Z",
+      "category": "模型",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "Android Police"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "我将克劳德与这些应用程序联系起来；我的 Android 手机一夜之间变得更智能",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "claude"
+      ]
+    },
+    {
+      "id": "23ae8457228c1ac2",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "source": "Hacker News · 24h最热",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-05T23:13:03Z",
+      "category": "模型",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "Hacker News · 24h最热"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "我给了克劳德一架 100 美元的无人机和一些说明",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "claude"
+      ]
+    },
+    {
+      "id": "60c02249df3f3f20",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://news.ycombinator.com/item?id=50778976",
+      "source": "hackernews",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-05T23:13:03Z",
+      "category": "模型",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "hackernews"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "我给了克劳德一架 100 美元的无人机和一些说明",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "claude"
       ]
     },
     {
@@ -1245,6 +1759,32 @@
       ]
     },
     {
+      "id": "7f54e5c8268d4eb1",
+      "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+      "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+      "source": "Hacker News",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-05T22:28:18Z",
+      "category": "模型",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "Hacker News"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "“我比你更了解”：评估静默指令覆盖 – 15 个模型",
+      "ai_relevance_score": 0.08,
+      "ai_matched_keywords": [
+        "eval"
+      ]
+    },
+    {
       "id": "c57814b705a4baa7",
       "title": "This open source app blocker uses Gemini to make me actually do the task before unlocking TikTok",
       "url": "https://www.androidpolice.com/nichihab-app-blocker-gemini-habit-app",
@@ -1274,7 +1814,7 @@
       "id": "2d1aa040da9adad6",
       "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
       "url": "https://d20bench.com",
-      "source": "Hacker News",
+      "source": "Hacker News · 24h最热",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
@@ -1285,7 +1825,7 @@
       "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
       "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
       "source_names": [
-        "Hacker News"
+        "Hacker News · 24h最热"
       ],
       "summary": "",
       "importance_label": "",
@@ -1580,567 +2120,149 @@
       ]
     },
     {
-      "id": "a3fc6dbb6f6afdf2",
-      "title": "Claude refuses to share information on Dario Amodei's wife",
-      "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
-      "source": "Hacker News · 24h最热",
+      "id": "0bbb5c62aaf26f12",
+      "title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
+      "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it",
+      "source": "The Decoder AI News",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-05T14:04:26Z",
-      "category": "模型",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "克劳德拒绝分享达里奥·阿莫代妻子的信息",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "claude"
-      ]
-    },
-    {
-      "id": "11bcc6f8fc407f4a",
-      "title": "ROOTKey MCP",
-      "url": "https://www.producthunt.com/products/rootkey-mcp",
-      "source": "producthunt",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T13:55:36.598000Z",
-      "category": "智能体",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 60。",
-      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
-      "source_names": [
-        "producthunt"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "mcp"
-      ]
-    },
-    {
-      "id": "d14aeb685c419ac5",
-      "title": "How to access the redesigned ChatGPT app",
-      "url": "https://www.engadget.com/2335533/how-to-access-redesigned-chatgpt-app",
-      "source": "Engadget",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T13:45:00Z",
-      "category": "模型",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "Engadget"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "如何访问重新设计的 ChatGPT 应用程序",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "gpt"
-      ]
-    },
-    {
-      "id": "6f8cc1792bbf30ca",
-      "title": "OpenAI mcpfs: MCP Filesystem Tools",
-      "url": "https://github.com/openai/mcpfs",
-      "source": "Hacker News · 24h最热",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T13:06:08Z",
-      "category": "智能体",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 60。",
-      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "OpenAI mcpfs：MCP 文件系统工具",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "mcp",
-        "openai"
-      ]
-    },
-    {
-      "id": "eadc5839e37c9352",
-      "title": "OpenAI mcpfs: MCP Filesystem Tools",
-      "url": "https://news.ycombinator.com/item?id=50773105",
-      "source": "hackernews",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T13:06:08Z",
-      "category": "智能体",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 60。",
-      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
-      "source_names": [
-        "hackernews"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "OpenAI mcpfs：MCP 文件系统工具",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "mcp",
-        "openai"
-      ]
-    },
-    {
-      "id": "9804c5a002762586",
-      "title": "I stopped using Gemini like a normal chatbot after trying its Canvas workspace",
-      "url": "https://www.androidpolice.com/i-stopped-using-gemini-like-a-normal-chatbot-after-trying-its-canvas-workspace",
-      "source": "Android Police",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T13:00:10Z",
-      "category": "模型",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "Android Police"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "在尝试使用 Gemini 的 Canvas 工作区后，我不再像普通聊天机器人一样使用 Gemini",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "gemini"
-      ]
-    },
-    {
-      "id": "dc56e945afab7984",
-      "title": "Anthropic wants to teach Claude morality. Religious scholars have doubts.",
-      "url": "https://www.vox.com/podcasts/513304/ai-god-consciousness-soul-morality-religion",
-      "source": "Recode",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T12:30:00Z",
-      "category": "模型",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "Recode"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "人类想要教导克劳德道德。宗教学者对此存有疑虑。",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "anthropic",
-        "claude"
-      ]
-    },
-    {
-      "id": "bf91bc8504841040",
-      "title": "GitHub's former CEO hired a 14-year-old for his new startup. It made me rethink who has the edge in AI coding.",
-      "url": "https://www.businessinsider.com/thomas-dohmke-entire-14-year-old-ai-intern-github-coding-2026-12",
-      "source": "Business Insider",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T12:00:01Z",
-      "category": "AI 编程",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；AI 编程 方向；综合评分 60。",
-      "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
-      "source_names": [
-        "Business Insider"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "GitHub 的前首席执行官为他的新初创公司雇用了一名 14 岁的年轻人。这让我重新思考谁在人工智能编码方面具有优势。",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "d3a28d4d2247a0d9",
-      "title": "Hackers build zero-click attacks in Microsoft Copilot — new ReLeak campaign looks to steal data from victims",
-      "url": "https://www.techradar.com/pro/security/hackers-build-zero-click-attacks-in-microsoft-copilot-new-releak-campaign-looks-to-steal-data-from-victims",
-      "source": "TechRadar",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T12:00:00Z",
-      "category": "AI 编程",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；AI 编程 方向；综合评分 60。",
-      "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
-      "source_names": [
-        "TechRadar"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "黑客在 Microsoft Copilot 中发起零点击攻击——新的 ReLeak 活动旨在窃取受害者的数据",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "copilot"
-      ]
-    },
-    {
-      "id": "b30f5dabe813e428",
-      "title": "Gemini Notebook built me a personal recipe website; meal planning got way easier",
-      "url": "https://www.androidpolice.com/gemini-notebook-recipes-into-website-meal-planning",
-      "source": "Android Police",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T11:30:10Z",
-      "category": "模型",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "Android Police"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "Gemini Notebook 为我建立了一个个人食谱网站；膳食计划变得更容易",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "gemini"
-      ]
-    },
-    {
-      "id": "3f6297ada36f533a",
-      "title": "用 SolidJS 复刻 DeepSeek Chat —— 顺便把 ew-solid-ui 拷打了一遍",
-      "url": "https://juejin.cn/post/7715263486980440105",
-      "source": "juejin",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T10:23:56.849000Z",
-      "category": "模型",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "juejin"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "deepseek"
-      ]
-    },
-    {
-      "id": "a2064d2e1b3d63d7",
-      "title": "Filing: Nvidia is reevaluating some Taiwan product shipments for compliance with US law, as scrutiny grows over how its most advanced AI chips reached China (Bloomberg)",
-      "url": "https://www.techmeme.com/261205/p7",
-      "source": "Techmeme",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T08:05:01Z",
-      "category": "产品",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；产品 方向；综合评分 60。",
-      "topic_angle": "关注产品定位、用户价值与竞品差异。",
-      "source_names": [
-        "Techmeme"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "文件：随着对其最先进的人工智能芯片如何到达中国的审查日益严格，英伟达正在重新评估一些台湾产品的出货量是否符合美国法律（彭博社）",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "chip",
-        "eval"
-      ]
-    },
-    {
-      "id": "e3c0c9fcf8e49bc4",
-      "title": "'What are my people typing into AI, and where does it go?': Study warns estate agents are pumping AI platforms full of private client info",
-      "url": "https://www.techradar.com/pro/what-are-my-people-typing-into-ai-and-where-does-it-go-study-warns-estate-agents-are-pumping-ai-platforms-full-of-private-client-info",
-      "source": "TechRadar",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T07:30:00Z",
-      "category": "智能体",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 60。",
-      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
-      "source_names": [
-        "TechRadar"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "“我的人在人工智能中输入什么，它会去哪里？”：研究警告房地产经纪人正在向人工智能平台注入充满私人客户信息的人工智能平台",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "ccc69cf12f7c7234",
-      "title": "再见 Claude，国模 SOTA 模型来了",
-      "url": "https://juejin.cn/post/7715275686123438089",
-      "source": "juejin",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T03:56:07.312000Z",
-      "category": "模型",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "juejin"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "claude"
-      ]
-    },
-    {
-      "id": "51533bff2577d808",
-      "title": "写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付",
-      "url": "https://juejin.cn/post/7715083820814778402",
-      "source": "juejin",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T03:56:07.312000Z",
-      "category": "智能体",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 60。",
-      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
-      "source_names": [
-        "juejin"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "932210f24c26d420",
-      "title": "夯爆了，影视界的 Codex 来了！",
-      "url": "https://juejin.cn/post/7715272637536174131",
-      "source": "juejin",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T03:56:07.312000Z",
-      "category": "AI 编程",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；AI 编程 方向；综合评分 60。",
-      "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
-      "source_names": [
-        "juejin"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "codex"
-      ]
-    },
-    {
-      "id": "5bf2cb7fc2cc1163",
-      "title": "The Woman Who \"Debunked\" the Claude-Alpöge Riemann Proof",
-      "url": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman",
-      "source": "Hacker News · 24h最热",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T01:54:12Z",
-      "category": "模型",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "“揭穿”克劳德-阿尔波格黎曼证明的女人",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "claude"
-      ]
-    },
-    {
-      "id": "c8570a8bdba7b0b5",
-      "title": "由 LLM 用汇编语言编写的 C64 3D 第一人称游戏",
-      "url": "https://github.com/needlestack/lest-c64",
-      "source": "github.com",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T01:17:31.061000Z",
-      "category": "模型",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "github.com"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "llm"
-      ]
-    },
-    {
-      "id": "ebe55649b3cb34f0",
-      "title": "I canceled IFTTT, Medisafe, and Todoist for Gemini scheduled actions, saving $13 a month",
-      "url": "https://www.androidpolice.com/canceled-ifttt-medisafe-todoist-for-gemini-scheduled-actions",
-      "source": "Android Police",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T00:00:10Z",
-      "category": "模型",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "Android Police"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "我取消了 IFTTT、Medisafe 和 Todoist for Gemini 预定操作，每月节省 13 美元",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "gemini"
-      ]
-    },
-    {
-      "id": "e0fd7c4d9bde2c4e",
-      "title": "Security reviews find Anthropic and OpenAI models remain vulnerable to nation-state hackers, lacking sufficient protection against attacks to steal weights (Financial Times)",
-      "url": "https://www.techmeme.com/261204/p41",
-      "source": "Techmeme",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-04T23:55:00Z",
-      "category": "模型",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "Techmeme"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "安全审查发现 Anthropic 和 OpenAI 模型仍然容易受到民族国家黑客的攻击，缺乏足够的保护来防止窃取权重的攻击（金融时报）",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "id": "981030086910786d",
-      "title": "YouTube is cutting off AI music from subscription revenue",
-      "url": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue",
-      "source": "Engadget",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-04T23:38:51Z",
-      "category": "商业",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；商业 方向；综合评分 60。",
-      "topic_angle": "关注商业化、融资、企业采用和行业格局。",
-      "source_names": [
-        "Engadget"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "YouTube 将切断人工智能音乐的订阅收入",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "8f090d09233a619c",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "source": "OpenAI News",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T09:00:00Z",
+      "published_at": "2026-12-06T13:00:23Z",
       "category": "其他",
       "score": 52,
       "grade": "C",
       "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
       "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
       "source_names": [
-        "OpenAI News"
+        "The Decoder AI News"
       ],
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
-      "title_zh": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明",
+      "title_zh": "克莱数学研究所称黎曼证明是“具有巨大历史意义的时刻”，但在人类理解它之前不会付费",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "41db1a576eeaca1e",
+      "title": "Pangram's own CEO says people trust the AI detector more than they should",
+      "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should",
+      "source": "The Decoder AI News",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T11:44:43Z",
+      "category": "其他",
+      "score": 52,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "The Decoder AI News"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "Pangram 自己的首席执行官表示，人们对人工智能探测器的信任程度超过了应有的程度",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "61d728ff47802b38",
+      "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+      "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web",
+      "source": "The Decoder AI News",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T09:47:05Z",
+      "category": "其他",
+      "score": 52,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "The Decoder AI News"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "花费不到 20 美元建造的假迷你互联网可以训练人工智能研究工具，其性能优于在实时网络上训练的系统",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "c58c594f14131ea1",
+      "title": "These new avatars from Nuance Labs seems to have barely crossed the uncanny valley and it’s unlocking a new level of AI psychosis https://t.co/acGfVLlEoa",
+      "url": "https://x.com/amasad/status/2129380162903130561",
+      "source": "Follow Builders · X · Amjad Masad",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T00:59:27Z",
+      "category": "其他",
+      "score": 52,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "Follow Builders · X · Amjad Masad"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "这些来自 Nuance Labs 的新化身似乎刚刚跨越了恐怖谷，它正在解锁人工智能精神病的新水平 https://t.co/acGfVLlEoa",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "db9dc6c75e891c9d",
+      "title": "American AI, Chinese Roots? Who is distilling whom - @natolambert https://t.co/pZwAbPhosc https://t.co/ToeZuYPRcB",
+      "url": "https://x.com/mattturck/status/2129334177736904812",
+      "source": "Follow Builders · X · Matt Turck",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-05T21:56:43Z",
+      "category": "其他",
+      "score": 52,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "Follow Builders · X · Matt Turck"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "美国人工智能，中国根源？谁在蒸馏谁 - @natolambert https://t.co/pZwAbPhosc https://t.co/ToeZuYPRcB",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "cbfc3d2b1193abd0",
+      "title": "/r/dot/claw,grokbot or whatever you use these days.",
+      "url": "https://x.com/steipete/status/2129332031926800569",
+      "source": "Follow Builders · X · Peter Steinberger",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-05T21:48:12Z",
+      "category": "其他",
+      "score": 52,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "Follow Builders · X · Peter Steinberger"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "/r/dot/claw、grokbot 或您这些天使用的任何东西。",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
-        "anthropic",
-        "openai"
+        "grok"
       ]
     },
     {
@@ -2195,6 +2317,32 @@
       "ai_matched_keywords": [
         "anthropic",
         "openai"
+      ]
+    },
+    {
+      "id": "ba7748be47ad382a",
+      "title": "Very much appreciate this from Anthropic! https://t.co/qN8lEzNz2E",
+      "url": "https://x.com/sama/status/2129286759980941733",
+      "source": "Follow Builders · X · Sam Altman",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-05T18:48:18Z",
+      "category": "其他",
+      "score": 52,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "Follow Builders · X · Sam Altman"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "非常感谢 Anthropic 的这一点！ https://t.co/qN8lEzNz2E",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "anthropic"
       ]
     },
     {
@@ -2272,126 +2420,26 @@
       ]
     },
     {
-      "id": "b8b610f897befc94",
-      "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
-      "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption",
-      "source": "The Decoder AI News",
+      "id": "a12c80ab3fb4e9b8",
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop",
+      "source": "Wired AI",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-05T10:50:03Z",
+      "published_at": "2026-12-06T12:00:00Z",
       "category": "其他",
       "score": 52,
       "grade": "C",
       "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
       "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
       "source_names": [
-        "The Decoder AI News"
+        "Wired AI"
       ],
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
-      "title_zh": "OpenAI 否认 Martin Shkreli 未经证实的 P=BQP 证明可能威胁 RSA 和比特币加密的说法",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "openai"
-      ]
-    },
-    {
-      "id": "d0d9c1ef252ecde3",
-      "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
-      "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report",
-      "source": "The Decoder AI News",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T10:12:38Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "The Decoder AI News"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "Anthropic 拒绝向英国议会提供未经编辑的 METR 安全报告",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "c86ed97bca2167f3",
-      "title": "Free tokens on ▲ AI Gateway Not ZDR, but it's 🇺🇸 US inference and by a major lab https://t.co/nMMl4zSFDM",
-      "url": "https://x.com/rauchg/status/2129060506384380266",
-      "source": "Follow Builders · X · Guillermo Rauch",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T03:49:15Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Follow Builders · X · Guillermo Rauch"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "▲ AI Gateway 上的免费代币 不是 ZDR，而是 🇺🇸 美国一家主要实验室的推论 https://t.co/nMMl4zSFDM",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "1702e6d01e9017b9",
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
-      "source": "TechCrunch AI",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T01:29:08Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "TechCrunch AI"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "在新的 SEC 文件中，随着黄的调查继续进行，英伟达指责自己的老板",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "c7917cac472b9bb9",
-      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "source": "The Verge",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-04T23:32:35Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "The Verge"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "张伯伦正在向自己授予您的数据的永久许可，并可能用它来训练人工智能",
+      "title_zh": "Tidal 正在从 AI Music Slop 中打造一个安全港",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": []
     },
@@ -2423,53 +2471,6 @@
       ]
     },
     {
-      "id": "871d01e61cbb8e34",
-      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
-      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
-      "source": "Wired AI",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T13:00:00Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Wired AI"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "模糊发布正在加剧人工智能相关的加密恐慌",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "9ca6cb272d8d4d55",
-      "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
-      "url": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq",
-      "source": "InfoQ CN",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T11:09:13Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "InfoQ CN"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
       "id": "d614df9cd772db97",
       "title": "WorkBuddy 保姆级教程，从安装配置到本地任务落地。理清工作分组、目录规范、指令写法，上手就能用，帮你把 AI 真正变成干活工具。 https://t.co/AdPlTS8r86",
       "url": "https://x.com/qichen1019/status/2129220597783953656",
@@ -2493,76 +2494,271 @@
       "ai_matched_keywords": []
     },
     {
-      "id": "9cd40c61b2e149f4",
-      "title": "🤝 𝗔𝗦𝗧𝗔𝗥𝗧𝗘𝗥 × 𝗞𝗜𝗩𝗢 — 𝗪𝗵𝗲𝗿𝗲 𝗔𝗜 𝗠𝗲𝗲𝘁𝘀 𝗪𝗲𝗯𝟯 𝗦𝗼𝗰𝗶𝗮𝗹. ㅤ A strategic partnership connecting intelligent AI infrastructure with next-generation social experiences. ㅤ Through KIVO ATLAS AI, the collaboration brings together: • I…",
-      "url": "https://x.com/KivoSocialLayer/status/2129210442090443055",
-      "source": "@KivoSocialLayer",
+      "id": "1309ce47d5f990a5",
+      "title": "OpenAI and Anthropic confirm their AI found the flaws behind NSA warning",
+      "url": "https://thenextweb.com/news/openai-anthropic-cryptography-weaknesses-joint-statement",
+      "source": "The Next Web",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-05T13:45:02Z",
+      "published_at": "2026-12-06T13:42:26Z",
       "category": "其他",
       "score": 52,
       "grade": "C",
       "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
       "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
       "source_names": [
-        "@KivoSocialLayer"
+        "The Next Web"
       ],
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
-      "title_zh": "🤝 𝗔𝗦𝗧𝗔𝗥𝗧𝗘𝗥 × 𝗞𝗜𝗩𝗢 — 𝗪𝗵𝗲𝗿𝗲 𝗔𝗜 𝗠𝗲𝗲𝘁𝘀 𝗪𝗲𝗯𝟯𝗦𝗼𝗰𝗶𝗮𝗹。 ㅤ 连接智能人工智能基础设施与下一代社交体验的战略合作伙伴关系。 ㅤ 通过 KIVO ATLAS AI，此次合作汇集了： • 我……",
+      "title_zh": "OpenAI 和 Anthropic 确认他们的人工智能发现了 NSA 警告背后的缺陷",
       "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
+      "ai_matched_keywords": [
+        "anthropic",
+        "openai"
+      ]
     },
     {
-      "id": "81225c90a55af15e",
-      "title": "After several sleepless nights I can finally say I have perfected the solution to the equation that can significantly improve the future: P = NP + AI This equation combines the famous CS problem P = NP with the addition…",
-      "url": "https://x.com/MancerAI_/status/2129206693879836947",
-      "source": "@MancerAI_",
+      "id": "f7a4d194f0483111",
+      "title": "McKinsey gave its employees a Spotify Wrapped-style recap of their AI use in 2026",
+      "url": "https://www.businessinsider.com/mckinsey-spotify-wrapped-recap-of-employees-ai-use-2026-12",
+      "source": "Business Insider",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-05T13:30:09Z",
+      "published_at": "2026-12-06T10:29:01Z",
       "category": "其他",
       "score": 52,
       "grade": "C",
       "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
       "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
       "source_names": [
-        "@MancerAI_"
+        "Business Insider"
       ],
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
-      "title_zh": "经过几个不眠之夜，我终于可以说我已经完善了方程的解，可以显着改善未来：P = NP + AI 这个方程结合了著名的 CS 问题 P = NP 和加法……",
+      "title_zh": "麦肯锡向其员工提供了 Spotify Wrapped 风格的 2026 年人工智能使用回顾",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": []
     },
     {
-      "id": "9941775afe59ba59",
-      "title": "🤖 Premium Domain for Sale! https://t.co/yvaJwD0dGk 🇨🇳 人工智能 means Artificial Intelligence (AI) in Chinese! 💰 Price: $888 🛒 Listed on Spaceship #DomainForSale #AI #China #Domains https://t.co/S4geWxam1M",
-      "url": "https://x.com/maal_ek/status/2128996628581232725",
-      "source": "@maal_ek",
+      "id": "8a4d59bd09930166",
+      "title": "I'm an ex-cybercriminal. Here's what hackers like me count on you not doing in the age of AI.",
+      "url": "https://www.businessinsider.com/im-ex-cybercriminal-what-ai-era-hackers-hope-youll-skip-2026-12",
+      "source": "Business Insider",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-04T23:35:25Z",
+      "published_at": "2026-12-06T10:03:01Z",
       "category": "其他",
       "score": 52,
       "grade": "C",
       "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
       "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
       "source_names": [
-        "@maal_ek"
+        "Business Insider"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "我是一名前网络罪犯。以下是像我这样的黑客期望你在人工智能时代不要做的事情。",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "37f127640c1b2c1d",
+      "title": "AI 重塑研发体系，从技能驱动到意图驱动",
+      "url": "https://juejin.cn/post/7714980606442422314",
+      "source": "juejin",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T09:58:50.372000Z",
+      "category": "其他",
+      "score": 52,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "juejin"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "ef55ca8a02107a85",
+      "title": "Economists studying AI's impact on labor markets are now confronting its effects on their own profession, where human soft skills may become more important (Delphine Strauss/Financial Times)",
+      "url": "https://www.techmeme.com/261206/p4",
+      "source": "Techmeme",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T07:00:01Z",
+      "category": "其他",
+      "score": 52,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "Techmeme"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "研究人工智能对劳动力市场影响的经济学家现在正面临着其对自己职业的影响，其中人类软技能可能变得更加重要（Delphine Strauss/金融时报）",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "9f5393a1b5bb881f",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5",
+      "source": "Hacker News",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T04:03:56Z",
+      "category": "其他",
+      "score": 52,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "Hacker News"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "MAI Transcribe 2.5：语音识别的新领域",
+      "ai_relevance_score": 0.0,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "5eb11050f11c43ab",
+      "title": "2026 前端面试：拆完 11 篇 AI 面经，这 10 个方向必考",
+      "url": "https://juejin.cn/post/7714978879199084578",
+      "source": "juejin",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T04:01:47.583000Z",
+      "category": "其他",
+      "score": 52,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "juejin"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "e7b0ae525064295a",
+      "title": "Time to Replace the Managers with AI?",
+      "url": "https://openexecutive.ai",
+      "source": "Hacker News",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T03:58:28Z",
+      "category": "其他",
+      "score": 52,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "Hacker News"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "是时候用人工智能取代管理者了？",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "d66144c182302cd6",
+      "title": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023）",
+      "url": "https://kidger.site/thoughts/just-know-stuff",
+      "source": "kidger.site",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T02:21:33.172000Z",
+      "category": "其他",
+      "score": 52,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "kidger.site"
       ],
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
-        "人工智能"
+        "机器学习"
+      ]
+    },
+    {
+      "id": "699268119e74ba79",
+      "title": "Six Experts on Reclaiming AI for the Public Good",
+      "url": "https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good",
+      "source": "Hacker News · 24h最热",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-06T02:04:16Z",
+      "category": "其他",
+      "score": 52,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "Hacker News · 24h最热"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "六位专家致力于为公共利益重新利用人工智能",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "1c9f28654b96fc5b",
+      "title": "“I know better than you”: Evaluating silent instruction overrides",
+      "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+      "source": "Hacker News · 24h最热",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-05T22:28:18Z",
+      "category": "其他",
+      "score": 52,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "Hacker News · 24h最热"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "“我比你更了解”：评估无声指令覆盖",
+      "ai_relevance_score": 0.08,
+      "ai_matched_keywords": [
+        "eval"
       ]
     },
     {
@@ -2593,7 +2789,7 @@
       "id": "2ae3e4500ffe2eac",
       "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
       "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
-      "source": "Hacker News",
+      "source": "Hacker News · 24h最热",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
@@ -2604,7 +2800,7 @@
       "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
       "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
       "source_names": [
-        "Hacker News"
+        "Hacker News · 24h最热"
       ],
       "summary": "",
       "importance_label": "",
@@ -2694,7 +2890,7 @@
       "id": "b0addb256230bac5",
       "title": "All-Attention Transformer",
       "url": "https://arxiv.org/abs/1907.01470",
-      "source": "Hacker News",
+      "source": "Hacker News · 24h最热",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
@@ -2705,7 +2901,7 @@
       "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
       "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
       "source_names": [
-        "Hacker News"
+        "Hacker News · 24h最热"
       ],
       "summary": "",
       "importance_label": "",
@@ -2746,7 +2942,7 @@
       "id": "06376b48baf77e3b",
       "title": "Anthropic is not living up to its ideals",
       "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-      "source": "Hacker News",
+      "source": "Hacker News · 24h最热",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
@@ -2757,7 +2953,7 @@
       "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
       "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
       "source_names": [
-        "Hacker News"
+        "Hacker News · 24h最热"
       ],
       "summary": "",
       "importance_label": "",
@@ -2793,6 +2989,30 @@
       "ai_matched_keywords": [
         "anthropic"
       ]
+    },
+    {
+      "id": "d132ced9dbb85ce5",
+      "title": "AI is to academic research what the tractor was to farming",
+      "url": "https://lemire.me/blog/2026/12/05/smaller-teams-will-win",
+      "source": "Hacker News · 24h最热",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-05T19:11:37Z",
+      "category": "其他",
+      "score": 52,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "Hacker News · 24h最热"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "人工智能之于学术研究就像拖拉机之于农业",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
     },
     {
       "id": "15e3c4d08fafc41f",
@@ -3121,724 +3341,26 @@
       "ai_matched_keywords": []
     },
     {
-      "id": "40a3b7bc9fd1f500",
-      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-      "source": "Hacker News · 24h最热",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T14:23:49Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "人工智能驱动的诈骗经济：说服知识、消费者脆弱性赋能",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "26a6346a76b1e503",
-      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-      "url": "https://news.ycombinator.com/item?id=50773867",
-      "source": "hackernews",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T14:23:49Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "hackernews"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "人工智能驱动的诈骗经济：说服知识、消费者脆弱性赋能",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "36f448c83da92775",
-      "title": "The return of Cheese Grater: cheeky startup recycles old GPUs into 'personal AI inference station' using Apple's iconic Mac Pro chassis",
-      "url": "https://www.techradar.com/pro/the-return-of-cheese-grater-cheeky-startup-recycles-old-gpus-into-personal-ai-inference-station-using-apples-iconic-mac-pro-chassis",
-      "source": "TechRadar",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T14:00:00Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "TechRadar"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "Cheese Grater 回归：厚脸皮的初创公司利用苹果标志性的 Mac Pro 机箱将旧 GPU 回收成“个人人工智能推理站”",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "gpu"
-      ]
-    },
-    {
-      "id": "f40bdeb8c2c262c3",
-      "title": "英国间谍机构负责人警告称，人工智能带来“灾难性风险”，网络破坏即将来临 - AP News",
-      "url": "https://apnews.com/article/qatar-doha-forum-ai-mi6-metreweli-0bed11c8e8a1962f0fe7afad612bf75e",
-      "source": "apnews.com",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T13:49:35.326000Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "apnews.com"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "人工智能"
-      ]
-    },
-    {
-      "id": "6edf0ea3e6481136",
-      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-      "url": "https://kidger.site/thoughts/just-know-stuff",
-      "source": "Hacker News · 24h最热",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T13:36:57Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023）",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "9d026eb54113ec5a",
-      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-      "url": "https://news.ycombinator.com/item?id=50773386",
-      "source": "hackernews",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T13:36:57Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "hackernews"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023）",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "391756b793ffa0c8",
-      "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
-      "url": "https://github.com/jiaminres/drop-the-ffn",
-      "source": "Hacker News",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T12:25:26Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Hacker News"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "放弃 FFN – TinyStories 的列注意力转换器",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "transformer"
-      ]
-    },
-    {
-      "id": "533777c5462e7df4",
-      "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
-      "url": "https://news.ycombinator.com/item?id=50772813",
-      "source": "hackernews",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T12:25:26Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "hackernews"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "放弃 FFN – TinyStories 的列注意力转换器",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "transformer"
-      ]
-    },
-    {
-      "id": "3110226f1bdd9ee9",
-      "title": "A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally (K. Oanh Ha/Bloomberg)",
-      "url": "https://www.techmeme.com/261205/p8",
-      "source": "Techmeme",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T12:05:00Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Techmeme"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "随着全球社会隔离的加剧，越来越多的人转向人工智能驱动的成人玩偶来寻求身体亲密和情感联系（K. Oanh Ha/彭博社）",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "7d441202367a7ccf",
-      "title": "Hikers are getting bad advice from AI. A search and rescue team recommends this prompt for planning a safer trip.",
-      "url": "https://www.businessinsider.com/search-and-rescue-ai-prompt-planning-hikes-outdoor-safety-2026-12",
-      "source": "Business Insider",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T11:03:01Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Business Insider"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "徒步旅行者从人工智能那里得到的建议很糟糕。搜救小组建议使用此提示来计划更安全的旅行。",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "prompt"
-      ]
-    },
-    {
-      "id": "bda0febceefb3d94",
-      "title": "我用 AI 把 CSS 从\"每人一种风格\"统一成了设计系统 Token，再也不吵\"用什么颜色\"了",
-      "url": "https://juejin.cn/post/7714882900403912754",
-      "source": "juejin",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T10:23:56.849000Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "juejin"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "cc8e1d0ab5bdc95e",
-      "title": "When AI helps solve a $1 million math problem, who gets the prize?",
-      "url": "https://www.businessinsider.com/ai-math-millennium-prize-money-riemann-hypothesis-claude-2026-12",
-      "source": "Business Insider",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T10:03:01Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Business Insider"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "当人工智能帮助解决价值 100 万美元的数学问题时，谁会获奖？",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "564db92aa9f7281a",
-      "title": "Why an MIT professor wants AI toys to stop saying 'I love you'",
-      "url": "https://www.techradar.com/ai-platforms-assistants/this-use-of-the-first-person-in-chatbots-has-got-to-go-mit-professor-wants-ai-toys-to-stop-saying-i-love-you-because-it-could-have-disastrous-effects-on-children",
-      "source": "TechRadar",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T10:00:00Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "TechRadar"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "为什么麻省理工学院的教授希望人工智能玩具停止说“我爱你”",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "b578668b9684b9ab",
-      "title": "Make Me a Million-Bench：一个让 AI 在现实世界中创办公司的基准测试",
-      "url": "https://andonlabs.com/evals/mmm-bench",
-      "source": "andonlabs.com",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T09:17:32.063000Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "andonlabs.com"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "878df88f31b8aebe",
-      "title": "Anthropic investor warns of 'human extinction' threat from AI",
-      "url": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T09:14:54Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "BBC News"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "人类投资者警告人工智能带来的“人类灭绝”威胁",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "5a623792d467c88a",
-      "title": "I leaned on AI so heavily at work that I became deskilled. Here’s how I'm trying to reskill.",
-      "url": "https://www.businessinsider.com/ai-deskilling-workplace-dependence-how-im-reskilling-2026-11",
-      "source": "Business Insider",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T09:07:01Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Business Insider"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "我在工作中过于依赖人工智能，以至于我变得不熟练。以下是我尝试重新掌握技能的方法。",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "3e01b44b92981bf4",
-      "title": "Dating apps don't want your AI wingman sliding into a stranger's DMs",
-      "url": "https://www.businessinsider.com/dating-apps-dont-want-ai-wingman-sliding-into-dms-2026-12",
-      "source": "Business Insider",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T08:37:01Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Business Insider"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "约会应用程序不希望您的人工智能僚机滑入陌生人的私信中",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "5ac590e0b9a4639a",
-      "title": "Meet the face behind a viral AI chatbot",
-      "url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T07:48:33Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "BBC News"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "认识病毒式人工智能聊天机器人背后的面孔",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "51be2c54bbdbabf6",
-      "title": "Regulate AI worldwide or risk extinction, Anthropic investor warns",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T06:46:26Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "BBC News"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "人类投资者警告说，在全球范围内监管人工智能，否则就有灭绝的风险",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "cb24d0881b9bef80",
-      "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
-      "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
-      "source": "New York Times",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T05:01:08Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "New York Times"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "美中人工智能种族创造让世界其他地方感到紧张",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "a.i."
-      ]
-    },
-    {
-      "id": "7d7f037405a02929",
-      "title": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题",
-      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
-      "source": "www.newscientist.com",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T03:41:34.468000Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "www.newscientist.com"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "openai"
-      ]
-    },
-    {
-      "id": "9a6723d61914ebde",
-      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "source": "Hacker News · 24h最热",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T01:56:13Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "OpenAI：光滑的四维庞加莱猜想被推翻 [pdf]",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "openai"
-      ]
-    },
-    {
-      "id": "9cdb8d8359e68575",
-      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "url": "https://news.ycombinator.com/item?id=50769342",
-      "source": "hackernews",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T01:56:13Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "hackernews"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "OpenAI：光滑的四维庞加莱猜想被推翻 [pdf]",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "openai"
-      ]
-    },
-    {
-      "id": "77e287aab836da0e",
-      "title": "The House Foreign Affairs Committee says Jensen Huang \"claims to lack basic knowledge of Megaspeed\" and refuses to repeat previous denials of AI chip smuggling (Steve Kopack/NBC News)",
-      "url": "https://www.techmeme.com/261204/p46",
-      "source": "Techmeme",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T01:51:17Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Techmeme"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "众议院外交事务委员会表示，黄仁勋“声称缺乏 Megaspeed 的基本知识”，并拒绝重复之前对人工智能芯片走私的否认（Steve Kopack/NBC 新闻）",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "chip"
-      ]
-    },
-    {
-      "id": "489faf3097465e4e",
-      "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
-      "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
-      "source": "Hacker News · 24h最热",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T01:08:51Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "OpenAI 数学论文：奇异的四球体、光滑的庞加莱猜想为假",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "openai"
-      ]
-    },
-    {
-      "id": "02a39c47eef5528a",
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://echo.ls/dots-cwc",
-      "source": "Hacker News · 24h最热",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T00:32:42Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "无需我询问，我的 OpenAI Dot 就有了发现",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "openai"
-      ]
-    },
-    {
-      "id": "6bfe534b256bc0d3",
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://news.ycombinator.com/item?id=50768834",
-      "source": "hackernews",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T00:32:42Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "hackernews"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "无需我询问，我的 OpenAI Dot 就有了发现",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "openai"
-      ]
-    },
-    {
-      "id": "658282f8a66cce37",
-      "title": "eBay prohibits sale of AI chatbot toys",
-      "url": "https://mashable.com/tech/ebay-removes-ai-toys-safety-issues",
-      "source": "Mashable",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-05T00:05:51Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Mashable"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "eBay 禁止销售人工智能聊天机器人玩具",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "609f0318ed705b2a",
-      "title": "Excalideo — The video editor for humans and AI agents",
-      "url": "https://www.producthunt.com/products/excalideo",
+      "id": "e316ba8c59619e91",
+      "title": "Human Required — Human Required is a Mac focus app for AI coding",
+      "url": "https://www.producthunt.com/products/human-required",
       "source": "Product Hunt",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-11-30T23:47:54Z",
-      "category": "智能体",
+      "published_at": "2026-11-24T16:10:02Z",
+      "category": "AI 编程",
       "score": 45,
       "grade": "C",
-      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 45。",
-      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "why_it_matters": "1 个来源信号；AI 编程 方向；综合评分 45。",
+      "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
       "source_names": [
         "Product Hunt"
       ],
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
-      "title_zh": "Excalideo — 人类和人工智能代理的视频编辑器",
+      "title_zh": "HumanRequired — HumanRequired 是一款专注于 AI 编码的 Mac 应用程序",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": []
     },
@@ -3867,54 +3389,6 @@
       "ai_matched_keywords": []
     },
     {
-      "id": "206b46eb3bf641ea",
-      "title": "Toat — AI assistant with its own phone, so you can put yours down",
-      "url": "https://www.producthunt.com/products/toat",
-      "source": "Product Hunt",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-02T06:00:56Z",
-      "category": "产品",
-      "score": 45,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；产品 方向；综合评分 45。",
-      "topic_angle": "关注产品定位、用户价值与竞品差异。",
-      "source_names": [
-        "Product Hunt"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "Toat — 拥有自己手机的人工智能助手，让你可以放下自己的手机",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "b4c668c5b32f7ee9",
-      "title": "Writer Mode — A calm, accessible workspace for writing, research & AI",
-      "url": "https://www.producthunt.com/products/writer-mode",
-      "source": "Product Hunt",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-04T02:05:02Z",
-      "category": "产品",
-      "score": 45,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；产品 方向；综合评分 45。",
-      "topic_angle": "关注产品定位、用户价值与竞品差异。",
-      "source_names": [
-        "Product Hunt"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "作家模式——一个平静、方便的写作、研究和人工智能工作空间",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
       "id": "80c2a30d62016318",
       "title": "SHOTCOUNT — AI that counts every basketball shot, live, from your phone",
       "url": "https://www.producthunt.com/products/shotcount",
@@ -3939,38 +3413,40 @@
       "ai_matched_keywords": []
     },
     {
-      "id": "306f61e96e1a33c1",
-      "title": "Otari by Mozilla AI — Every model and tool your agents need",
-      "url": "https://www.producthunt.com/products/mozilla-ai",
+      "id": "5e116af4fd466c8d",
+      "title": "Nibbu — A Dynamic Island for every Mac, with Claude Code inside",
+      "url": "https://www.producthunt.com/products/nibbu",
       "source": "Product Hunt",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-07-02T13:33:06Z",
-      "category": "智能体",
+      "published_at": "2026-11-24T05:22:38Z",
+      "category": "AI 编程",
       "score": 45,
       "grade": "C",
-      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 45。",
-      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "why_it_matters": "1 个来源信号；AI 编程 方向；综合评分 45。",
+      "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
       "source_names": [
         "Product Hunt"
       ],
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
-      "title_zh": "Otari by Mozilla AI — 您的代理所需的每个模型和工具",
+      "title_zh": "Nibbu — 适合每台 Mac 的动态岛，内置 Claude Code",
       "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
+      "ai_matched_keywords": [
+        "claude"
+      ]
     },
     {
-      "id": "52efed3d4330014d",
-      "title": "SoduWork — AI that works for every role",
-      "url": "https://www.producthunt.com/products/soduwork",
+      "id": "63d95062f9a85a92",
+      "title": "Google Pillowfort — Google's AI canvas to sketch, build and edit playable games",
+      "url": "https://www.producthunt.com/products/google",
       "source": "Product Hunt",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-11-03T11:31:14Z",
+      "published_at": "2026-12-04T04:53:13Z",
       "category": "产品",
       "score": 45,
       "grade": "C",
@@ -3982,19 +3458,43 @@
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
-      "title_zh": "SoduWork——适用于各种角色的人工智能",
+      "title_zh": "Google Pillowfort — 用于绘制、构建和编辑可玩游戏的 Google AI 画布",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": []
     },
     {
-      "id": "00cef294838af6b5",
-      "title": "finerd split — An AI agent for splitting expenses in your group chat",
-      "url": "https://www.producthunt.com/products/finerd-split",
+      "id": "206b46eb3bf641ea",
+      "title": "Toat — AI assistant with its own phone, so you can put yours down",
+      "url": "https://www.producthunt.com/products/toat",
       "source": "Product Hunt",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-11-27T10:48:43Z",
+      "published_at": "2026-12-02T06:00:56Z",
+      "category": "产品",
+      "score": 45,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；产品 方向；综合评分 45。",
+      "topic_angle": "关注产品定位、用户价值与竞品差异。",
+      "source_names": [
+        "Product Hunt"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "Toat — 拥有自己手机的人工智能助手，让你可以放下自己的手机",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "609f0318ed705b2a",
+      "title": "Excalideo — The video editor for humans and AI agents",
+      "url": "https://www.producthunt.com/products/excalideo",
+      "source": "Product Hunt",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-11-30T23:47:54Z",
       "category": "智能体",
       "score": 45,
       "grade": "C",
@@ -4006,36 +3506,9 @@
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
-      "title_zh": "Finerd split — 用于在群聊中分摊费用的 AI 代理",
+      "title_zh": "Excalideo — 人类和人工智能代理的视频编辑器",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": []
-    },
-    {
-      "id": "71bef0b992468b5b",
-      "title": "Pictory — Make complete videos in Pictory, Claude, or ChatGPT",
-      "url": "https://www.producthunt.com/products/pictory",
-      "source": "Product Hunt",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-11-27T17:12:04Z",
-      "category": "模型",
-      "score": 45,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 45。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "Product Hunt"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "Pictory — 在 Pictory、Claude 或 ChatGPT 中制作完整的视频",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "claude",
-        "gpt"
-      ]
     },
     {
       "id": "85e47d83fa17f09e",
@@ -4062,6 +3535,30 @@
       "ai_matched_keywords": [
         "mcp"
       ]
+    },
+    {
+      "id": "b4c668c5b32f7ee9",
+      "title": "Writer Mode — A calm, accessible workspace for writing, research & AI",
+      "url": "https://www.producthunt.com/products/writer-mode",
+      "source": "Product Hunt",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-04T02:05:02Z",
+      "category": "产品",
+      "score": 45,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；产品 方向；综合评分 45。",
+      "topic_angle": "关注产品定位、用户价值与竞品差异。",
+      "source_names": [
+        "Product Hunt"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "作家模式——一个平静、方便的写作、研究和人工智能工作空间",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
     },
     {
       "id": "64c5c6be3f97b0c8",
@@ -4110,6 +3607,129 @@
       "importance_label": "",
       "importance_breakdown": {},
       "title_zh": "Furl — 收回您的开发工具和 AI 代理留下的空间",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "71bef0b992468b5b",
+      "title": "Pictory — Make complete videos in Pictory, Claude, or ChatGPT",
+      "url": "https://www.producthunt.com/products/pictory",
+      "source": "Product Hunt",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-11-27T17:12:04Z",
+      "category": "模型",
+      "score": 45,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 45。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "Product Hunt"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "Pictory — 在 Pictory、Claude 或 ChatGPT 中制作完整的视频",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "claude",
+        "gpt"
+      ]
+    },
+    {
+      "id": "306f61e96e1a33c1",
+      "title": "Otari by Mozilla AI — Every model and tool your agents need",
+      "url": "https://www.producthunt.com/products/mozilla-ai",
+      "source": "Product Hunt",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-07-02T13:33:06Z",
+      "category": "智能体",
+      "score": 45,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 45。",
+      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "source_names": [
+        "Product Hunt"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "Otari by Mozilla AI — 您的代理所需的每个模型和工具",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "00cef294838af6b5",
+      "title": "finerd split — An AI agent for splitting expenses in your group chat",
+      "url": "https://www.producthunt.com/products/finerd-split",
+      "source": "Product Hunt",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-11-27T10:48:43Z",
+      "category": "智能体",
+      "score": 45,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 45。",
+      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "source_names": [
+        "Product Hunt"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "Finerd split — 用于在群聊中分摊费用的 AI 代理",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "52efed3d4330014d",
+      "title": "SoduWork — AI that works for every role",
+      "url": "https://www.producthunt.com/products/soduwork",
+      "source": "Product Hunt",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-11-03T11:31:14Z",
+      "category": "产品",
+      "score": 45,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；产品 方向；综合评分 45。",
+      "topic_angle": "关注产品定位、用户价值与竞品差异。",
+      "source_names": [
+        "Product Hunt"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "SoduWork——适用于各种角色的人工智能",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "d99a90d5fe8765ad",
+      "title": "Google Search Console AI Insights — Track your website's visibility in Google AI Search",
+      "url": "https://www.producthunt.com/products/google",
+      "source": "Product Hunt",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-02T17:19:13Z",
+      "category": "产品",
+      "score": 45,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；产品 方向；综合评分 45。",
+      "topic_angle": "关注产品定位、用户价值与竞品差异。",
+      "source_names": [
+        "Product Hunt"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "Google Search Console AI Insights — 跟踪您的网站在 Google AI 搜索中的可见度",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": []
     },
@@ -4211,183 +3831,6 @@
       "importance_label": "",
       "importance_breakdown": {},
       "title_zh": "AI 移动测试 — QA 代理在每次发布之前测试和验证您的应用程序",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "d99a90d5fe8765ad",
-      "title": "Google Search Console AI Insights — Track your website's visibility in Google AI Search",
-      "url": "https://www.producthunt.com/products/google",
-      "source": "Product Hunt",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-02T17:19:13Z",
-      "category": "产品",
-      "score": 45,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；产品 方向；综合评分 45。",
-      "topic_angle": "关注产品定位、用户价值与竞品差异。",
-      "source_names": [
-        "Product Hunt"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "Google Search Console AI Insights — 跟踪您的网站在 Google AI 搜索中的可见度",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "cf519e187d09faa0",
-      "title": "Ripply Notes — Sticky notes for your ChatGPT, Claude and Gemini chats",
-      "url": "https://www.producthunt.com/products/ripply-notes",
-      "source": "Product Hunt",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-03T16:59:03Z",
-      "category": "模型",
-      "score": 45,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 45。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "Product Hunt"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "Ripply Notes — ChatGPT、Claude 和 Gemini 聊天的便笺",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "claude",
-        "gemini",
-        "gpt"
-      ]
-    },
-    {
-      "id": "bb51741bcb5c485f",
-      "title": "Chrupio — Records Slack huddles, knows voices, runs on Claude Code",
-      "url": "https://www.producthunt.com/products/chrupio",
-      "source": "Product Hunt",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-03T18:06:51Z",
-      "category": "AI 编程",
-      "score": 45,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；AI 编程 方向；综合评分 45。",
-      "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
-      "source_names": [
-        "Product Hunt"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "Chrupio — 记录 Slack 会议、识别声音、在 Claude Code 上运行",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "claude"
-      ]
-    },
-    {
-      "id": "f89fb0509e218524",
-      "title": "Propello — Turn Claude / Codex sub into an app builder like lovable",
-      "url": "https://www.producthunt.com/products/propello-2",
-      "source": "Product Hunt",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-04T07:39:28Z",
-      "category": "AI 编程",
-      "score": 45,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；AI 编程 方向；综合评分 45。",
-      "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
-      "source_names": [
-        "Product Hunt"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "Propello — 将 Claude / Codex sub 变成像 lovable 一样的应用程序构建器",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "claude",
-        "codex"
-      ]
-    },
-    {
-      "id": "578c7feacc99afe4",
-      "title": "Trotta Mail — Email for AI agents, screened before they read it",
-      "url": "https://www.producthunt.com/products/trotta",
-      "source": "Product Hunt",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-03T18:54:33Z",
-      "category": "智能体",
-      "score": 45,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 45。",
-      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
-      "source_names": [
-        "Product Hunt"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "Trotta Mail——人工智能代理的电子邮件，在他们阅读之前经过筛选",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "84fc070ab2c75e70",
-      "title": "Wiro AI — AI agents with their own computer do the work you outsource",
-      "url": "https://www.producthunt.com/products/wiro-ai",
-      "source": "Product Hunt",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-11-21T02:07:31Z",
-      "category": "智能体",
-      "score": 45,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 45。",
-      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
-      "source_names": [
-        "Product Hunt"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "Wiro AI — 人工智能代理拥有自己的计算机来完成您外包的工作",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "3aa632e7ade2fe7a",
-      "title": "1send — Let your app, or your AI agent, send email in one call",
-      "url": "https://www.producthunt.com/products/1send",
-      "source": "Product Hunt",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-03T22:13:06Z",
-      "category": "智能体",
-      "score": 45,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 45。",
-      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
-      "source_names": [
-        "Product Hunt"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "1send — 让您的应用程序或 AI 代理一次调用即可发送电子邮件",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": []
     }
