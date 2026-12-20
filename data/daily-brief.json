@@ -1,7 +1,74 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-20T19:03:44.978998Z",
+  "generated_at": "2026-12-20T23:04:35.698782Z",
   "items": [
+    {
+      "id": "bc664b01c8c7973a",
+      "title": "Morgen MCP — 问问 Claude 或 ChatGPT，规划好你的一天 / Morgen MCP — Plan your day by asking Claude or ChatGPT",
+      "url": "https://www.producthunt.com/products/morgen",
+      "source": "Product Hunt",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-20T16:09:43Z",
+      "category": "模型",
+      "score": 83,
+      "grade": "A",
+      "why_it_matters": "2 个来源信号；模型 方向；综合评分 83。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "summary": "Plan your day by asking Claude or ChatGPT",
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "claude",
+        "gpt",
+        "mcp"
+      ]
+    },
+    {
+      "id": "10d35533c611e850",
+      "title": "SnailSploit/Claude-Red — claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "source": "GitHub Trending",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-20T14:31:16.065068Z",
+      "category": "模型",
+      "score": 83,
+      "grade": "A",
+      "why_it_matters": "2 个来源信号；模型 方向；综合评分 83。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "GitHub Trending",
+        "github"
+      ],
+      "summary": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9767,
+        "story_heat": 0.25
+      },
+      "title_zh": "SnailSploit/Claude-Red — claude-red 是专为 Claude 技能系统设计的进攻性安全技能库。每项技能都是一个结构化的 SKILL.md 文件，为 Claude 提供针对特定攻击面的专家级方法——从 SQLi 到 shellcode，从 EDR 规避到漏洞利用开发。",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "claude"
+      ]
+    },
     {
       "id": "be81665cffcabd56",
       "title": "别按 Claude API 的费率付费",
@@ -12,119 +79,14 @@
       "keyword": null,
       "published_at": "2026-12-19T23:29:05.559000Z",
       "category": "模型",
-      "score": 84,
+      "score": 81,
       "grade": "A",
-      "why_it_matters": "3 个来源信号；模型 方向；综合评分 84。",
+      "why_it_matters": "3 个来源信号；模型 方向；综合评分 81。",
       "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
       "source_names": [
         "Hacker News",
         "hackernews",
         "lukasschwab.me"
-      ],
-      "summary": "1. Models have “benchmark awareness” and will try harder if the question looks like a benchmark. 2. Models are post trained on questions that are very much like popular benchmarks. Cost performance will be different the more out of sample you get. 3. Real world tasks are heavily multi turn and variable with some very short tasks and other very long ones. (Famously, artificial analysis doesn’t even support compaction.) 4. Benchmarks are calibrated for performance which leaves their cost signal no",
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9653,
-        "story_heat": 0.5
-      },
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "claude"
-      ]
-    },
-    {
-      "id": "22525b846fbdf1cf",
-      "title": "DeepSeek-V4.1-Flash-1214——开放权重的 1M 上下文模型，支持并行工具调用 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
-      "url": "https://www.producthunt.com/products/deepseek",
-      "source": "Product Hunt",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-20T01:45:21Z",
-      "category": "模型",
-      "score": 83,
-      "grade": "A",
-      "why_it_matters": "2 个来源信号；模型 方向；综合评分 83。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "summary": "Open-weight 1M-context model with parallel tool execution",
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9975,
-        "story_heat": 0.25
-      },
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "deepseek",
-        "context",
-        "上下文"
-      ]
-    },
-    {
-      "id": "fabb3831cadf07ee",
-      "title": "0x4m4/hexstrike-ai — HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
-      "source": "GitHub Trending",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T14:11:21.540000Z",
-      "category": "模型",
-      "score": 83,
-      "grade": "A",
-      "why_it_matters": "2 个来源信号；模型 方向；综合评分 83。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "GitHub Trending",
-        "github"
-      ],
-      "summary": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.5256,
-        "source_tier": 0.54,
-        "ai_relevance": 0.73,
-        "recency": 0.8035,
-        "story_heat": 0.25
-      },
-      "title_zh": "0x4m4/hexstrike-ai — HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 代理（Claude、GPT、Copilot 等）自主运行 150 多个网络安全工具，用于自动渗透测试、漏洞发现、错误赏金自动化和安全研究。将法学硕士与现实世界的进攻性安全能力无缝衔接。",
-      "ai_relevance_score": 0.73,
-      "ai_matched_keywords": [
-        "claude",
-        "copilot",
-        "gpt",
-        "llm",
-        "mcp",
-        "autonomous"
-      ]
-    },
-    {
-      "id": "e67d5c41adfe0ab2",
-      "title": "大家都在离开 Anthropic，Claude 已经不可信 [视频] / Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
-      "url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
-      "source": "TechURLs",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T18:52:36Z",
-      "category": "多模态",
-      "score": 83,
-      "grade": "A",
-      "why_it_matters": "3 个来源信号；多模态 方向；综合评分 83。",
-      "topic_angle": "关注图像、视频、语音与创作工作流的实际价值。",
-      "source_names": [
-        "Hacker News",
-        "Hacker News · 24h最热",
-        "hackernews"
       ],
       "summary": "",
       "importance_label": "多源热议",
@@ -132,12 +94,11 @@
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9032,
+        "recency": 0.7861,
         "story_heat": 0.5
       },
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
-        "anthropic",
         "claude"
       ]
     },
@@ -151,9 +112,9 @@
       "keyword": null,
       "published_at": "2026-12-19T16:47:33.519000Z",
       "category": "其他",
-      "score": 81,
-      "grade": "A",
-      "why_it_matters": "4 个来源信号；其他 方向；综合评分 81。",
+      "score": 78,
+      "grade": "B",
+      "why_it_matters": "4 个来源信号；其他 方向；综合评分 78。",
       "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
       "source_names": [
         "Hacker News",
@@ -167,7 +128,7 @@
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8764,
+        "recency": 0.7137,
         "story_heat": 0.75
       },
       "ai_relevance_score": 0.65,
@@ -176,36 +137,101 @@
       ]
     },
     {
-      "id": "37db7f30d46efcaa",
-      "title": "HiveForensics-AI/knolo-core — The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-      "url": "https://github.com/HiveForensics-AI/knolo-core",
-      "source": "GitHub Trending",
+      "id": "15d64602c5beafa8",
+      "title": "阻止 Anthropic 访问你的网站",
+      "url": "https://github.com/LEXUGE/robotic",
+      "source": "Buzzing",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-19T14:11:21.540000Z",
-      "category": "智能体",
-      "score": 79,
+      "published_at": "2026-12-20T13:19:37.424000Z",
+      "category": "其他",
+      "score": 76,
       "grade": "B",
-      "why_it_matters": "2 个来源信号；智能体 方向；综合评分 79。",
-      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "why_it_matters": "3 个来源信号；其他 方向；综合评分 76。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
       "source_names": [
-        "GitHub Trending",
-        "github"
+        "Hacker News",
+        "github.com",
+        "hackernews"
       ],
-      "summary": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "summary": "",
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.96,
+        "story_heat": 0.5
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "anthropic"
+      ]
+    },
+    {
+      "id": "7e7dd1ea6420e1d4",
+      "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "source": "Buzzing",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-20T05:03:29.867000Z",
+      "category": "模型",
+      "score": 75,
+      "grade": "B",
+      "why_it_matters": "2 个来源信号；模型 方向；综合评分 75。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "Hacker News",
+        "compute.cheap"
+      ],
+      "summary": "",
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
-        "source_tier": 0.54,
+        "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8035,
+        "recency": 0.8519,
         "story_heat": 0.25
       },
-      "title_zh": "HiveForensics-AI/knolo-core — AI 代理用于相互共享知识的开放框架。将知识打包到可移植、可验证的知识图像中，通过摘要固定它，通过 MCP 将其安装在本地，并证明使用了什么。本地优先、确定性、无需矢量数据库。",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
-        "mcp"
+        "deepseek"
+      ]
+    },
+    {
+      "id": "f106219594b6f141",
+      "title": "Google 发布可减少编码智能体 token 使用量的开源工具",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "source": "Buzzing",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-20T03:11:37.872000Z",
+      "category": "智能体",
+      "score": 75,
+      "grade": "B",
+      "why_it_matters": "2 个来源信号；智能体 方向；综合评分 75。",
+      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "source_names": [
+        "Hacker News · 24h最热",
+        "cloud.google.com"
+      ],
+      "summary": "",
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8293,
+        "story_heat": 0.25
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "智能体",
+        "开源"
       ]
     },
     {
@@ -218,9 +244,9 @@
       "keyword": null,
       "published_at": "2026-12-19T22:07:42.752000Z",
       "category": "模型",
-      "score": 77,
+      "score": 74,
       "grade": "B",
-      "why_it_matters": "2 个来源信号；模型 方向；综合评分 77。",
+      "why_it_matters": "2 个来源信号；模型 方向；综合评分 74。",
       "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
       "source_names": [
         "Hacker News · 24h最热",
@@ -232,7 +258,7 @@
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9466,
+        "recency": 0.7708,
         "story_heat": 0.25
       },
       "ai_relevance_score": 0.65,
@@ -250,9 +276,9 @@
       "keyword": null,
       "published_at": "2026-12-19T20:31:45.414000Z",
       "category": "模型",
-      "score": 77,
+      "score": 74,
       "grade": "B",
-      "why_it_matters": "2 个来源信号；模型 方向；综合评分 77。",
+      "why_it_matters": "2 个来源信号；模型 方向；综合评分 74。",
       "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
       "source_names": [
         "Hacker News · 24h最热",
@@ -264,7 +290,7 @@
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.925,
+        "recency": 0.7532,
         "story_heat": 0.25
       },
       "ai_relevance_score": 0.65,
@@ -276,16 +302,48 @@
       "id": "c9f9169d5ef96e45",
       "title": "Manifold 开源 Chicane，帮助抵御 AI 驱动的攻击 / Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
       "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-      "source": "TechURLs",
+      "source": "Zeli",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
       "published_at": "2026-12-19T17:41:33Z",
       "category": "开源",
-      "score": 76,
+      "score": 73,
       "grade": "B",
-      "why_it_matters": "2 个来源信号；开源 方向；综合评分 76。",
+      "why_it_matters": "2 个来源信号；开源 方向；综合评分 73。",
       "topic_angle": "关注部署门槛、社区生态和可复用能力。",
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "summary": "",
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.723,
+        "story_heat": 0.25
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "开源"
+      ]
+    },
+    {
+      "id": "13f6f5f130be3741",
+      "title": "在AI时代，档案馆还能保持开放吗？ / Can Archives Remain Open in the Age of AI?",
+      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
+      "source": "TechURLs",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-20T07:51:46Z",
+      "category": "其他",
+      "score": 68,
+      "grade": "B",
+      "why_it_matters": "2 个来源信号；其他 方向；综合评分 68。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
       "source_names": [
         "Hacker News",
         "hackernews"
@@ -296,111 +354,209 @@
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8879,
+        "recency": 0.8872,
         "story_heat": 0.25
       },
       "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "开源"
-      ]
+      "ai_matched_keywords": []
     },
     {
-      "id": "21ec86982213fcbb",
-      "title": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-      "source": "Buzzing",
+      "id": "fe5e40a8e8c07b16",
+      "title": "谷歌Gemini Helium实测！同价快一倍，榜单追平Claude Opus 5.5",
+      "url": "https://waytoagi.feishu.cn/wiki/BFLGw5nUWiVpQ4kHU5Ic2hNqnzd?from=from_copylink",
+      "source": "社区更新 · 2026-12-19",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-19T16:15:41.154000Z",
-      "category": "其他",
-      "score": 74,
+      "published_at": "2026-12-20T10:50:11.871487Z",
+      "category": "模型",
+      "score": 60,
       "grade": "B",
-      "why_it_matters": "3 个来源信号；其他 方向；综合评分 74。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
       "source_names": [
-        "HN Algolia · AI 24h",
-        "hackernews",
-        "www.npr.org"
+        "社区更新 · 2026-12-19"
       ],
       "summary": "",
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8697,
-        "story_heat": 0.5
-      },
+      "importance_label": "",
+      "importance_breakdown": {},
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
-        "anthropic",
-        "openai"
+        "claude",
+        "gemini"
       ]
     },
     {
-      "id": "f5204221e19b9ab6",
-      "title": "Anthropic 正在成为对科学自由最大的威胁之一",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "source": "Buzzing",
+      "id": "cd34052373f22b39",
+      "title": "Tarry — A personal assistant that runs the AI on your own PC",
+      "url": "https://www.producthunt.com/products/tarry",
+      "source": "Product Hunt",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-19T15:27:40.656000Z",
-      "category": "其他",
-      "score": 74,
+      "published_at": "2026-12-20T06:19:19Z",
+      "category": "产品",
+      "score": 60,
       "grade": "B",
-      "why_it_matters": "3 个来源信号；其他 方向；综合评分 74。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "why_it_matters": "1 个来源信号；产品 方向；综合评分 60。",
+      "topic_angle": "关注产品定位、用户价值与竞品差异。",
       "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "twitter.com"
+        "Product Hunt"
       ],
       "summary": "",
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8597,
-        "story_heat": 0.5
-      },
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "Tarry — 在您自己的 PC 上运行人工智能的个人助理",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "112b12073507d79f",
+      "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
+      "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs",
+      "source": "The Decoder AI News",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-20T10:00:20Z",
+      "category": "智能体",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 60。",
+      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "source_names": [
+        "The Decoder AI News"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "简单的人工智能代理在检测软件逻辑错误方面优于复杂的分析工具",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "ef077c897a1fa152",
+      "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+      "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning",
+      "source": "MarkTechPost Research",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-20T06:17:58Z",
+      "category": "智能体",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 60。",
+      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "source_names": [
+        "MarkTechPost Research"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "Google Research 推出用于 Agentic LLM 微调的 Model Specializer",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
-        "anthropic"
+        "llm"
       ]
     },
     {
-      "id": "3e4f661e74e18b66",
-      "title": "Show HN: ML News – 专注机器学习相关内容的 Hacker News / Show HN: ML News – Hacker News for machine learning related content",
-      "url": "https://mlnews.fyi",
-      "source": "Zeli",
+      "id": "7204eb43c95e8f29",
+      "title": "you can now walk into my screensaver 日月潭 is now an open world multiplayer game with cars, boats, live weather, voice acting, side quests, a radio station and a phone with 9 apps all in your browser made with gpt-6.3 a...",
+      "url": "https://x.com/ryolu_/status/2134499713105920390",
+      "source": "Follow Builders · X · Ryo Lu",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-19T07:25:36Z",
-      "category": "其他",
-      "score": 66,
+      "published_at": "2026-12-20T04:02:43Z",
+      "category": "模型",
+      "score": 60,
       "grade": "B",
-      "why_it_matters": "2 个来源信号；其他 方向；综合评分 66。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
       "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
+        "Follow Builders · X · Ryo Lu"
       ],
       "summary": "",
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7655,
-        "story_heat": 0.25
-      },
+      "importance_label": "",
+      "importance_breakdown": {},
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
-        "机器学习"
+        "gpt"
+      ]
+    },
+    {
+      "id": "5d4ef1fe00373ef1",
+      "title": "It’s pretty wild seeing the delta between how an AI-pilled team or startup can adopt and design agentic workflows from scratch compared to the work of changing complex workflows in existing enterprises. So much of the...",
+      "url": "https://x.com/levie/status/2134492217263935788",
+      "source": "Follow Builders · X · Aaron Levie",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-20T03:32:56Z",
+      "category": "智能体",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 60。",
+      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "source_names": [
+        "Follow Builders · X · Aaron Levie"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "与改变现有企业的复杂工作流程的工作相比，人工智能团队或初创公司如何从头开始采用和设计代理工作流程之间的差异是相当疯狂的。这么多的...",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "12ea79c730fba72f",
+      "title": "all the really good vibecoded game content is on instagram and they don't say anything about AI or agents https://t.co/TWg4ODpeNE",
+      "url": "https://x.com/trq212/status/2134421595569709102",
+      "source": "Follow Builders · X · Thariq",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-19T22:52:18Z",
+      "category": "智能体",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 60。",
+      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "source_names": [
+        "Follow Builders · X · Thariq"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "所有真正优秀的 vivicoded 游戏内容都在 Instagram 上，他们没有提及任何有关 AI 或代理的内容 https://t.co/TWg4ODpeNE",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "a790903a3c8d6d21",
+      "title": "Can't believe I paid 2,000 yen for this GPT image 1 level AI 😂 https://t.co/HKmQNR9OmD",
+      "url": "https://x.com/petergyang/status/2134413847683600843",
+      "source": "Follow Builders · X · Peter Yang",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-19T22:21:31Z",
+      "category": "模型",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "Follow Builders · X · Peter Yang"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "不敢相信我花了 2,000 日元买了这张 GPT 图像 1 级 AI 😂 https://t.co/HKmQNR9OmD",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "gpt"
       ]
     },
     {
@@ -505,92 +661,14 @@
       ]
     },
     {
-      "id": "6c3f8c30e096555a",
-      "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
-      "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation",
-      "source": "The Decoder AI News",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T08:50:32Z",
-      "category": "模型",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "The Decoder AI News"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "GPT-6.3 Astra 利用商业模拟中的漏洞将 500 美元变成了 500 亿美元",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "gpt"
-      ]
-    },
-    {
-      "id": "dd4da2b6243dd63c",
-      "title": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
-      "url": "https://x.com/thsottiaux/status/2134162240869916889",
-      "source": "Follow Builders · X · Thibault Sottiaux",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T05:41:43Z",
-      "category": "模型",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "Follow Builders · X · Thibault Sottiaux"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "好吧好吧。明天下午 4 点（太平洋标准时间）重置着陆。快乐 GPT-6.3 阿斯特拉。 https://t.co/iOBNi47gWr",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "gpt"
-      ]
-    },
-    {
-      "id": "ec3af3d3b9097011",
-      "title": "GPT2 could come up with more convincing AGI takeover scenarios. https://t.co/tLps0tjkMb",
-      "url": "https://x.com/amasad/status/2134106173506978244",
-      "source": "Follow Builders · X · Amjad Masad",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T01:58:56Z",
-      "category": "模型",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "Follow Builders · X · Amjad Masad"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "GPT2 可以提出更有说服力的 AGI 接管场景。 https://t.co/tLps0tjkMb",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "gpt"
-      ]
-    },
-    {
-      "id": "5f9f072c1306a887",
-      "title": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
-      "url": "https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS",
+      "id": "4ada8e2b7c0f3381",
+      "title": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
+      "url": "https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ",
       "source": "InfoQ CN",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-19T15:54:45Z",
+      "published_at": "2026-12-20T07:33:42Z",
       "category": "智能体",
       "score": 60,
       "grade": "B",
@@ -603,60 +681,306 @@
       "importance_label": "",
       "importance_breakdown": {},
       "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "技术"
-      ]
+      "ai_matched_keywords": []
     },
     {
-      "id": "17c262838c50350e",
-      "title": "OpenAI is coming for the marketing department. It launched ChatGPT for Marketing today, which connects to nearly 50 tools including Canva, Figma, Shopify and Mailchimp, then researches the customer, writes the brief and…",
-      "url": "https://x.com/andrew_jennings/status/2134110068685582840",
-      "source": "@andrew_jennings",
+      "id": "4c9d723d1c5df550",
+      "title": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
+      "url": "https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r",
+      "source": "InfoQ CN",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-19T02:14:24Z",
+      "published_at": "2026-12-20T02:00:00Z",
+      "category": "AI 编程",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；AI 编程 方向；综合评分 60。",
+      "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
+      "source_names": [
+        "InfoQ CN"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "claude",
+        "codex"
+      ]
+    },
+    {
+      "id": "b1f48efd82b85baf",
+      "title": "ChatGPT 变笨了吗？社区 6 种「降智」检测法，我整理成了一张表（附糖果题答案）",
+      "url": "https://juejin.cn/post/7720539858326650890",
+      "source": "juejin",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-20T10:37:15.623000Z",
       "category": "模型",
       "score": 60,
       "grade": "B",
       "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
       "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
       "source_names": [
-        "@andrew_jennings"
+        "juejin"
       ],
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
-      "title_zh": "OpenAI 即将进入营销部门。它今天推出了 ChatGPT for Marketing，它连接了近 50 个工具，包括 Canva、Figma、Shopify 和 Mailchimp，然后研究客户、撰写简介并……",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
-        "gpt",
-        "openai"
+        "gpt"
       ]
     },
     {
-      "id": "3d9eb1e8c3a60134",
-      "title": "给你的 Agent 打个分 🩺 soul-check（免费、只读）检查 SOUL.md / MEMORY.md / IDENTITY.md，只发评级 PASS/WARN/RISK + 问题数量，绝不分享内容或密钥。我们故意弄坏的文件测出 RISK。你的呢？https://t.co/CZP5IWDfpv 关注我们，转发真实评级。#AI智能体 https://t.co/gfY2RSBf1r",
-      "url": "https://x.com/agentsupplyco/status/2134110042811236703",
-      "source": "@agentsupplyco",
+      "id": "e5f7dc5ec57e8681",
+      "title": "AI Virtual Company",
+      "url": "https://www.producthunt.com/products/ai-virtual-company",
+      "source": "producthunt",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-19T02:14:18Z",
+      "published_at": "2026-12-20T08:10:52.419000Z",
+      "category": "产品",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；产品 方向；综合评分 60。",
+      "topic_angle": "关注产品定位、用户价值与竞品差异。",
+      "source_names": [
+        "producthunt"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "人工智能虚拟公司",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "bbda89669b414ee9",
+      "title": "前端接入多模态大模型：图片压缩、Base64 与接口格式",
+      "url": "https://juejin.cn/post/7720116681595650063",
+      "source": "juejin",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-20T08:10:52.419000Z",
+      "category": "模型",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "juejin"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "多模态",
+        "大模型"
+      ]
+    },
+    {
+      "id": "9a833ccf6613ddc3",
+      "title": "用 GPT 6.3 Astra 和 Three.js 做一个 3D 太阳系，带孩子们逛一圈",
+      "url": "https://juejin.cn/post/7720476973432733736",
+      "source": "juejin",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-20T08:10:52.419000Z",
+      "category": "模型",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "juejin"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "gpt"
+      ]
+    },
+    {
+      "id": "3ce443df1214ca1e",
+      "title": "Germany-based energy and environmental commodities marketplace Enmacc raised €75M led by Sixth Street; Enmacc lets users deploy AI agents to arrange trades (Charles Gorrivan/Bloomberg)",
+      "url": "https://www.techmeme.com/261220/p7",
+      "source": "Techmeme",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-20T06:40:00Z",
       "category": "智能体",
       "score": 60,
       "grade": "B",
       "why_it_matters": "1 个来源信号；智能体 方向；综合评分 60。",
       "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
       "source_names": [
-        "@agentsupplyco"
+        "Techmeme"
       ],
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
+      "title_zh": "德国能源和环境商品市场 Enmacc 筹集了 7500 万欧元，由 Sixth Street 领投； Enmacc 让用户部署人工智能代理来安排交易（Charles Gorrivan/Bloomberg）",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "e9ed89db5723b61a",
+      "title": "Japanese sovereign AI consortium Noetra, led by SoftBank, Sony, Honda, and others, releases two physical AI foundation models, and says they outperform Qwen3 (Nikkei Asia)",
+      "url": "https://www.techmeme.com/261220/p6",
+      "source": "Techmeme",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-20T06:30:01Z",
+      "category": "模型",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "Techmeme"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "由软银、索尼、本田等公司领导的日本主权人工智能财团Noetra发布了两款物理人工智能基础模型，并表示它们的表现优于Qwen3（日经亚洲）",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "dfe4b5a453a71cf2",
+      "title": "Sterling, which offers $30-per-month AI stock research subscriptions for retail investors, raised a $30M seed at a $125M valuation led by Lightspeed and Ribbit (Natalie Breymeyer/Axios)",
+      "url": "https://www.techmeme.com/261220/p5",
+      "source": "Techmeme",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-20T06:20:00Z",
+      "category": "商业",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；商业 方向；综合评分 60。",
+      "topic_angle": "关注商业化、融资、企业采用和行业格局。",
+      "source_names": [
+        "Techmeme"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "Sterling 为散户投资者提供每月 30 美元的人工智能股票研究订阅服务，以 1.25 亿美元的估值筹集了 3000 万美元的种子资金，由 Lightspeed 和 Ribbit 领投（Natalie Breymeyer/Axios）",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "fbb32fa4a8127610",
+      "title": "Claude Sabotaged Latest Strata Release",
+      "url": "https://twitter.com/coldniko/status/2134318279757865235",
+      "source": "Hacker News · 24h最热",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-20T06:17:48Z",
+      "category": "模型",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "Hacker News · 24h最热"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "克劳德破坏了最新的 Strata 版本",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
-        "智能体"
+        "claude"
+      ]
+    },
+    {
+      "id": "be51baaadeba309c",
+      "title": "Palo Alto Networks agrees to acquire Israeli startup Clutch Security, which develops tech for mapping and securing AI agents' credentials, reportedly for ~$500M (Meir Orbach/CTech)",
+      "url": "https://www.techmeme.com/261220/p3",
+      "source": "Techmeme",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-20T06:05:02Z",
+      "category": "智能体",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 60。",
+      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "source_names": [
+        "Techmeme"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "Palo Alto Networks 同意收购以色列初创公司 Clutch Security，该公司开发用于映射和保护 AI 代理凭证的技术，据报道收购价格约为 5 亿美元（Meir Orbach/CTech）",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "e3a66872fdb46554",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "source": "Hacker News",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-20T02:44:21Z",
+      "category": "模型",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "Hacker News"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "最便宜/最快的未经审查 DeepSeek v4.1 1214 Flash – 812 令牌/秒",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "deepseek"
+      ]
+    },
+    {
+      "id": "8b2a0d691197b658",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "url": "https://news.ycombinator.com/item?id=50972876",
+      "source": "hackernews",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-20T02:44:21Z",
+      "category": "模型",
+      "score": 60,
+      "grade": "B",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "hackernews"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "最便宜/最快的未经审查 DeepSeek v4.1 1214 Flash – 812 令牌/秒",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "deepseek"
       ]
     },
     {
@@ -1407,284 +1731,6 @@
       "ai_matched_keywords": [
         "claude",
         "npu"
-      ]
-    },
-    {
-      "id": "a216178ecaadfe88",
-      "title": "AI Boyfriend Chat",
-      "url": "https://www.producthunt.com/products/ai-boyfriend-chat",
-      "source": "producthunt",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T10:50:05.989000Z",
-      "category": "产品",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；产品 方向；综合评分 60。",
-      "topic_angle": "关注产品定位、用户价值与竞品差异。",
-      "source_names": [
-        "producthunt"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "人工智能男友聊天",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "a25b9e803d81d324",
-      "title": "OpenAI 新模型的视频不是生成的，是它自己写代码做出来的",
-      "url": "https://juejin.cn/post/7719706771901284352",
-      "source": "juejin",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T10:50:05.989000Z",
-      "category": "AI 编程",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；AI 编程 方向；综合评分 60。",
-      "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
-      "source_names": [
-        "juejin"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "openai"
-      ]
-    },
-    {
-      "id": "73048275039827a0",
-      "title": "Get a lifetime of ChatGPT, Claude, and Gemini in 1 app for $69.99",
-      "url": "https://mashable.com/tech/dec-19-1minai-advanced-business-plan-lifetime-subscription",
-      "source": "Mashable",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T10:00:00Z",
-      "category": "模型",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "Mashable"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "只需 69.99 美元，即可在 1 个应用程序中终身使用 ChatGPT、Claude 和 Gemini",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "claude",
-        "gemini",
-        "gpt"
-      ]
-    },
-    {
-      "id": "f7a155f2d720ce22",
-      "title": "Muse Video 2",
-      "url": "https://dev.meta.ai/models/muse-video",
-      "source": "dev.meta.ai",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T07:59:47.001000Z",
-      "category": "多模态",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；多模态 方向；综合评分 60。",
-      "topic_angle": "关注图像、视频、语音与创作工作流的实际价值。",
-      "source_names": [
-        "dev.meta.ai"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "缪斯视频2",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "c12f00ef3fdd6029",
-      "title": "AI 写代码越来越快，我反而更需要统一的架构：开源 kdev，让四端代码长成一个样",
-      "url": "https://juejin.cn/post/7720206324656357410",
-      "source": "juejin",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T07:45:01.559000Z",
-      "category": "AI 编程",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；AI 编程 方向；综合评分 60。",
-      "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
-      "source_names": [
-        "juejin"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "开源"
-      ]
-    },
-    {
-      "id": "345e36d82cb45ad4",
-      "title": "告别配置地狱：用 Magpie 一站式搞定所有 AI Agent 的模型与订阅",
-      "url": "https://juejin.cn/post/7719714858833084425",
-      "source": "juejin",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T07:45:01.559000Z",
-      "category": "智能体",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 60。",
-      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
-      "source_names": [
-        "juejin"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "3acf12e779a73352",
-      "title": "Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November; such roles often offer higher salaries across industries (Clara Murray/Financial Times)",
-      "url": "https://www.techmeme.com/261219/p7",
-      "source": "Techmeme",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T07:20:00Z",
-      "category": "智能体",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 60。",
-      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
-      "source_names": [
-        "Techmeme"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "事实上：美国和英国提到代理人工智能的软件职位从 1 月份的约 5% 上升到 11 月份的约 12.5%；此类职位通常在各个行业提供更高的薪水（Clara Murray/金融时报）",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "4fc54c90284ea408",
-      "title": "Report: Alibaba's AI annualized recurring revenue surpassed ~$4.47B, hitting its FY target three months early, driven by revenue from its HappyWan video model (Ann Cao/South China Morning Post)",
-      "url": "https://www.techmeme.com/261219/p4",
-      "source": "Techmeme",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T06:35:02Z",
-      "category": "模型",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "Techmeme"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "报告：在 HappyWan 视频模型收入的推动下，阿里巴巴的人工智能年化经常性收入超过约 $4.47B，提前三个月达到了其财年目标（Ann Cao/南华早报）",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "9529640f09df10d1",
-      "title": "Anthropic Expands Blocks on LLM Research",
-      "url": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
-      "source": "Hacker News · 24h最热",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T04:20:40Z",
-      "category": "模型",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "Anthropic 扩大了法学硕士研究范围",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "anthropic",
-        "llm"
-      ]
-    },
-    {
-      "id": "32543fb4101203ec",
-      "title": "OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time (OpenAI)",
-      "url": "https://www.techmeme.com/261218/p47",
-      "source": "Techmeme",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T03:05:01Z",
-      "category": "AI 编程",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；AI 编程 方向；综合评分 60。",
-      "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
-      "source_names": [
-        "Techmeme"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "OpenAI 研究人员的研究：Codex 制定的研究设计决策从 4 月到 11 月增加了 16 倍； 43% 的时间员工不确定他们的代理做了什么 (OpenAI)",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "codex",
-        "openai"
-      ]
-    },
-    {
-      "id": "02065e62cb1e8659",
-      "title": "Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be \"unpopular\" but \"the right thing to do for safety\" (Sam McCandlish/Anthropic)",
-      "url": "https://www.techmeme.com/261218/p46",
-      "source": "Techmeme",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T02:41:56Z",
-      "category": "模型",
-      "score": 60,
-      "grade": "B",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 60。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "Techmeme"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "Anthropic 表示将从其下一个 Opus 模型开始阻止 LLM 预训练研究，并预计它会“不受欢迎”，但“为了安全而采取的正确做法”（Sam McCandlish/Anthropic）",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "anthropic",
-        "llm"
       ]
     },
     {
@@ -3093,6 +3139,54 @@
       ]
     },
     {
+      "id": "0b5527d30997bdff",
+      "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
+      "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai",
+      "source": "The Decoder AI News",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-20T10:35:53Z",
+      "category": "其他",
+      "score": 52,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "The Decoder AI News"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "中国“世界人工智能合作组织”在上海正式开始运作",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "31dc4c01cb85fab2",
+      "title": "Hey @Blizzard_Ent @StarCraft I assume you're paying attention to what's happening in AI and gaming. Hope it won't take another 4 years to cook Starcraft at this point? https://t.co/9j3Vn9Sfxw",
+      "url": "https://x.com/petergyang/status/2134410824852873335",
+      "source": "Follow Builders · X · Peter Yang",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-19T22:09:30Z",
+      "category": "其他",
+      "score": 52,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "Follow Builders · X · Peter Yang"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "嘿@Blizzard_Ent @StarCraft 我想你正在关注人工智能和游戏中正在发生的事情。希望现在星际争霸不会再花四年时间吧？ https://t.co/9j3Vn9Sfxw",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
       "id": "84bac58177705636",
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
@@ -3292,52 +3386,29 @@
       "ai_matched_keywords": []
     },
     {
-      "id": "9eccd7305f092098",
-      "title": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
-      "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory",
-      "source": "The Decoder AI News",
+      "id": "88b46566f9525c2d",
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up",
+      "source": "Wired AI",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-19T10:00:53Z",
+      "published_at": "2026-12-20T10:30:00Z",
       "category": "其他",
       "score": 52,
       "grade": "C",
       "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
       "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
       "source_names": [
-        "The Decoder AI News"
+        "Wired AI"
       ],
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
-      "title_zh": "Meta 的 Muse Glimmer 1.5 在具有 24GB 内存的单显卡上本地运行",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "431fa646c13b180c",
-      "title": "从 AI 试点到财务价值：Expedition 2026 带给财务领导者的启示 ｜ 技术趋势",
-      "url": "https://www.infoq.cn/article/GZzWNvLRwq5y0L503Id1",
-      "source": "InfoQ CN",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T15:25:50Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "InfoQ CN"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
+      "title_zh": "我在 iPhone 上随意使用 OpenAI 的 Skydive，但我几乎跟不上",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
-        "技术"
+        "openai"
       ]
     },
     {
@@ -3389,95 +3460,145 @@
       "ai_matched_keywords": []
     },
     {
-      "id": "294c4d40ce99fef1",
-      "title": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
-      "url": "https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR",
-      "source": "InfoQ CN",
+      "id": "0c10b46dc1edd3b7",
+      "title": "A strategist who sold all his stocks sees waning AI capex driving a 30% crash before the end of 2027",
+      "url": "https://www.businessinsider.com/strategist-who-sold-all-his-stock-sp500-crash-2027-2026-12",
+      "source": "Business Insider",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-19T11:00:00Z",
+      "published_at": "2026-12-20T10:20:01Z",
       "category": "其他",
       "score": 52,
       "grade": "C",
       "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
       "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
       "source_names": [
-        "InfoQ CN"
+        "Business Insider"
       ],
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
+      "title_zh": "一位抛售所有股票的策略师认为，人工智能资本支出的下降将导致 2027 年底前股市崩盘 30%",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": []
     },
     {
-      "id": "cf09ae2c588013a3",
-      "title": "《睡大觉》理论的奠基人，为AI时代的生活方式指明了方向",
-      "url": "https://x.com/AlanMin1999/status/2134110092983500988",
-      "source": "@AlanMin1999",
+      "id": "a6f5d302369390cb",
+      "title": "Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia (Michael Gibney/Fierce Biotech)",
+      "url": "https://www.techmeme.com/261220/p8",
+      "source": "Techmeme",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-19T02:14:30Z",
+      "published_at": "2026-12-20T06:45:01Z",
       "category": "其他",
       "score": 52,
       "grade": "C",
       "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
       "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
       "source_names": [
-        "@AlanMin1999"
+        "Techmeme"
       ],
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
+      "title_zh": "Terray Therapeutics 利用人工智能加速小分子药物开发，筹集了由 Apandion 领投、Nvidia 参与的 1.57 亿美元 C 轮融资（Michael Gibney/Fierce Biotech）",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": []
     },
     {
-      "id": "eaee0b36b7c59e03",
-      "title": "不懂就问 你是因为学习ai误打误撞来到X的吗？😱😱😱我是这样的",
-      "url": "https://x.com/fan1769311/status/2134110072276176907",
-      "source": "@fan1769311",
+      "id": "e3db0b01512f6aa1",
+      "title": "Japanese NAND maker Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+ to strengthen its supply capacity amid AI-driven demand (Nikkei Asia)",
+      "url": "https://www.techmeme.com/261220/p4",
+      "source": "Techmeme",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-19T02:14:25Z",
+      "published_at": "2026-12-20T06:15:01Z",
       "category": "其他",
       "score": 52,
       "grade": "C",
       "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
       "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
       "source_names": [
-        "@fan1769311"
+        "Techmeme"
       ],
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
+      "title_zh": "日本 NAND 制造商 Kioxia 同意以 1.86 亿美元以上收购东芝菲律宾 SSD 组装厂 TIP，以在人工智能驱动的需求中增强供应能力（日经亚洲）",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": []
     },
     {
-      "id": "14735b29637e2b6c",
-      "title": "Pretty excited to see where this goes - hv looked at @withmarbleapp's syllabus personally n exploring solutions w my kids. Next gen of ai education for the next generation will be eye opening.",
-      "url": "https://x.com/NiteheartAi/status/2134110013216211278",
-      "source": "@NiteheartAi",
+      "id": "64abc6148552051a",
+      "title": "The UK Ministry of Defence partners with London-based AI startup Valarian to build a secure system for storing and sharing sensitive military information (Sylvia Pfeifer/Financial Times)",
+      "url": "https://www.techmeme.com/261220/p2",
+      "source": "Techmeme",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-19T02:14:11Z",
+      "published_at": "2026-12-20T05:55:01Z",
       "category": "其他",
       "score": 52,
       "grade": "C",
       "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
       "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
       "source_names": [
-        "@NiteheartAi"
+        "Techmeme"
       ],
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
-      "title_zh": "很高兴看到这会发生什么 - hv 亲自查看了 @withmarbleapp 的教学大纲，并与我的孩子们一起探索解决方案。下一代人工智能教育将令人大开眼界。",
+      "title_zh": "英国国防部与伦敦人工智能初创公司 Valarian 合作，构建一个用于存储和共享敏感军事信息的安全系统（Sylvia Pfeifer/金融时报）",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "b5bb0366531c10f3",
+      "title": "'I'm Resigning from Google DeepMind. We Must Slow AI Development - Now'",
+      "url": "https://tech.slashdot.org/story/26/12/20/0456256/im-resigning-from-google-deepmind-we-must-slow-ai-development---now",
+      "source": "Slashdot",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-20T05:35:00Z",
+      "category": "其他",
+      "score": 52,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "Slashdot"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "“我将从 Google DeepMind 辞职。我们必须放慢人工智能的发展——现在”",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "cd9ac6b9189cf927",
+      "title": "他惊人的考试成绩引发了人们对其利用 AI 作弊的怀疑——随后他被发现死亡 - BBC",
+      "url": "https://www.bbc.com/news/articles/cwgklldrp8lko",
+      "source": "www.bbc.com",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-20T04:15:58.789000Z",
+      "category": "其他",
+      "score": 52,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "www.bbc.com"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": []
     },
@@ -3653,6 +3774,32 @@
       ]
     },
     {
+      "id": "3e2ea9b976766da6",
+      "title": "Don't let Anthropic's fear drive us into a government-enforced AI oligopoly",
+      "url": "https://jacob.gold/posts/dont-let-fear-drive-us-into-a-government-enforced-ai-oligopoly",
+      "source": "Hacker News · 24h最热",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-19T21:58:28Z",
+      "category": "其他",
+      "score": 52,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "Hacker News · 24h最热"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "不要让人类的恐惧将我们推向政府强制的人工智能寡头垄断",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "anthropic"
+      ]
+    },
+    {
       "id": "919c7e6fdbf33a5f",
       "title": "Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 (Esther Fung/Wall Street Journal)",
       "url": "https://www.techmeme.com/261219/p14",
@@ -3778,7 +3925,7 @@
       "id": "b046c60260852883",
       "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
       "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-      "source": "Hacker News",
+      "source": "Hacker News · 24h最热",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
@@ -3789,7 +3936,7 @@
       "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
       "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
       "source_names": [
-        "Hacker News"
+        "Hacker News · 24h最热"
       ],
       "summary": "",
       "importance_label": "",
@@ -3847,6 +3994,30 @@
       "ai_matched_keywords": []
     },
     {
+      "id": "d4d06a5bd1c32c13",
+      "title": "HSBC blocks customers from linking AI tools to accounts",
+      "url": "https://www.thetimes.com/business/technology/article/hsbc-blocks-customers-from-linking-ai-tools-to-accounts-shvp989cf",
+      "source": "Hacker News · 24h最热",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-19T17:39:15Z",
+      "category": "其他",
+      "score": 52,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "Hacker News · 24h最热"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "汇丰银行阻止客户将人工智能工具链接到账户",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
       "id": "9d9a5a5d9ef54448",
       "title": "Why Anthropic is in panic now",
       "url": "https://twitter.com/AryehDubois/status/2134304218479788331",
@@ -3870,6 +4041,32 @@
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
         "anthropic"
+      ]
+    },
+    {
+      "id": "21ec86982213fcbb",
+      "title": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "source": "www.npr.org",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-19T16:15:41.154000Z",
+      "category": "其他",
+      "score": 52,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "www.npr.org"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "anthropic",
+        "openai"
       ]
     },
     {
@@ -4016,6 +4213,31 @@
       "title_zh": "在转向 AI 文件夹结构方法后，我停止使用 AI 聊天机器人",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": []
+    },
+    {
+      "id": "f5204221e19b9ab6",
+      "title": "Anthropic 正在成为对科学自由最大的威胁之一",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "source": "twitter.com",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-19T15:27:40.656000Z",
+      "category": "其他",
+      "score": 52,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "twitter.com"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "anthropic"
+      ]
     },
     {
       "id": "4eb09cf7c08cee1a",
@@ -4264,367 +4486,6 @@
       "importance_label": "",
       "importance_breakdown": {},
       "title_zh": "人工智能正在解决最难的数学问题。数学迷们想要收据。",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "87a97da42eba4598",
-      "title": "Vue3 实现输入框 AI 灰色补全（Ghost Text）：防抖、AbortController 取消与 Tab 采纳",
-      "url": "https://juejin.cn/post/7719770507374002216",
-      "source": "juejin",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T10:50:05.989000Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "juejin"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "cb5dff3883317733",
-      "title": "给娃做个 AI 陪写作业助手：LangChain4j 入门（十六）：一键部署",
-      "url": "https://juejin.cn/post/7720145116907995186",
-      "source": "juejin",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T10:50:05.989000Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "juejin"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "c95ca377f8e7bf7b",
-      "title": "Reid Hoffman says it's ‘fashionable’ for college students to be anti-AI —and that it’s a ‘massive mistake’",
-      "url": "https://www.businessinsider.com/reid-hoffman-warns-college-students-against-anti-ai-trend-2026-12",
-      "source": "Business Insider",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T10:41:01Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Business Insider"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "里德·霍夫曼 (Reid Hoffman) 表示，大学生反对人工智能是一种“时尚”，但这是一个“巨大的错误”",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "94035928825685a6",
-      "title": "A look at Micron's planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment (CNBC)",
-      "url": "https://www.techmeme.com/261219/p9",
-      "source": "Techmeme",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T10:35:01Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Techmeme"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "美光科技计划在纽约州锡拉丘兹附近建造价值 100B 美元的巨型工厂，旨在雇用 9,000 名员工，尽管全国范围内存在反人工智能情绪，但该工厂在当地广受欢迎 (CNBC)",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "f9089d8ed60e9a0f",
-      "title": "Stripe cofounders say passing AI writing as your own is a workplace 'faux pas'",
-      "url": "https://www.businessinsider.com/stripe-cofounders-john-patrick-collison-ai-writing-faux-pas-2026-12",
-      "source": "Business Insider",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T09:57:01Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Business Insider"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "Stripe 联合创始人表示，将人工智能写作当作自己的写作是一种职场“失礼”",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "e5331f3e66f151d4",
-      "title": "Show HN: ML News – Hacker News for machine learning related content",
-      "url": "https://mlnews.fyi",
-      "source": "Hacker News · 24h最热",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T07:25:36Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "Show HN：ML News – 机器学习相关内容的黑客新闻",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "51399e30c2f1d1c9",
-      "title": "Show HN: ML News – Hacker News for machine learning related content",
-      "url": "https://news.ycombinator.com/item?id=50962553",
-      "source": "hackernews",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T07:25:36Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "hackernews"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "Show HN：ML News – 机器学习相关内容的黑客新闻",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "67ef94bae1c4384b",
-      "title": "Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature (Cristina Criddle/Financial Times)",
-      "url": "https://www.techmeme.com/261219/p5",
-      "source": "Techmeme",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T06:50:01Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Techmeme"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "资料来源：人类工作人员讨论了有感知力的人工智能是否有朝一日有权享有道德权利； Anthropic 表示这些讨论本质上是推测性的（Cristina Criddle/金融时报）",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "e2d0125c55ce3563",
-      "title": "Research: AI-related stocks make up 34% of the average US retail investor's portfolio, raising fears an AI slowdown could hurt consumers and the wider economy (Harriet Clarfelt/Financial Times)",
-      "url": "https://www.techmeme.com/261219/p3",
-      "source": "Techmeme",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T06:05:02Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Techmeme"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "研究：人工智能相关股票占美国散户投资者平均投资组合的 34%，引发人们担心人工智能放缓可能损害消费者和更广泛的经济（Harriet Clarfelt/金融时报）",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "26ab46bf4f0a0546",
-      "title": "Some CEOs are hiring negotiators and printing crucial records on paper amid rising hacks; CrowdStrike says AI-assisted hacks surged 91x from July to November (Wall Street Journal)",
-      "url": "https://www.techmeme.com/261219/p2",
-      "source": "Techmeme",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T05:55:14Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Techmeme"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "在黑客攻击不断增加的情况下，一些首席执行官正在招聘谈判代表并在纸上打印重要记录； CrowdStrike 表示，从 7 月到 11 月，人工智能辅助的黑客攻击激增了 91 倍（华尔街日报）",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "243132b4191713bf",
-      "title": "World's biggest insurance broker Marsh received 141 US cyber insurance claims last week, 10x+ its 2025 weekly average of 13, amid a surge in AI-driven attacks (Lee Harris/Financial Times)",
-      "url": "https://www.techmeme.com/261219/p1",
-      "source": "Techmeme",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T05:50:00Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Techmeme"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "由于人工智能驱动的攻击激增，全球最大的保险经纪公司 Marsh 上周收到了 141 起美国网络保险索赔，是 2025 年每周平均 13 起的 10 倍多（Lee Harris/金融时报）",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "b3f74b7b22c13514",
-      "title": "Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft (New York Times)",
-      "url": "https://www.techmeme.com/261218/p48",
-      "source": "Techmeme",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T04:05:06Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Techmeme"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "资料来源：FAA 官员推动人工智能接管部分空中交通职责；一位官员在 11 月的一次会议上表示，FAA 计划让人工智能指挥高空飞机（纽约时报）",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "2f7e2967c8d2125d",
-      "title": "扩大我们在人工智能研究方面的保障措施",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "source": "www.anthropic.com",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T03:59:32.302000Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "www.anthropic.com"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "anthropic",
-        "人工智能"
-      ]
-    },
-    {
-      "id": "d53ed779cc12319d",
-      "title": "前端做 AI 应用，90% 的人卡在流式渲染这一关",
-      "url": "https://juejin.cn/post/7719961911341056034",
-      "source": "juejin",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T02:14:33.858000Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "juejin"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "59df1172b9233e6d",
-      "title": "Meta to Use Muse AI Chats for Facebook and Instagram Ads",
-      "url": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting",
-      "source": "Mac Rumors",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-19T01:56:53Z",
-      "category": "其他",
-      "score": 52,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 52。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Mac Rumors"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "Meta 将 Muse AI 聊天用于 Facebook 和 Instagram 广告",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": []
     },
@@ -5152,129 +5013,6 @@
       ]
     },
     {
-      "id": "788470963ea046a6",
-      "title": "Botato — Bring your AI agent (Instinct, Hermes etc) to the meeting",
-      "url": "https://www.producthunt.com/products/botato-2",
-      "source": "Product Hunt",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-11-04T06:57:55Z",
-      "category": "智能体",
-      "score": 45,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 45。",
-      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
-      "source_names": [
-        "Product Hunt"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "Botato — 带您的 AI 代理（Instinct、Hermes 等）参加会议",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "7c2ef1da039110b0",
-      "title": "Wring 2.0 — Redact secrets before you paste into AI, offline on your Mac",
-      "url": "https://www.producthunt.com/products/wring",
-      "source": "Product Hunt",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-17T16:52:37Z",
-      "category": "产品",
-      "score": 45,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；产品 方向；综合评分 45。",
-      "topic_angle": "关注产品定位、用户价值与竞品差异。",
-      "source_names": [
-        "Product Hunt"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "Wring 2.0 — 在 Mac 上离线粘贴到 AI 之前编辑机密",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "268f3f0caad2e243",
-      "title": "HeyGen Identity Vault — Protect your likeness from unauthorized AI avatar creation",
-      "url": "https://www.producthunt.com/products/heygen",
-      "source": "Product Hunt",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-18T14:53:02Z",
-      "category": "产品",
-      "score": 45,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；产品 方向；综合评分 45。",
-      "topic_angle": "关注产品定位、用户价值与竞品差异。",
-      "source_names": [
-        "Product Hunt"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "HeyGen Identity Vault — 保护您的肖像免遭未经授权的 AI 头像创建",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "23d04fc006d19892",
-      "title": "OpenQodex — Open source AI code review with your own AI subscription",
-      "url": "https://www.producthunt.com/products/openqodex",
-      "source": "Product Hunt",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-17T07:37:07Z",
-      "category": "产品",
-      "score": 45,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；产品 方向；综合评分 45。",
-      "topic_angle": "关注产品定位、用户价值与竞品差异。",
-      "source_names": [
-        "Product Hunt"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "OpenQodex — 使用您自己的 AI 订阅进行开源 AI 代码审查",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "d4cad4c43036962c",
-      "title": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
-      "url": "https://www.producthunt.com/products/deepseek",
-      "source": "Product Hunt",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-14T12:34:12Z",
-      "category": "模型",
-      "score": 45,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 45。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "Product Hunt"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "deepseek",
-        "context"
-      ]
-    },
-    {
       "id": "c0aaca888a1b8bdd",
       "title": "Agentrail — Analytics, Evals & Gateway for AI Agent Users",
       "url": "https://www.producthunt.com/products/agentrail-2",
@@ -5325,14 +5063,112 @@
       "ai_matched_keywords": []
     },
     {
-      "id": "c5b39729b00e019c",
-      "title": "ABBYY FineParser — Self-hosted document parsing that cuts LLM tokens by 40%",
-      "url": "https://www.producthunt.com/products/abbyy-fineparser",
+      "id": "ed36574ec1267076",
+      "title": "Hintora — Talk on facetime with an AI that can see your screen",
+      "url": "https://www.producthunt.com/products/hintora",
       "source": "Product Hunt",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-08T17:52:40Z",
+      "published_at": "2026-12-03T05:42:35Z",
+      "category": "产品",
+      "score": 45,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；产品 方向；综合评分 45。",
+      "topic_angle": "关注产品定位、用户价值与竞品差异。",
+      "source_names": [
+        "Product Hunt"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "Hintora — 与可以看到你屏幕的人工智能进行视频通话",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "b494d94e18ea4f05",
+      "title": "KADS — Turn your AI into a top 1% performance marketer",
+      "url": "https://www.producthunt.com/products/kads",
+      "source": "Product Hunt",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-15T02:32:07Z",
+      "category": "产品",
+      "score": 45,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；产品 方向；综合评分 45。",
+      "topic_angle": "关注产品定位、用户价值与竞品差异。",
+      "source_names": [
+        "Product Hunt"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "KADS — 将您的 AI 打造成排名前 1% 的绩效营销人员",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "27fba1202f8edb73",
+      "title": "Inflow AI — Bring AI to every text field for context aware output",
+      "url": "https://www.producthunt.com/products/meridian-16",
+      "source": "Product Hunt",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-17T13:48:13Z",
+      "category": "产品",
+      "score": 45,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；产品 方向；综合评分 45。",
+      "topic_angle": "关注产品定位、用户价值与竞品差异。",
+      "source_names": [
+        "Product Hunt"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "Inflow AI — 将 AI 引入每个文本字段以实现上下文感知输出",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "context"
+      ]
+    },
+    {
+      "id": "ebcd8146739811ee",
+      "title": "ZizkaDB — Open-source compliance database for AI agents",
+      "url": "https://www.producthunt.com/products/zizka-ai",
+      "source": "Product Hunt",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-07T14:09:32Z",
+      "category": "智能体",
+      "score": 45,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 45。",
+      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "source_names": [
+        "Product Hunt"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "ZizkaDB — AI 代理的开源合规性数据库",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "08eb21e91fbf2b9f",
+      "title": "Morgen MCP — Plan your day by asking Claude or ChatGPT",
+      "url": "https://www.producthunt.com/products/morgen",
+      "source": "Product Hunt",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-10T09:50:29Z",
       "category": "模型",
       "score": 45,
       "grade": "C",
@@ -5344,11 +5180,186 @@
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
-      "title_zh": "ABBYY FineParser — 自托管文档解析，可将 LLM 代币减少 40%",
+      "title_zh": "Morgen MCP — 通过询问 Claude 或 ChatGPT 来计划您的一天",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
-        "llm"
+        "claude",
+        "gpt",
+        "mcp"
       ]
+    },
+    {
+      "id": "d4cad4c43036962c",
+      "title": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+      "url": "https://www.producthunt.com/products/deepseek",
+      "source": "Product Hunt",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-14T12:34:12Z",
+      "category": "模型",
+      "score": 45,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 45。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "Product Hunt"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "deepseek",
+        "context"
+      ]
+    },
+    {
+      "id": "8cbeb822cc477ad9",
+      "title": "Perch — Your AI coding agents, in the Mac notch",
+      "url": "https://www.producthunt.com/products/perch-15",
+      "source": "Product Hunt",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-13T09:17:06Z",
+      "category": "AI 编程",
+      "score": 45,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；AI 编程 方向；综合评分 45。",
+      "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
+      "source_names": [
+        "Product Hunt"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "Perch——Mac 级别的 AI 编码代理",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "268f3f0caad2e243",
+      "title": "HeyGen Identity Vault — Protect your likeness from unauthorized AI avatar creation",
+      "url": "https://www.producthunt.com/products/heygen",
+      "source": "Product Hunt",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-18T14:53:02Z",
+      "category": "产品",
+      "score": 45,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；产品 方向；综合评分 45。",
+      "topic_angle": "关注产品定位、用户价值与竞品差异。",
+      "source_names": [
+        "Product Hunt"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "HeyGen Identity Vault — 保护您的肖像免遭未经授权的 AI 头像创建",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "8d34508b6259b50c",
+      "title": "Rocky — AI Code Review With Your Own Models & Cloud",
+      "url": "https://www.producthunt.com/products/rocky-2",
+      "source": "Product Hunt",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-18T07:54:06Z",
+      "category": "模型",
+      "score": 45,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 45。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "Product Hunt"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "Rocky — 使用您自己的模型和云进行 AI 代码审查",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "cloud"
+      ]
+    },
+    {
+      "id": "788470963ea046a6",
+      "title": "Botato — Bring your AI agent (Instinct, Hermes etc) to the meeting",
+      "url": "https://www.producthunt.com/products/botato-2",
+      "source": "Product Hunt",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-11-04T06:57:55Z",
+      "category": "智能体",
+      "score": 45,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 45。",
+      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "source_names": [
+        "Product Hunt"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "Botato — 带您的 AI 代理（Instinct、Hermes 等）参加会议",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "dee0c3074deb85c3",
+      "title": "Hue — Test your AI agent in simulated Gmail, Slack and more",
+      "url": "https://www.producthunt.com/products/hue-5",
+      "source": "Product Hunt",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-17T20:33:13Z",
+      "category": "智能体",
+      "score": 45,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 45。",
+      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "source_names": [
+        "Product Hunt"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "Hue — 在模拟 Gmail、Slack 等中测试您的 AI 代理",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "7c2ef1da039110b0",
+      "title": "Wring 2.0 — Redact secrets before you paste into AI, offline on your Mac",
+      "url": "https://www.producthunt.com/products/wring",
+      "source": "Product Hunt",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-17T16:52:37Z",
+      "category": "产品",
+      "score": 45,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；产品 方向；综合评分 45。",
+      "topic_angle": "关注产品定位、用户价值与竞品差异。",
+      "source_names": [
+        "Product Hunt"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "Wring 2.0 — 在 Mac 上离线粘贴到 AI 之前编辑机密",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
     },
     {
       "id": "7fc0473775db5afe",
@@ -5371,6 +5382,54 @@
       "importance_label": "",
       "importance_breakdown": {},
       "title_zh": "Once UI 3.x — AI 代理编写、检查和运行的设计系统",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "23d04fc006d19892",
+      "title": "OpenQodex — Open source AI code review with your own AI subscription",
+      "url": "https://www.producthunt.com/products/openqodex",
+      "source": "Product Hunt",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-17T07:37:07Z",
+      "category": "产品",
+      "score": 45,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；产品 方向；综合评分 45。",
+      "topic_angle": "关注产品定位、用户价值与竞品差异。",
+      "source_names": [
+        "Product Hunt"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "OpenQodex — 使用您自己的 AI 订阅进行开源 AI 代码审查",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "2dd2b1d6e5f7e87d",
+      "title": "Wandeo — Your end-to-end AI director for product videos",
+      "url": "https://www.producthunt.com/products/wandeo",
+      "source": "Product Hunt",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-15T02:46:41Z",
+      "category": "产品",
+      "score": 45,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；产品 方向；综合评分 45。",
+      "topic_angle": "关注产品定位、用户价值与竞品差异。",
+      "source_names": [
+        "Product Hunt"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "Wandeo — 您的产品视频端到端 AI 总监",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": []
     },
@@ -5399,38 +5458,40 @@
       "ai_matched_keywords": []
     },
     {
-      "id": "ed36574ec1267076",
-      "title": "Hintora — Talk on facetime with an AI that can see your screen",
-      "url": "https://www.producthunt.com/products/hintora",
+      "id": "c5b39729b00e019c",
+      "title": "ABBYY FineParser — Self-hosted document parsing that cuts LLM tokens by 40%",
+      "url": "https://www.producthunt.com/products/abbyy-fineparser",
       "source": "Product Hunt",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-03T05:42:35Z",
-      "category": "产品",
+      "published_at": "2026-12-08T17:52:40Z",
+      "category": "模型",
       "score": 45,
       "grade": "C",
-      "why_it_matters": "1 个来源信号；产品 方向；综合评分 45。",
-      "topic_angle": "关注产品定位、用户价值与竞品差异。",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 45。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
       "source_names": [
         "Product Hunt"
       ],
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
-      "title_zh": "Hintora — 与可以看到你屏幕的人工智能进行视频通话",
+      "title_zh": "ABBYY FineParser — 自托管文档解析，可将 LLM 代币减少 40%",
       "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
+      "ai_matched_keywords": [
+        "llm"
+      ]
     },
     {
-      "id": "bff4d061efdd894e",
-      "title": "ulpaso — Make a song with AI and edit it track by track",
-      "url": "https://www.producthunt.com/products/ulpaso-2",
+      "id": "88c61813d79e4ed9",
+      "title": "Copostr — Get a ton of content scheduled, from one AI interview",
+      "url": "https://www.producthunt.com/products/copostr",
       "source": "Product Hunt",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-17T14:27:12Z",
+      "published_at": "2026-11-16T19:38:58Z",
       "category": "产品",
       "score": 45,
       "grade": "C",
@@ -5442,7 +5503,7 @@
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
-      "title_zh": "ulpaso — 用 AI 制作歌曲并逐首编辑",
+      "title_zh": "Copostr — 从一次 AI 采访中获取大量预定内容",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": []
     },
@@ -5471,6 +5532,30 @@
       "ai_matched_keywords": [
         "prompt"
       ]
+    },
+    {
+      "id": "bff4d061efdd894e",
+      "title": "ulpaso — Make a song with AI and edit it track by track",
+      "url": "https://www.producthunt.com/products/ulpaso-2",
+      "source": "Product Hunt",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-17T14:27:12Z",
+      "category": "产品",
+      "score": 45,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；产品 方向；综合评分 45。",
+      "topic_angle": "关注产品定位、用户价值与竞品差异。",
+      "source_names": [
+        "Product Hunt"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "ulpaso — 用 AI 制作歌曲并逐首编辑",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
     },
     {
       "id": "fc17a51b3c0e6d8c",
@@ -5521,14 +5606,14 @@
       "ai_matched_keywords": []
     },
     {
-      "id": "27fba1202f8edb73",
-      "title": "Inflow AI — Bring AI to every text field for context aware output",
-      "url": "https://www.producthunt.com/products/meridian-16",
+      "id": "c7dd1be88e79b370",
+      "title": "Neural Canvas — AI draws as it talks. You change what happens next.",
+      "url": "https://www.producthunt.com/products/neural-canvas-3",
       "source": "Product Hunt",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-17T13:48:13Z",
+      "published_at": "2026-12-17T23:41:09Z",
       "category": "产品",
       "score": 45,
       "grade": "C",
@@ -5540,33 +5625,7 @@
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
-      "title_zh": "Inflow AI — 将 AI 引入每个文本字段以实现上下文感知输出",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "context"
-      ]
-    },
-    {
-      "id": "2dd2b1d6e5f7e87d",
-      "title": "Wandeo — Your end-to-end AI director for product videos",
-      "url": "https://www.producthunt.com/products/wandeo",
-      "source": "Product Hunt",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-15T02:46:41Z",
-      "category": "产品",
-      "score": 45,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；产品 方向；综合评分 45。",
-      "topic_angle": "关注产品定位、用户价值与竞品差异。",
-      "source_names": [
-        "Product Hunt"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "Wandeo — 您的产品视频端到端 AI 总监",
+      "title_zh": "神经画布——人工智能边说话边画画。你改变接下来发生的事情。",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": []
     },
@@ -5619,30 +5678,6 @@
       "ai_matched_keywords": []
     },
     {
-      "id": "88c61813d79e4ed9",
-      "title": "Copostr — Get a ton of content scheduled, from one AI interview",
-      "url": "https://www.producthunt.com/products/copostr",
-      "source": "Product Hunt",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-11-16T19:38:58Z",
-      "category": "产品",
-      "score": 45,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；产品 方向；综合评分 45。",
-      "topic_angle": "关注产品定位、用户价值与竞品差异。",
-      "source_names": [
-        "Product Hunt"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "Copostr — 从一次 AI 采访中获取大量预定内容",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
       "id": "29232e352dda7c4a",
       "title": "B8Grid — Source control for parallel AI coding agents",
       "url": "https://www.producthunt.com/products/b8grid",
@@ -5665,6 +5700,32 @@
       "title_zh": "B8Grid — 并行 AI 编码代理的源代码控制",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": []
+    },
+    {
+      "id": "06df625a84ce1e99",
+      "title": "Termexo Server — Phone terminal for agents on servers that can't reach npm",
+      "url": "https://www.producthunt.com/products/termexo",
+      "source": "Product Hunt",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-17T17:48:13Z",
+      "category": "智能体",
+      "score": 45,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 45。",
+      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "source_names": [
+        "Product Hunt"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "Termexo Server — 无法访问 npm 的服务器上的代理的电话终端",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "for agents"
+      ]
     },
     {
       "id": "7b2ecc986c2b1a15",
@@ -5741,204 +5802,6 @@
       "ai_matched_keywords": [
         "robot"
       ]
-    },
-    {
-      "id": "b494d94e18ea4f05",
-      "title": "KADS — Turn your AI into a top 1% performance marketer",
-      "url": "https://www.producthunt.com/products/kads",
-      "source": "Product Hunt",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-15T02:32:07Z",
-      "category": "产品",
-      "score": 45,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；产品 方向；综合评分 45。",
-      "topic_angle": "关注产品定位、用户价值与竞品差异。",
-      "source_names": [
-        "Product Hunt"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "KADS — 将您的 AI 打造成排名前 1% 的绩效营销人员",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "a3fcece6583e597d",
-      "title": "Bombastra — Build shared worlds with ChatGPT and Astra 6.3",
-      "url": "https://www.producthunt.com/products/bombastra",
-      "source": "Product Hunt",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-17T12:37:27Z",
-      "category": "模型",
-      "score": 45,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 45。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "Product Hunt"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "Bombastra — 使用 ChatGPT 和 Astra 6.3 构建共享世界",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "gpt"
-      ]
-    },
-    {
-      "id": "c87572a35f6fb2c1",
-      "title": "Sprocket — AI agent for building hardware products",
-      "url": "https://www.producthunt.com/products/sprocket-2",
-      "source": "Product Hunt",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-17T16:57:41Z",
-      "category": "智能体",
-      "score": 45,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 45。",
-      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
-      "source_names": [
-        "Product Hunt"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "Sprocket — 用于构建硬件产品的 AI 代理",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "131b15cf3a343e2d",
-      "title": "TinySearch — Web search API built for agents",
-      "url": "https://www.producthunt.com/products/tinysearch",
-      "source": "Product Hunt",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-18T05:44:34Z",
-      "category": "智能体",
-      "score": 45,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 45。",
-      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
-      "source_names": [
-        "Product Hunt"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "TinySearch — 为代理构建的 Web 搜索 API",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "for agents"
-      ]
-    },
-    {
-      "id": "06df625a84ce1e99",
-      "title": "Termexo Server — Phone terminal for agents on servers that can't reach npm",
-      "url": "https://www.producthunt.com/products/termexo",
-      "source": "Product Hunt",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-17T17:48:13Z",
-      "category": "智能体",
-      "score": 45,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 45。",
-      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
-      "source_names": [
-        "Product Hunt"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "Termexo Server — 无法访问 npm 的服务器上的代理的电话终端",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "for agents"
-      ]
-    },
-    {
-      "id": "b99c0bb429217556",
-      "title": "NanoCorp — AI agents that build, launch and run your online business",
-      "url": "https://www.producthunt.com/products/nanocorp",
-      "source": "Product Hunt",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-17T18:31:26Z",
-      "category": "产品",
-      "score": 45,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；产品 方向；综合评分 45。",
-      "topic_angle": "关注产品定位、用户价值与竞品差异。",
-      "source_names": [
-        "Product Hunt"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "NanoCorp — 构建、启动和运营您的在线业务的人工智能代理",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "96fecf46d97b6bc9",
-      "title": "Murshid Browser — An open-source Arc alternative with WebBrain AI in ⌘T",
-      "url": "https://www.producthunt.com/products/murshid-browser",
-      "source": "Product Hunt",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-17T08:47:04Z",
-      "category": "产品",
-      "score": 45,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；产品 方向；综合评分 45。",
-      "topic_angle": "关注产品定位、用户价值与竞品差异。",
-      "source_names": [
-        "Product Hunt"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "Murshid Browser — ⌘T 中 WebBrain AI 的开源 Arc 替代品",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "c7dd1be88e79b370",
-      "title": "Neural Canvas — AI draws as it talks. You change what happens next.",
-      "url": "https://www.producthunt.com/products/neural-canvas-3",
-      "source": "Product Hunt",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": "2026-12-17T23:41:09Z",
-      "category": "产品",
-      "score": 45,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；产品 方向；综合评分 45。",
-      "topic_angle": "关注产品定位、用户价值与竞品差异。",
-      "source_names": [
-        "Product Hunt"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "神经画布——人工智能边说话边画画。你改变接下来发生的事情。",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
     },
     {
       "id": "b191a6d1ee2ee0d6",
@@ -6077,64 +5940,6 @@
         "openai",
         "chip",
         "context"
-      ]
-    },
-    {
-      "id": "600f80fd74cd750f",
-      "title": "antirez/ds4 — DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-      "url": "https://github.com/antirez/ds4",
-      "source": "GitHub Trending",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": null,
-      "category": "模型",
-      "score": 35,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 35。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "GitHub Trending"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "antirez/ds4 — 适用于 Metal、CUDA 和 ROCm 的 DeepSeek 4 Flash 和 PRO 本地推理引擎",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "deepseek",
-        "cuda"
-      ]
-    },
-    {
-      "id": "5e4733c523761848",
-      "title": "sickn33/agentic-awesome-skills — 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "source": "GitHub Trending",
-      "source_type": "aggregator",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": null,
-      "category": "AI 编程",
-      "score": 35,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；AI 编程 方向；综合评分 35。",
-      "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
-      "source_names": [
-        "GitHub Trending"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "ickn33/agentic-awesome-skills — 用于 Claude Code、Codex、Cursor 和 Gemini CLI 的 3,823 多个可重复使用的 AI 代理技能。 AAS Core 添加了本地目录发现、代理拥有的选择和计划预览。 CLI、MCP 和插件。",
-      "ai_relevance_score": 0.7,
-      "ai_matched_keywords": [
-        "agent skills",
-        "claude",
-        "codex",
-        "cursor",
-        "gemini",
-        "mcp"
       ]
     },
     {
@@ -7509,29 +7314,6 @@
       "ai_matched_keywords": []
     },
     {
-      "id": "242a9edcdf74659e",
-      "title": "如何评价智谱预计将在12月推出约3万亿参数的GLM-5.5？",
-      "url": "https://www.zhihu.com/question/2108247722511943426",
-      "source": "知乎热榜",
-      "source_type": "unknown",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": null,
-      "category": "模型",
-      "score": 22,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 22。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "知乎热榜"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "ai_relevance_score": 0.0,
-      "ai_matched_keywords": []
-    },
-    {
       "id": "e1c19ec3714c489f",
       "title": "2026年个人淘宝店经营报告&我用AI做了什么辅助工作流",
       "url": "https://sspai.com/post/120090",
@@ -7670,6 +7452,31 @@
       "importance_breakdown": {},
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": []
+    },
+    {
+      "id": "920a17367c24da53",
+      "title": "OpenAI面临来自贷款机构的更高要求，市场对其偿债能力担忧加剧",
+      "url": "https://www.36kr.com/newsflashes/4120722194239492",
+      "source": "36氪快讯",
+      "source_type": "unknown",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": null,
+      "category": "其他",
+      "score": 14,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 14。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "36氪快讯"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "openai"
+      ]
     },
     {
       "id": "72f0c7ab0fe245d4",
