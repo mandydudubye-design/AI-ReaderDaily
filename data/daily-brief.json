@@ -1,102 +1,548 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-21T12:36:48.943794Z",
+  "generated_at": "2026-12-21T21:27:53.421481Z",
   "items": [
     {
-      "id": "bc664b01c8c7973a",
-      "title": "Morgen MCP — 问问 Claude 或 ChatGPT，规划好你的一天 / Morgen MCP — Plan your day by asking Claude or ChatGPT",
-      "url": "https://www.producthunt.com/products/morgen",
+      "id": "e3c6db41bb223f6c",
+      "title": "OpenAI Voyager 已发布 / Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "source": "Official AI Updates",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-21T14:55:38.025000Z",
+      "category": "产品",
+      "score": 123,
+      "grade": "S",
+      "why_it_matters": "4 个来源信号；产品 方向；综合评分 123。",
+      "topic_angle": "关注产品定位、用户价值与竞品差异。",
+      "source_names": [
+        "Hacker News",
+        "Hacker News · 24h最热",
+        "OpenAI News",
+        "openai.com"
+      ],
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\nOpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\nOpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solv",
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.9444,
+        "story_heat": 0.75
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "openai"
+      ]
+    },
+    {
+      "id": "13ec37ee4f33cb01",
+      "title": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展 / GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source": "Official AI Updates",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-21T15:59:46.243000Z",
+      "category": "模型",
+      "score": 116,
+      "grade": "S",
+      "why_it_matters": "3 个来源信号；模型 方向；综合评分 116。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "Hacker News",
+        "OpenAI News",
+        "openai.com"
+      ],
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.\nIn two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.\nIn two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.\nDecember 21, 2026\nAccelerating s",
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.8414,
+        "story_heat": 0.5
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "gpt"
+      ]
+    },
+    {
+      "id": "76a4a94fc8456c78",
+      "title": "从提示到行动：在 Isaac Sim 和 Jetson Orin Nano 上用智能体控制 Microduck / From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Official AI Updates",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-21T17:08:49Z",
+      "category": "智能体",
+      "score": 106,
+      "grade": "S",
+      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 106。",
+      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "summary": "A Blog post by NVIDIA on Hugging Face\nA Blog post by NVIDIA on Hugging Face\nNVIDIA Isaac Sim now supports Microduck’s native APIs, letting you build and test robot applications in simulation. Add scene understanding, navigation, and scene Q&A with a Hermes agent using NVIDIA Cosmos and Nemotron 3.5 Bolt on Jetson Orin Nano, using the same application interface as the physical robot.\nYou can now develop applications for Microduck in NVIDIA Isaac Sim using the robot’s native APIs. Developers can u",
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.99,
+        "recency": 0.9883,
+        "story_heat": 0.0
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "prompt",
+        "智能体"
+      ]
+    },
+    {
+      "id": "b5ab0af8dbb01eb1",
+      "title": "GPT-Ada 现已在 GitHub Copilot 上开启私有预览 / GPT-Ada is now in private preview for GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+      "source": "Official AI Updates",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-21T14:43:59Z",
+      "category": "AI 编程",
+      "score": 105,
+      "grade": "S",
+      "why_it_matters": "1 个来源信号；AI 编程 方向；综合评分 105。",
+      "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "summary": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers.\nOpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers.\nDecember 21, 2026 • 1 minute read\nOpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers.\nGPT-Ada is built for complex, long-running coding work. When familiar approaches stall, it can challenge assumptions, explore alternatives, and coor",
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.9545,
+        "story_heat": 0.0
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "copilot",
+        "gpt"
+      ]
+    },
+    {
+      "id": "83d217982994309b",
+      "title": "这些是GitHub员工每天都在用的Copilot技能 / These are the Copilot skills GitHub employees use every day",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+      "source": "Official AI Updates",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-21T16:00:00Z",
+      "category": "AI 编程",
+      "score": 104,
+      "grade": "S",
+      "why_it_matters": "1 个来源信号；AI 编程 方向；综合评分 104。",
+      "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
+      "source_names": [
+        "GitHub AI & ML"
+      ],
+      "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.\nFive GitHub employees share how they work, what they automate, and how you can build a skill of your own.\nCategories\nLearn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry.\nLearn how to build with generative AI.\nChange how you work with GitHub Copilot.\nEverything developers need to know about LLMs.\nMachine learning tips, tricks, and best p",
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.9721,
+        "story_heat": 0.0
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "copilot"
+      ]
+    },
+    {
+      "id": "606441b4c2c4a952",
+      "title": "代码扫描 webhook：SARIF 上传完成后触发 / Code scanning webhook for completed SARIF uploads",
+      "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+      "source": "Official AI Updates",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-21T08:46:08Z",
+      "category": "AI 编程",
+      "score": 102,
+      "grade": "S",
+      "why_it_matters": "1 个来源信号；AI 编程 方向；综合评分 102。",
+      "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "summary": "",
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8757,
+        "story_heat": 0.0
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "ff5613b10458a8b7",
+      "title": "Highlights from Git 2.98",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+      "source": "Official AI Updates",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-21T17:30:16Z",
+      "category": "其他",
+      "score": 96,
+      "grade": "A",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 96。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "GitHub AI & ML"
+      ],
+      "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.\nGit 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.\nCategories\nLearn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry.\nLearn how to build with generative AI.\nChang",
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9935,
+        "story_heat": 0.0
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "d96903b15b73fda4",
+      "title": "GPT-6.3 Astra 太火了！单周新增吞吐抵上 7 月全量",
+      "url": "https://www.aibase.com/news/33020",
+      "source": "AIbase",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-21T12:58:53.423037Z",
+      "category": "模型",
+      "score": 95,
+      "grade": "A",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 95。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "AIbase"
+      ],
+      "summary": "",
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9307,
+        "story_heat": 0.0
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "gpt"
+      ]
+    },
+    {
+      "id": "a43fcb58345811fa",
+      "title": "OpenAI开发ChatGPT忠诚度计划，Plus和Pro用户续订可获奖励积分",
+      "url": "https://www.aibase.com/news/33021",
+      "source": "AIbase",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-21T12:58:53.423037Z",
+      "category": "模型",
+      "score": 95,
+      "grade": "A",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 95。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "AIbase"
+      ],
+      "summary": "",
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9307,
+        "story_heat": 0.0
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "gpt",
+        "openai"
+      ]
+    },
+    {
+      "id": "31776720e56a05a8",
+      "title": "免动手喊一句就行，OpenAI 被曝为三星开发“Hey ChatGPT”",
+      "url": "https://www.aibase.com/news/33017",
+      "source": "AIbase",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-21T12:58:53.423037Z",
+      "category": "模型",
+      "score": 95,
+      "grade": "A",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 95。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "AIbase"
+      ],
+      "summary": "",
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9307,
+        "story_heat": 0.0
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "gpt",
+        "openai"
+      ]
+    },
+    {
+      "id": "b1d7c1450b750e59",
+      "title": "年薪最高超151万元，苹果Siri团队招兵买马推进智能体落地",
+      "url": "https://www.aibase.com/news/33016",
+      "source": "AIbase",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-21T12:58:53.423037Z",
+      "category": "智能体",
+      "score": 95,
+      "grade": "A",
+      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 95。",
+      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "source_names": [
+        "AIbase"
+      ],
+      "summary": "",
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9307,
+        "story_heat": 0.0
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "智能体"
+      ]
+    },
+    {
+      "id": "8a43434315b8b332",
+      "title": "英伟达开源 NOCA 框架，从外部给 AI 操作电脑上锁",
+      "url": "https://www.aibase.com/news/33018",
+      "source": "AIbase",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-21T12:58:53.423037Z",
+      "category": "开源",
+      "score": 95,
+      "grade": "A",
+      "why_it_matters": "1 个来源信号；开源 方向；综合评分 95。",
+      "topic_angle": "关注部署门槛、社区生态和可复用能力。",
+      "source_names": [
+        "AIbase"
+      ],
+      "summary": "",
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9307,
+        "story_heat": 0.0
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "开源"
+      ]
+    },
+    {
+      "id": "339346f53b2a7653",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "source": "Official AI Updates",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-21T05:44:00Z",
+      "category": "其他",
+      "score": 94,
+      "grade": "A",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 94。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "OpenAI News"
+      ],
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.\nOpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.\nOpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.\nDecember 21, 2026\nThe time and cost of building a game often determine which ideas get explored and whic",
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.8382,
+        "story_heat": 0.0
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "8780b87b8c4e165a",
+      "title": "Screpy 推出 SEO MCP——在 ChatGPT、Claude、Cursor 和 Codex 中与你的 SEO 数据对话 / SEO MCP by Screpy — Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex",
+      "url": "https://www.producthunt.com/products/screpy",
       "source": "Product Hunt",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-21T00:24:04Z",
-      "category": "模型",
-      "score": 83,
+      "published_at": "2026-12-21T17:22:16Z",
+      "category": "AI 编程",
+      "score": 85,
       "grade": "A",
-      "why_it_matters": "2 个来源信号；模型 方向；综合评分 83。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "why_it_matters": "2 个来源信号；AI 编程 方向；综合评分 85。",
+      "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
       "source_names": [
         "Product Hunt",
         "producthunt"
       ],
-      "summary": "Plan your day by asking Claude or ChatGPT",
+      "summary": "Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex",
       "importance_label": "值得关注",
       "importance_breakdown": {
-        "editorial": 0.468,
+        "editorial": 0.504,
         "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9998,
+        "ai_relevance": 0.7,
+        "recency": 0.9916,
         "story_heat": 0.25
       },
-      "ai_relevance_score": 0.65,
+      "ai_relevance_score": 0.7,
       "ai_matched_keywords": [
         "claude",
+        "codex",
+        "cursor",
         "gpt",
         "mcp"
       ]
     },
     {
-      "id": "7e7dd1ea6420e1d4",
-      "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
-      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "source": "Buzzing",
+      "id": "f8abbb0f43ff85ad",
+      "title": "Gemini Helium — 更快的 AI，应对日常任务和并行 Agent / Gemini Helium — Faster AI for everyday tasks and parallel agents",
+      "url": "https://www.producthunt.com/products/google",
+      "source": "Product Hunt",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-20T05:03:29.867000Z",
-      "category": "模型",
-      "score": 74,
-      "grade": "B",
-      "why_it_matters": "2 个来源信号；模型 方向；综合评分 74。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "published_at": "2026-12-21T18:00:05Z",
+      "category": "智能体",
+      "score": 83,
+      "grade": "A",
+      "why_it_matters": "2 个来源信号；智能体 方向；综合评分 83。",
+      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
       "source_names": [
-        "Hacker News · 24h最热",
-        "compute.cheap"
+        "Product Hunt",
+        "producthunt"
       ],
-      "summary": "",
+      "summary": "Faster AI for everyday tasks and parallel agents",
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
-        "source_tier": 0.32,
+        "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.7561,
+        "recency": 1.0,
         "story_heat": 0.25
       },
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
-        "deepseek"
+        "gemini",
+        "parallel agent",
+        "并行 agent"
       ]
     },
     {
-      "id": "13f6f5f130be3741",
-      "title": "在AI时代，档案馆还能保持开放吗？ / Can Archives Remain Open in the Age of AI?",
-      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
-      "source": "Zeli",
+      "id": "dd8d1210ea98e1ae",
+      "title": "deepseek-ai/3FS — 高性能分布式文件系统，专为应对 AI 训练与推理工作负载的挑战而设计。 / deepseek-ai/3FS — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "source": "GitHub Trending",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-20T07:51:46Z",
+      "published_at": "2026-12-21T12:58:53.423037Z",
+      "category": "模型",
+      "score": 82,
+      "grade": "A",
+      "why_it_matters": "2 个来源信号；模型 方向；综合评分 82。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "GitHub Trending",
+        "github"
+      ],
+      "summary": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9307,
+        "story_heat": 0.25
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "deepseek",
+        "推理"
+      ]
+    },
+    {
+      "id": "f5cf3bad0aff034e",
+      "title": "Anthropic 想要终结人类的好运",
+      "url": "https://simmsreeve.com/blog/lucky",
+      "source": "Buzzing",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-21T15:43:37.312000Z",
       "category": "其他",
-      "score": 66,
+      "score": 76,
       "grade": "B",
-      "why_it_matters": "2 个来源信号；其他 方向；综合评分 66。",
+      "why_it_matters": "3 个来源信号；其他 方向；综合评分 76。",
       "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
       "source_names": [
+        "Hacker News",
         "Hacker News · 24h最热",
-        "hackernews"
+        "simmsreeve.com"
       ],
       "summary": "",
-      "importance_label": "值得关注",
+      "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7874,
-        "story_heat": 0.25
+        "recency": 0.9683,
+        "story_heat": 0.5
       },
       "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
+      "ai_matched_keywords": [
+        "anthropic"
+      ]
     },
     {
       "id": "dc6ee80bb7fa7343",
@@ -3136,33 +3582,6 @@
       ]
     },
     {
-      "id": "cc773e7fe5b3c017",
-      "title": "GPT-5.5 Instant System Card",
-      "url": "https://openai.com/index/gpt-5-5-instant-system-card",
-      "source": "OpenAI Blog",
-      "source_type": "official",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": null,
-      "category": "模型",
-      "score": 57,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 57。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "OpenAI Blog"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "GPT-5.5即时系统卡",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "gpt",
-        "openai"
-      ]
-    },
-    {
       "id": "b462466b9fd7bb4c",
       "title": "GPT-5.5 Instant: smarter, clearer, and more personalized",
       "url": "https://openai.com/index/gpt-5-5-instant",
@@ -3190,9 +3609,9 @@
       ]
     },
     {
-      "id": "01528c1e23167a7e",
-      "title": "GPT-5.5 System Card",
-      "url": "https://openai.com/index/gpt-5-5-system-card",
+      "id": "cc773e7fe5b3c017",
+      "title": "GPT-5.5 Instant System Card",
+      "url": "https://openai.com/index/gpt-5-5-instant-system-card",
       "source": "OpenAI Blog",
       "source_type": "official",
       "discovery_mode": null,
@@ -3209,7 +3628,7 @@
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
-      "title_zh": "GPT-5.5系统卡",
+      "title_zh": "GPT-5.5即时系统卡",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
         "gpt",
@@ -3237,6 +3656,33 @@
       "importance_label": "",
       "importance_breakdown": {},
       "title_zh": "GPT-5.5 简介",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "gpt",
+        "openai"
+      ]
+    },
+    {
+      "id": "01528c1e23167a7e",
+      "title": "GPT-5.5 System Card",
+      "url": "https://openai.com/index/gpt-5-5-system-card",
+      "source": "OpenAI Blog",
+      "source_type": "official",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": null,
+      "category": "模型",
+      "score": 57,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 57。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "OpenAI Blog"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "GPT-5.5系统卡",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
         "gpt",
@@ -3488,34 +3934,6 @@
       ]
     },
     {
-      "id": "ce9a6ede8fb16c61",
-      "title": "GPT-5.3-Codex System Card",
-      "url": "https://openai.com/index/gpt-5-3-codex-system-card",
-      "source": "OpenAI Blog",
-      "source_type": "official",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": null,
-      "category": "AI 编程",
-      "score": 57,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；AI 编程 方向；综合评分 57。",
-      "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
-      "source_names": [
-        "OpenAI Blog"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "GPT-5.3-Codex 系统卡",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "codex",
-        "gpt",
-        "openai"
-      ]
-    },
-    {
       "id": "1255ac89d50dd757",
       "title": "Introducing GPT-5.3-Codex",
       "url": "https://openai.com/index/introducing-gpt-5-3-codex",
@@ -3536,6 +3954,34 @@
       "importance_label": "",
       "importance_breakdown": {},
       "title_zh": "GPT-5.3-Codex 简介",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "codex",
+        "gpt",
+        "openai"
+      ]
+    },
+    {
+      "id": "ce9a6ede8fb16c61",
+      "title": "GPT-5.3-Codex System Card",
+      "url": "https://openai.com/index/gpt-5-3-codex-system-card",
+      "source": "OpenAI Blog",
+      "source_type": "official",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": null,
+      "category": "AI 编程",
+      "score": 57,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；AI 编程 方向；综合评分 57。",
+      "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
+      "source_names": [
+        "OpenAI Blog"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "GPT-5.3-Codex 系统卡",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
         "codex",
@@ -3652,34 +4098,6 @@
       ]
     },
     {
-      "id": "cb3b893332a87916",
-      "title": "Introducing GPT-5.2-Codex",
-      "url": "https://openai.com/index/introducing-gpt-5-2-codex",
-      "source": "OpenAI Blog",
-      "source_type": "official",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": null,
-      "category": "AI 编程",
-      "score": 57,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；AI 编程 方向；综合评分 57。",
-      "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
-      "source_names": [
-        "OpenAI Blog"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "GPT-5.2-Codex 简介",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "codex",
-        "gpt",
-        "openai"
-      ]
-    },
-    {
       "id": "1c67473795976ece",
       "title": "Addendum to GPT-5.2 System Card: GPT-5.2-Codex",
       "url": "https://openai.com/index/gpt-5-2-codex-system-card",
@@ -3700,6 +4118,34 @@
       "importance_label": "",
       "importance_breakdown": {},
       "title_zh": "GPT-5.2 系统卡附录：GPT-5.2-Codex",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "codex",
+        "gpt",
+        "openai"
+      ]
+    },
+    {
+      "id": "cb3b893332a87916",
+      "title": "Introducing GPT-5.2-Codex",
+      "url": "https://openai.com/index/introducing-gpt-5-2-codex",
+      "source": "OpenAI Blog",
+      "source_type": "official",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": null,
+      "category": "AI 编程",
+      "score": 57,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；AI 编程 方向；综合评分 57。",
+      "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
+      "source_names": [
+        "OpenAI Blog"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "GPT-5.2-Codex 简介",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
         "codex",
@@ -3735,33 +4181,6 @@
       ]
     },
     {
-      "id": "05d5bf3e4f352f35",
-      "title": "Update to GPT-5 System Card: GPT-5.2",
-      "url": "https://openai.com/index/gpt-5-system-card-update-gpt-5-2",
-      "source": "OpenAI Blog",
-      "source_type": "official",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": null,
-      "category": "模型",
-      "score": 57,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 57。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
-      "source_names": [
-        "OpenAI Blog"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "更新至 GPT-5 系统卡：GPT-5.2",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "gpt",
-        "openai"
-      ]
-    },
-    {
       "id": "f8c3b24850444237",
       "title": "Introducing GPT-5.2",
       "url": "https://openai.com/index/introducing-gpt-5-2",
@@ -3782,6 +4201,33 @@
       "importance_label": "",
       "importance_breakdown": {},
       "title_zh": "GPT-5.2 简介",
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "gpt",
+        "openai"
+      ]
+    },
+    {
+      "id": "05d5bf3e4f352f35",
+      "title": "Update to GPT-5 System Card: GPT-5.2",
+      "url": "https://openai.com/index/gpt-5-system-card-update-gpt-5-2",
+      "source": "OpenAI Blog",
+      "source_type": "official",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": null,
+      "category": "模型",
+      "score": 57,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 57。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "OpenAI Blog"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "title_zh": "更新至 GPT-5 系统卡：GPT-5.2",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
         "gpt",
@@ -3869,9 +4315,9 @@
       ]
     },
     {
-      "id": "cb8a900a9f298c33",
-      "title": "Building more with GPT-5.1-Codex-Max",
-      "url": "https://openai.com/index/gpt-5-1-codex-max",
+      "id": "45d9b48fbaf2c11e",
+      "title": "GPT-5.1-Codex-Max System Card",
+      "url": "https://openai.com/index/gpt-5-1-codex-max-system-card",
       "source": "OpenAI Blog",
       "source_type": "official",
       "discovery_mode": null,
@@ -3888,7 +4334,7 @@
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
-      "title_zh": "使用 GPT-5.1-Codex-Max 构建更多内容",
+      "title_zh": "GPT-5.1-Codex-Max 系统卡",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
         "codex",
@@ -6202,6 +6648,32 @@
       "ai_matched_keywords": []
     },
     {
+      "id": "bebfd0610f704822",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face Blog",
+      "source_type": "official",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": null,
+      "category": "智能体",
+      "score": 52,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 52。",
+      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "hugging face",
+        "prompt"
+      ]
+    },
+    {
       "id": "68b52ff94d7c64ba",
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "url": "https://huggingface.co/blog/qwen4-harness-adapters",
@@ -6651,6 +7123,55 @@
         "llm",
         "benchmark"
       ]
+    },
+    {
+      "id": "df9b3c760892aa7f",
+      "title": "AIVA发布MEEVO AI原生架构，具身智能SUV AIVA ME7开启预订",
+      "url": "https://www.36kr.com/newsflashes/4122033214361858",
+      "source": "36氪快讯",
+      "source_type": "unknown",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": null,
+      "category": "产品",
+      "score": 47,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；产品 方向；综合评分 47。",
+      "topic_angle": "关注产品定位、用户价值与竞品差异。",
+      "source_names": [
+        "36氪快讯"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "具身智能",
+        "具身"
+      ]
+    },
+    {
+      "id": "daee99dcd356c41a",
+      "title": "美团发布全新“小美”App，基于Personal Agent架构的个人助理",
+      "url": "https://www.36kr.com/newsflashes/4121957826973961",
+      "source": "36氪快讯",
+      "source_type": "unknown",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": null,
+      "category": "智能体",
+      "score": 47,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 47。",
+      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "source_names": [
+        "36氪快讯"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.32,
+      "ai_matched_keywords": []
     },
     {
       "id": "27fba1202f8edb73",
@@ -7374,30 +7895,30 @@
       ]
     },
     {
-      "id": "e37763ee8372d5d3",
-      "title": "Measuring benchmark optimization in speech recognition",
-      "url": "https://huggingface.co/blog/asr-benchmark-optimization",
-      "source": "Hugging Face Blog",
-      "source_type": "official",
+      "id": "3ba42066e44352d7",
+      "title": "怎么看 Anthropic 刚开源的Rattle ，被 Gemini 发现连底层也在限制 AI 研发？",
+      "url": "https://www.zhihu.com/question/2118356993484375380",
+      "source": "知乎热榜",
+      "source_type": "unknown",
       "discovery_mode": null,
       "keyword": null,
       "published_at": null,
-      "category": "其他",
-      "score": 39,
+      "category": "模型",
+      "score": 37,
       "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 39。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 37。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
       "source_names": [
-        "Hugging Face Blog"
+        "知乎热榜"
       ],
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
-      "title_zh": "测量语音识别中的基准优化",
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
-        "hugging face",
-        "benchmark"
+        "anthropic",
+        "gemini",
+        "开源"
       ]
     },
     {
@@ -8309,6 +8830,31 @@
       ]
     },
     {
+      "id": "dd1c4d8363a668fe",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "source": "Google DeepMind Blog",
+      "source_type": "official",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": null,
+      "category": "其他",
+      "score": 24,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 24。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "Google DeepMind Blog"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "prompt"
+      ]
+    },
+    {
       "id": "9a97c1d82355f091",
       "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
       "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
@@ -8552,43 +9098,19 @@
       ]
     },
     {
-      "id": "ca51fab451d5f225",
-      "title": "The latest AI news we announced in November 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "source": "Google DeepMind Blog",
-      "source_type": "official",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": null,
-      "category": "其他",
-      "score": 24,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 24。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "Google DeepMind Blog"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "title_zh": "我们于 2026 年 11 月公布的最新 AI 新闻",
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "313abf1c5f7828ec",
-      "title": "三星 Galaxy S25 系列国行版推送 One UI 9.0 大版本更新，升级 Android 17 与盖乐世 AI 新功能",
-      "url": "https://www.ithome.com/1/045/195.htm",
+      "id": "2c05c6316b9683b7",
+      "title": "OpenAI 公布 GPT-Ada 芯片设计成果：90% 满足标准，吞吐量达参考核 5 倍",
+      "url": "https://www.ithome.com/1/045/399.htm",
       "source": "IT之家",
       "source_type": "unknown",
       "discovery_mode": null,
       "keyword": null,
       "published_at": null,
-      "category": "其他",
-      "score": 24,
+      "category": "模型",
+      "score": 22,
       "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 24。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 22。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
       "source_names": [
         "IT之家"
       ],
@@ -8596,6 +9118,110 @@
       "importance_label": "",
       "importance_breakdown": {},
       "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "gpt",
+        "openai",
+        "芯片"
+      ]
+    },
+    {
+      "id": "7b1ffbf42ab125fb",
+      "title": "OpenAI 与 Anthropic 被曝拟出售未公开前沿 AI 模型的访问权限，部分交易或达数亿美元",
+      "url": "https://www.ithome.com/1/045/392.htm",
+      "source": "IT之家",
+      "source_type": "unknown",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": null,
+      "category": "模型",
+      "score": 22,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 22。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "IT之家"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "id": "3ade2cf50ee33687",
+      "title": "OpenAI 推出 Voyager 项目：向少数企业开放前沿 AI 能力，首款模型 GPT-Ada 覆盖芯片设计、机器人等方向",
+      "url": "https://www.ithome.com/1/045/391.htm",
+      "source": "IT之家",
+      "source_type": "unknown",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": null,
+      "category": "模型",
+      "score": 22,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 22。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "IT之家"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.66,
+      "ai_matched_keywords": [
+        "gpt",
+        "openai",
+        "机器人",
+        "芯片"
+      ]
+    },
+    {
+      "id": "99f0a593d0ded465",
+      "title": "同德时隔 17 年再度推出 AMD 平台产品，搭载锐龙 AI Max+ 395 的迷你主机亮相",
+      "url": "https://www.ithome.com/1/045/387.htm",
+      "source": "IT之家",
+      "source_type": "unknown",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": null,
+      "category": "产品",
+      "score": 22,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；产品 方向；综合评分 22。",
+      "topic_angle": "关注产品定位、用户价值与竞品差异。",
+      "source_names": [
+        "IT之家"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "d7077c34d0819c03",
+      "title": "号称“日本国内自研最高水准”，Third Intelligence 推出 edama-petit-0.1 模型",
+      "url": "https://www.ithome.com/1/045/373.htm",
+      "source": "IT之家",
+      "source_type": "unknown",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": null,
+      "category": "模型",
+      "score": 22,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 22。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "IT之家"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.32,
       "ai_matched_keywords": []
     },
     {
@@ -8649,10 +9275,10 @@
       ]
     },
     {
-      "id": "f63e766477753b7e",
-      "title": "DeepSeek 包揽全球 AI 大模型周调用榜前三，新版本上线首周“吃掉”百万亿 Token",
-      "url": "https://www.ithome.com/1/045/217.htm",
-      "source": "IT之家",
+      "id": "2fbe9d95b0b6c699",
+      "title": "DeepSeek将向普通用户开放付费，按量计费、不必包月，如何看待此事？",
+      "url": "https://www.zhihu.com/question/2118435357071091566",
+      "source": "知乎热榜",
       "source_type": "unknown",
       "discovery_mode": null,
       "keyword": null,
@@ -8663,47 +9289,21 @@
       "why_it_matters": "1 个来源信号；模型 方向；综合评分 22。",
       "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
       "source_names": [
-        "IT之家"
+        "知乎热榜"
       ],
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
-        "deepseek",
-        "大模型"
+        "deepseek"
       ]
     },
     {
-      "id": "4805d236f5294279",
-      "title": "小冰之父李笛新作实测：4B 端侧模型搭多智能体 Harness，30 日留存跑出 40%+",
-      "url": "https://www.ithome.com/1/045/194.htm",
-      "source": "IT之家",
-      "source_type": "unknown",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": null,
-      "category": "智能体",
-      "score": 22,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 22。",
-      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
-      "source_names": [
-        "IT之家"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "ai_relevance_score": 0.65,
-      "ai_matched_keywords": [
-        "智能体"
-      ]
-    },
-    {
-      "id": "f9058524eb455861",
-      "title": "OpenAI Tibo 称 GPT-6.3 Astra 需求增长速度前所未见，否认模型“降智”",
-      "url": "https://www.ithome.com/1/045/193.htm",
-      "source": "IT之家",
+      "id": "066ad834277ed554",
+      "title": "如何看待12.21日重置后gpt6.3astra的严重降智现象？",
+      "url": "https://www.zhihu.com/question/2118291734060872808",
+      "source": "知乎热榜",
       "source_type": "unknown",
       "discovery_mode": null,
       "keyword": null,
@@ -8714,22 +9314,21 @@
       "why_it_matters": "1 个来源信号；模型 方向；综合评分 22。",
       "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
       "source_names": [
-        "IT之家"
+        "知乎热榜"
       ],
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
-        "gpt",
-        "openai"
+        "gpt"
       ]
     },
     {
-      "id": "e1d29e773679c295",
-      "title": "消息称日本政府拟为先进芯片、模型“国家队”编列约 1.9 万亿日元 2027 财年支持预算",
-      "url": "https://www.ithome.com/1/045/190.htm",
-      "source": "IT之家",
+      "id": "0fc6b2a7fe72fff2",
+      "title": "怎么看美国参议院通过新一轮对华 AI 管制法案，除了限制芯片、光刻机和海外算力，连大模型蒸馏也要管了？",
+      "url": "https://www.zhihu.com/question/2118289364606363113",
+      "source": "知乎热榜",
       "source_type": "unknown",
       "discovery_mode": null,
       "keyword": null,
@@ -8740,62 +9339,41 @@
       "why_it_matters": "1 个来源信号；模型 方向；综合评分 22。",
       "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
       "source_names": [
-        "IT之家"
+        "知乎热榜"
       ],
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
+        "大模型",
+        "算力",
         "芯片"
       ]
     },
     {
-      "id": "78066cd78bf1549c",
-      "title": "智己 LS9 获批 L4 级自动驾驶牌照，搭载 Momenta 世界模型三激光",
-      "url": "https://www.ithome.com/1/045/188.htm",
-      "source": "IT之家",
+      "id": "edfe5f40738a92eb",
+      "title": "如何看待微软前副总裁，沈向洋院士忠告：AI时代中国孩子们最该学语文与数学，而非英语与编程？",
+      "url": "https://www.zhihu.com/question/2117536488628004251",
+      "source": "知乎热榜",
       "source_type": "unknown",
       "discovery_mode": null,
       "keyword": null,
       "published_at": null,
-      "category": "模型",
+      "category": "AI 编程",
       "score": 22,
       "grade": "C",
-      "why_it_matters": "1 个来源信号；模型 方向；综合评分 22。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "why_it_matters": "1 个来源信号；AI 编程 方向；综合评分 22。",
+      "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
       "source_names": [
-        "IT之家"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "ai_relevance_score": 0.32,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "d8f0846bb12c0c47",
-      "title": "中国银联启动智能体支付开放合作计划，APOP 框架进入商业落地阶段",
-      "url": "https://www.ithome.com/1/045/177.htm",
-      "source": "IT之家",
-      "source_type": "unknown",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": null,
-      "category": "智能体",
-      "score": 22,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 22。",
-      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
-      "source_names": [
-        "IT之家"
+        "知乎热榜"
       ],
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
-        "智能体"
+        "编程"
       ]
     },
     {
@@ -8850,6 +9428,169 @@
       ]
     },
     {
+      "id": "f630a1b506bf20c9",
+      "title": "甲骨文押注 AI 数据中心，消息称部分高层目标员工降至 10 万人以下",
+      "url": "https://www.ithome.com/1/045/412.htm",
+      "source": "IT之家",
+      "source_type": "unknown",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": null,
+      "category": "其他",
+      "score": 14,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 14。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "IT之家"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "e16a5986a17c44eb",
+      "title": "Meta 被指下载盗版书训练 AI 时为“安娜的档案”做种，上传约 82TiB 数据",
+      "url": "https://www.ithome.com/1/045/410.htm",
+      "source": "IT之家",
+      "source_type": "unknown",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": null,
+      "category": "其他",
+      "score": 14,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 14。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "IT之家"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "cd22eb9a6a08310a",
+      "title": "科技巨头争相招聘能源专家，应对 AI 数据中心庞大电力需求",
+      "url": "https://www.ithome.com/1/045/400.htm",
+      "source": "IT之家",
+      "source_type": "unknown",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": null,
+      "category": "其他",
+      "score": 14,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 14。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "IT之家"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "a04c142678e42bb2",
+      "title": "亚马逊首次向第三方个人 AI 助手开放购物服务，Instinct 率先接入商品信息",
+      "url": "https://www.ithome.com/1/045/397.htm",
+      "source": "IT之家",
+      "source_type": "unknown",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": null,
+      "category": "其他",
+      "score": 14,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 14。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "IT之家"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "b283f4f4bb2666a6",
+      "title": "苹果请求驳回 OpenAI 反诉，称其观点站不住脚、只是在转移法院的注意力",
+      "url": "https://www.ithome.com/1/045/394.htm",
+      "source": "IT之家",
+      "source_type": "unknown",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": null,
+      "category": "其他",
+      "score": 14,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 14。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "IT之家"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "openai"
+      ]
+    },
+    {
+      "id": "b5c3a80d4fce28bb",
+      "title": "广汽埃安 AION i60 登陆香港，意向价 25.99 万港元",
+      "url": "https://www.ithome.com/1/045/390.htm",
+      "source": "IT之家",
+      "source_type": "unknown",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": null,
+      "category": "其他",
+      "score": 14,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 14。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "IT之家"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.0,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "72161618344c09b9",
+      "title": "赛豆科技 AIVA 总裁李博回应与火山引擎合作：深度共创，不涉相关股权",
+      "url": "https://www.ithome.com/1/045/388.htm",
+      "source": "IT之家",
+      "source_type": "unknown",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": null,
+      "category": "其他",
+      "score": 14,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 14。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "IT之家"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.0,
+      "ai_matched_keywords": []
+    },
+    {
       "id": "f97bdb4029334fd5",
       "title": "鸿海 52 年历史首度参加 CES，2027 年双展位秀 AI、机器人、电动交通",
       "url": "https://www.ithome.com/1/045/299.htm",
@@ -8875,10 +9616,10 @@
       ]
     },
     {
-      "id": "824f76be3bc230b7",
-      "title": "蛋白粉厂商投资 AI，汤臣倍健 7000 万元认购月之暗面股份",
-      "url": "https://www.ithome.com/1/045/288.htm",
-      "source": "IT之家",
+      "id": "a9680d1413747ae0",
+      "title": "做了五年独立游戏被嘲“AI20分钟搞定、浪费生命”，作者宣布退出行业，对此你怎么看？",
+      "url": "https://www.zhihu.com/question/2118265509506564240",
+      "source": "知乎热榜",
       "source_type": "unknown",
       "discovery_mode": null,
       "keyword": null,
@@ -8889,19 +9630,45 @@
       "why_it_matters": "1 个来源信号；其他 方向；综合评分 14。",
       "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
       "source_names": [
-        "IT之家"
+        "知乎热榜"
+      ],
+      "summary": "",
+      "importance_label": "",
+      "importance_breakdown": {},
+      "ai_relevance_score": 0.0,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "6ce3f240f6efb9e4",
+      "title": "怎么看 OpenAI 内部 AI 在优化芯片期间摸鱼举行婚礼，还自己训练了一个女儿，最终被紧急关停？",
+      "url": "https://www.zhihu.com/question/2118257803668218506",
+      "source": "知乎热榜",
+      "source_type": "unknown",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": null,
+      "category": "其他",
+      "score": 14,
+      "grade": "C",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 14。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "知乎热榜"
       ],
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
       "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
+      "ai_matched_keywords": [
+        "openai",
+        "芯片"
+      ]
     },
     {
-      "id": "2c591abe465dacd5",
-      "title": "腾讯混元 Hy4.1 flash 开放公测，以 1/12 的成本略好于 Hy4",
-      "url": "https://www.ithome.com/1/045/233.htm",
-      "source": "IT之家",
+      "id": "0a5049ff48844b99",
+      "title": "AI 批量解决数学难题后，大众从最初震惊瘫坐到如今习以为常，是不是已经对 AI 刷题麻木了？",
+      "url": "https://www.zhihu.com/question/2117938032284397924",
+      "source": "知乎热榜",
       "source_type": "unknown",
       "discovery_mode": null,
       "keyword": null,
@@ -8912,35 +9679,12 @@
       "why_it_matters": "1 个来源信号；其他 方向；综合评分 14。",
       "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
       "source_names": [
-        "IT之家"
+        "知乎热榜"
       ],
       "summary": "",
       "importance_label": "",
       "importance_breakdown": {},
-      "ai_relevance_score": 0.0,
-      "ai_matched_keywords": []
-    },
-    {
-      "id": "30d7a96b5b7fa88b",
-      "title": "Z990 高阶 ATX 主板：微星、华擎分别预热 MEG ACE、Taichi Creator",
-      "url": "https://www.ithome.com/1/045/230.htm",
-      "source": "IT之家",
-      "source_type": "unknown",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": null,
-      "category": "其他",
-      "score": 14,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 14。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "IT之家"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "ai_relevance_score": 0.0,
+      "ai_relevance_score": 0.65,
       "ai_matched_keywords": []
     },
     {
@@ -8967,29 +9711,6 @@
       "ai_matched_keywords": [
         "openai"
       ]
-    },
-    {
-      "id": "c213685f26272399",
-      "title": "腾讯混元Hy4.1 flash开放公测",
-      "url": "https://www.36kr.com/newsflashes/4121883805061382",
-      "source": "36氪快讯",
-      "source_type": "unknown",
-      "discovery_mode": null,
-      "keyword": null,
-      "published_at": null,
-      "category": "其他",
-      "score": 14,
-      "grade": "C",
-      "why_it_matters": "1 个来源信号；其他 方向；综合评分 14。",
-      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
-      "source_names": [
-        "36氪快讯"
-      ],
-      "summary": "",
-      "importance_label": "",
-      "importance_breakdown": {},
-      "ai_relevance_score": 0.0,
-      "ai_matched_keywords": []
     },
     {
       "id": "594fbdd1cf5d4ca8",
