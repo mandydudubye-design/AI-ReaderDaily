@@ -1,102 +1,548 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-21T12:36:48.943794Z",
+  "generated_at": "2026-12-21T21:27:53.421481Z",
   "items": [
     {
-      "id": "bc664b01c8c7973a",
-      "title": "Morgen MCP — 问问 Claude 或 ChatGPT，规划好你的一天 / Morgen MCP — Plan your day by asking Claude or ChatGPT",
-      "url": "https://www.producthunt.com/products/morgen",
+      "id": "e3c6db41bb223f6c",
+      "title": "OpenAI Voyager 已发布 / Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "source": "Official AI Updates",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-21T14:55:38.025000Z",
+      "category": "产品",
+      "score": 123,
+      "grade": "S",
+      "why_it_matters": "4 个来源信号；产品 方向；综合评分 123。",
+      "topic_angle": "关注产品定位、用户价值与竞品差异。",
+      "source_names": [
+        "Hacker News",
+        "Hacker News · 24h最热",
+        "OpenAI News",
+        "openai.com"
+      ],
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\nOpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\nOpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solv",
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.9444,
+        "story_heat": 0.75
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "openai"
+      ]
+    },
+    {
+      "id": "13ec37ee4f33cb01",
+      "title": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展 / GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source": "Official AI Updates",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-21T15:59:46.243000Z",
+      "category": "模型",
+      "score": 116,
+      "grade": "S",
+      "why_it_matters": "3 个来源信号；模型 方向；综合评分 116。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "Hacker News",
+        "OpenAI News",
+        "openai.com"
+      ],
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.\nIn two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.\nIn two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.\nDecember 21, 2026\nAccelerating s",
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.8414,
+        "story_heat": 0.5
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "gpt"
+      ]
+    },
+    {
+      "id": "76a4a94fc8456c78",
+      "title": "从提示到行动：在 Isaac Sim 和 Jetson Orin Nano 上用智能体控制 Microduck / From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Official AI Updates",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-21T17:08:49Z",
+      "category": "智能体",
+      "score": 106,
+      "grade": "S",
+      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 106。",
+      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "summary": "A Blog post by NVIDIA on Hugging Face\nA Blog post by NVIDIA on Hugging Face\nNVIDIA Isaac Sim now supports Microduck’s native APIs, letting you build and test robot applications in simulation. Add scene understanding, navigation, and scene Q&A with a Hermes agent using NVIDIA Cosmos and Nemotron 3.5 Bolt on Jetson Orin Nano, using the same application interface as the physical robot.\nYou can now develop applications for Microduck in NVIDIA Isaac Sim using the robot’s native APIs. Developers can u",
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.99,
+        "recency": 0.9883,
+        "story_heat": 0.0
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "prompt",
+        "智能体"
+      ]
+    },
+    {
+      "id": "b5ab0af8dbb01eb1",
+      "title": "GPT-Ada 现已在 GitHub Copilot 上开启私有预览 / GPT-Ada is now in private preview for GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+      "source": "Official AI Updates",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-21T14:43:59Z",
+      "category": "AI 编程",
+      "score": 105,
+      "grade": "S",
+      "why_it_matters": "1 个来源信号；AI 编程 方向；综合评分 105。",
+      "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "summary": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers.\nOpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers.\nDecember 21, 2026 • 1 minute read\nOpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers.\nGPT-Ada is built for complex, long-running coding work. When familiar approaches stall, it can challenge assumptions, explore alternatives, and coor",
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.9545,
+        "story_heat": 0.0
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "copilot",
+        "gpt"
+      ]
+    },
+    {
+      "id": "83d217982994309b",
+      "title": "这些是GitHub员工每天都在用的Copilot技能 / These are the Copilot skills GitHub employees use every day",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+      "source": "Official AI Updates",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-21T16:00:00Z",
+      "category": "AI 编程",
+      "score": 104,
+      "grade": "S",
+      "why_it_matters": "1 个来源信号；AI 编程 方向；综合评分 104。",
+      "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
+      "source_names": [
+        "GitHub AI & ML"
+      ],
+      "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.\nFive GitHub employees share how they work, what they automate, and how you can build a skill of your own.\nCategories\nLearn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry.\nLearn how to build with generative AI.\nChange how you work with GitHub Copilot.\nEverything developers need to know about LLMs.\nMachine learning tips, tricks, and best p",
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.9721,
+        "story_heat": 0.0
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "copilot"
+      ]
+    },
+    {
+      "id": "606441b4c2c4a952",
+      "title": "代码扫描 webhook：SARIF 上传完成后触发 / Code scanning webhook for completed SARIF uploads",
+      "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+      "source": "Official AI Updates",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-21T08:46:08Z",
+      "category": "AI 编程",
+      "score": 102,
+      "grade": "S",
+      "why_it_matters": "1 个来源信号；AI 编程 方向；综合评分 102。",
+      "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "summary": "",
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8757,
+        "story_heat": 0.0
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "ff5613b10458a8b7",
+      "title": "Highlights from Git 2.98",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+      "source": "Official AI Updates",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-21T17:30:16Z",
+      "category": "其他",
+      "score": 96,
+      "grade": "A",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 96。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "GitHub AI & ML"
+      ],
+      "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.\nGit 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.\nCategories\nLearn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry.\nLearn how to build with generative AI.\nChang",
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9935,
+        "story_heat": 0.0
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "d96903b15b73fda4",
+      "title": "GPT-6.3 Astra 太火了！单周新增吞吐抵上 7 月全量",
+      "url": "https://www.aibase.com/news/33020",
+      "source": "AIbase",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-21T12:58:53.423037Z",
+      "category": "模型",
+      "score": 95,
+      "grade": "A",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 95。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "AIbase"
+      ],
+      "summary": "",
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9307,
+        "story_heat": 0.0
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "gpt"
+      ]
+    },
+    {
+      "id": "a43fcb58345811fa",
+      "title": "OpenAI开发ChatGPT忠诚度计划，Plus和Pro用户续订可获奖励积分",
+      "url": "https://www.aibase.com/news/33021",
+      "source": "AIbase",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-21T12:58:53.423037Z",
+      "category": "模型",
+      "score": 95,
+      "grade": "A",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 95。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "AIbase"
+      ],
+      "summary": "",
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9307,
+        "story_heat": 0.0
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "gpt",
+        "openai"
+      ]
+    },
+    {
+      "id": "31776720e56a05a8",
+      "title": "免动手喊一句就行，OpenAI 被曝为三星开发“Hey ChatGPT”",
+      "url": "https://www.aibase.com/news/33017",
+      "source": "AIbase",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-21T12:58:53.423037Z",
+      "category": "模型",
+      "score": 95,
+      "grade": "A",
+      "why_it_matters": "1 个来源信号；模型 方向；综合评分 95。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "AIbase"
+      ],
+      "summary": "",
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9307,
+        "story_heat": 0.0
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "gpt",
+        "openai"
+      ]
+    },
+    {
+      "id": "b1d7c1450b750e59",
+      "title": "年薪最高超151万元，苹果Siri团队招兵买马推进智能体落地",
+      "url": "https://www.aibase.com/news/33016",
+      "source": "AIbase",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-21T12:58:53.423037Z",
+      "category": "智能体",
+      "score": 95,
+      "grade": "A",
+      "why_it_matters": "1 个来源信号；智能体 方向；综合评分 95。",
+      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
+      "source_names": [
+        "AIbase"
+      ],
+      "summary": "",
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9307,
+        "story_heat": 0.0
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "智能体"
+      ]
+    },
+    {
+      "id": "8a43434315b8b332",
+      "title": "英伟达开源 NOCA 框架，从外部给 AI 操作电脑上锁",
+      "url": "https://www.aibase.com/news/33018",
+      "source": "AIbase",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-21T12:58:53.423037Z",
+      "category": "开源",
+      "score": 95,
+      "grade": "A",
+      "why_it_matters": "1 个来源信号；开源 方向；综合评分 95。",
+      "topic_angle": "关注部署门槛、社区生态和可复用能力。",
+      "source_names": [
+        "AIbase"
+      ],
+      "summary": "",
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9307,
+        "story_heat": 0.0
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "开源"
+      ]
+    },
+    {
+      "id": "339346f53b2a7653",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "source": "Official AI Updates",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-21T05:44:00Z",
+      "category": "其他",
+      "score": 94,
+      "grade": "A",
+      "why_it_matters": "1 个来源信号；其他 方向；综合评分 94。",
+      "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
+      "source_names": [
+        "OpenAI News"
+      ],
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.\nOpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.\nOpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.\nDecember 21, 2026\nThe time and cost of building a game often determine which ideas get explored and whic",
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.8382,
+        "story_heat": 0.0
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": []
+    },
+    {
+      "id": "8780b87b8c4e165a",
+      "title": "Screpy 推出 SEO MCP——在 ChatGPT、Claude、Cursor 和 Codex 中与你的 SEO 数据对话 / SEO MCP by Screpy — Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex",
+      "url": "https://www.producthunt.com/products/screpy",
       "source": "Product Hunt",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-21T00:24:04Z",
-      "category": "模型",
-      "score": 83,
+      "published_at": "2026-12-21T17:22:16Z",
+      "category": "AI 编程",
+      "score": 85,
       "grade": "A",
-      "why_it_matters": "2 个来源信号；模型 方向；综合评分 83。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "why_it_matters": "2 个来源信号；AI 编程 方向；综合评分 85。",
+      "topic_angle": "关注开发效率、工具体验与团队协作方式的变化。",
       "source_names": [
         "Product Hunt",
         "producthunt"
       ],
-      "summary": "Plan your day by asking Claude or ChatGPT",
+      "summary": "Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex",
       "importance_label": "值得关注",
       "importance_breakdown": {
-        "editorial": 0.468,
+        "editorial": 0.504,
         "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9998,
+        "ai_relevance": 0.7,
+        "recency": 0.9916,
         "story_heat": 0.25
       },
-      "ai_relevance_score": 0.65,
+      "ai_relevance_score": 0.7,
       "ai_matched_keywords": [
         "claude",
+        "codex",
+        "cursor",
         "gpt",
         "mcp"
       ]
     },
     {
-      "id": "7e7dd1ea6420e1d4",
-      "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
-      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "source": "Buzzing",
+      "id": "f8abbb0f43ff85ad",
+      "title": "Gemini Helium — 更快的 AI，应对日常任务和并行 Agent / Gemini Helium — Faster AI for everyday tasks and parallel agents",
+      "url": "https://www.producthunt.com/products/google",
+      "source": "Product Hunt",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-20T05:03:29.867000Z",
-      "category": "模型",
-      "score": 74,
-      "grade": "B",
-      "why_it_matters": "2 个来源信号；模型 方向；综合评分 74。",
-      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "published_at": "2026-12-21T18:00:05Z",
+      "category": "智能体",
+      "score": 83,
+      "grade": "A",
+      "why_it_matters": "2 个来源信号；智能体 方向；综合评分 83。",
+      "topic_angle": "关注 Agent 的可落地场景、工作流和可靠性。",
       "source_names": [
-        "Hacker News · 24h最热",
-        "compute.cheap"
+        "Product Hunt",
+        "producthunt"
       ],
-      "summary": "",
+      "summary": "Faster AI for everyday tasks and parallel agents",
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
-        "source_tier": 0.32,
+        "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.7561,
+        "recency": 1.0,
         "story_heat": 0.25
       },
       "ai_relevance_score": 0.65,
       "ai_matched_keywords": [
-        "deepseek"
+        "gemini",
+        "parallel agent",
+        "并行 agent"
       ]
     },
     {
-      "id": "13f6f5f130be3741",
-      "title": "在AI时代，档案馆还能保持开放吗？ / Can Archives Remain Open in the Age of AI?",
-      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
-      "source": "Zeli",
+      "id": "dd8d1210ea98e1ae",
+      "title": "deepseek-ai/3FS — 高性能分布式文件系统，专为应对 AI 训练与推理工作负载的挑战而设计。 / deepseek-ai/3FS — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "source": "GitHub Trending",
       "source_type": "aggregator",
       "discovery_mode": null,
       "keyword": null,
-      "published_at": "2026-12-20T07:51:46Z",
+      "published_at": "2026-12-21T12:58:53.423037Z",
+      "category": "模型",
+      "score": 82,
+      "grade": "A",
+      "why_it_matters": "2 个来源信号；模型 方向；综合评分 82。",
+      "topic_angle": "关注能力边界、成本、生态和真实使用影响。",
+      "source_names": [
+        "GitHub Trending",
+        "github"
+      ],
+      "summary": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9307,
+        "story_heat": 0.25
+      },
+      "ai_relevance_score": 0.65,
+      "ai_matched_keywords": [
+        "deepseek",
+        "推理"
+      ]
+    },
+    {
+      "id": "f5cf3bad0aff034e",
+      "title": "Anthropic 想要终结人类的好运",
+      "url": "https://simmsreeve.com/blog/lucky",
+      "source": "Buzzing",
+      "source_type": "aggregator",
+      "discovery_mode": null,
+      "keyword": null,
+      "published_at": "2026-12-21T15:43:37.312000Z",
       "category": "其他",
-      "score": 66,
+      "score": 76,
       "grade": "B",
-      "why_it_matters": "2 个来源信号；其他 方向；综合评分 66。",
+      "why_it_matters": "3 个来源信号；其他 方向；综合评分 76。",
       "topic_angle": "作为 AI 行业动态线索，回看原文后判断是否值得跟进。",
       "source_names": [
+        "Hacker News",
         "Hacker News · 24h最热",
-        "hackernews"
+        "simmsreeve.com"
       ],
       "summary": "",
-      "importance_label": "值得关注",
+      "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7874,
-        "story_heat": 0.25
+        "recency": 0.9683,
+        "story_heat": 0.5
       },
       "ai_relevance_score": 0.65,
-      "ai_matched_keywords": []
+      "ai_matched_keywords": [
+        "anthropic"
+      ]
     },
     {
       "id": "dc6ee80bb7fa7343",
